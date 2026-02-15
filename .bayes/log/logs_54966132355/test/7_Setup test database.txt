@@ -1,0 +1,11 @@
+﻿2026-01-21T10:18:32.8193747Z ##[group]Run bin/rails db:create
+2026-01-21T10:18:32.8194046Z [36;1mbin/rails db:create[0m
+2026-01-21T10:18:32.8194274Z [36;1mbin/rails db:migrate[0m
+2026-01-21T10:18:32.8194488Z [36;1m  [0m
+2026-01-21T10:18:32.8227861Z shell: /usr/bin/bash -e {0}
+2026-01-21T10:18:32.8228121Z env:
+2026-01-21T10:18:32.8228298Z   RAILS_ENV: test
+2026-01-21T10:18:32.8228921Z   DATABASE_URL: ***localhost:5432
+2026-01-21T10:18:32.8229252Z   RAILS_MASTER_KEY: ***
+2026-01-21T10:18:32.8229467Z ##[endgroup]
+2026-01-21T10:18:38.3273883Z Created database 'pj_skyperfectv_llm_idol_manager_test'

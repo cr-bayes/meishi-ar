@@ -1,0 +1,44 @@
+﻿2026-01-21T05:06:18.1042939Z Current runner version: '2.331.0'
+2026-01-21T05:06:18.1079007Z ##[group]Runner Image Provisioner
+2026-01-21T05:06:18.1080275Z Hosted Compute Agent
+2026-01-21T05:06:18.1081152Z Version: 20251211.462
+2026-01-21T05:06:18.1082202Z Commit: 6cbad8c2bb55d58165063d031ccabf57e2d2db61
+2026-01-21T05:06:18.1083300Z Build Date: 2025-12-11T16:28:49Z
+2026-01-21T05:06:18.1084402Z Worker ID: {9f2f1b2c-39f4-4c18-80c6-93e643c613fd}
+2026-01-21T05:06:18.1085647Z ##[endgroup]
+2026-01-21T05:06:18.1086558Z ##[group]Operating System
+2026-01-21T05:06:18.1087469Z Ubuntu
+2026-01-21T05:06:18.1088382Z 24.04.3
+2026-01-21T05:06:18.1089482Z LTS
+2026-01-21T05:06:18.1090303Z ##[endgroup]
+2026-01-21T05:06:18.1091166Z ##[group]Runner Image
+2026-01-21T05:06:18.1092334Z Image: ubuntu-24.04
+2026-01-21T05:06:18.1093194Z Version: 20260111.209.1
+2026-01-21T05:06:18.1094862Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20260111.209/images/ubuntu/Ubuntu2404-Readme.md
+2026-01-21T05:06:18.1097493Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20260111.209
+2026-01-21T05:06:18.1099835Z ##[endgroup]
+2026-01-21T05:06:18.1104498Z ##[group]GITHUB_TOKEN Permissions
+2026-01-21T05:06:18.1107306Z Actions: write
+2026-01-21T05:06:18.1108366Z ArtifactMetadata: write
+2026-01-21T05:06:18.1109570Z Attestations: write
+2026-01-21T05:06:18.1110470Z Checks: write
+2026-01-21T05:06:18.1111437Z Contents: write
+2026-01-21T05:06:18.1112303Z Deployments: write
+2026-01-21T05:06:18.1113090Z Discussions: write
+2026-01-21T05:06:18.1113979Z Issues: write
+2026-01-21T05:06:18.1114676Z Metadata: read
+2026-01-21T05:06:18.1115480Z Models: read
+2026-01-21T05:06:18.1116270Z Packages: write
+2026-01-21T05:06:18.1117102Z Pages: write
+2026-01-21T05:06:18.1117872Z PullRequests: write
+2026-01-21T05:06:18.1119127Z RepositoryProjects: write
+2026-01-21T05:06:18.1120104Z SecurityEvents: write
+2026-01-21T05:06:18.1120951Z Statuses: write
+2026-01-21T05:06:18.1121816Z ##[endgroup]
+2026-01-21T05:06:18.1125074Z Secret source: Actions
+2026-01-21T05:06:18.1126249Z Prepare workflow directory
+2026-01-21T05:06:18.1761579Z Prepare all required actions
+2026-01-21T05:06:18.1820732Z Getting action download info
+2026-01-21T05:06:18.7145314Z Download action repository 'actions/checkout@v4' (SHA:34e114876b0b11c390a56381ad16ebd13914f8d5)
+2026-01-21T05:06:18.8281311Z Download action repository 'ruby/setup-ruby@v1' (SHA:e69dcf3ded5967f30d7ef595704928d91cdae930)
+2026-01-21T05:06:19.4504296Z Complete job name: scan_js

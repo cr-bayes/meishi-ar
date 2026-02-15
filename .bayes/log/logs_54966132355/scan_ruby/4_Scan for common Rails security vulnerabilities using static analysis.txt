@@ -1,0 +1,6 @@
+﻿2026-01-21T10:17:30.7558288Z ##[group]Run bin/brakeman --no-pager
+2026-01-21T10:17:30.7558657Z [36;1mbin/brakeman --no-pager[0m
+2026-01-21T10:17:30.7597359Z shell: /usr/bin/bash -e {0}
+2026-01-21T10:17:30.7597625Z ##[endgroup]
+2026-01-21T10:17:33.2772097Z Brakeman 7.1.1 is not the latest version 7.1.2
+2026-01-21T10:17:33.3354727Z ##[error]Process completed with exit code 5.

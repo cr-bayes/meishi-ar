@@ -1,0 +1,88 @@
+﻿2026-01-21T10:17:25.8681203Z ##[group]Run actions/checkout@v4
+2026-01-21T10:17:25.8682274Z with:
+2026-01-21T10:17:25.8682972Z   repository: ds-products/pj-skyperfectv-llm-idol-manager
+2026-01-21T10:17:25.8684258Z   token: ***
+2026-01-21T10:17:25.8684894Z   ssh-strict: true
+2026-01-21T10:17:25.8685407Z   ssh-user: git
+2026-01-21T10:17:25.8685929Z   persist-credentials: true
+2026-01-21T10:17:25.8686544Z   clean: true
+2026-01-21T10:17:25.8687051Z   sparse-checkout-cone-mode: true
+2026-01-21T10:17:25.8687762Z   fetch-depth: 1
+2026-01-21T10:17:25.8688250Z   fetch-tags: false
+2026-01-21T10:17:25.8688799Z   show-progress: true
+2026-01-21T10:17:25.8689329Z   lfs: false
+2026-01-21T10:17:25.8689779Z   submodules: false
+2026-01-21T10:17:25.8690348Z   set-safe-directory: true
+2026-01-21T10:17:25.8691183Z ##[endgroup]
+2026-01-21T10:17:25.9824964Z Syncing repository: ds-products/pj-skyperfectv-llm-idol-manager
+2026-01-21T10:17:25.9828154Z ##[group]Getting Git version info
+2026-01-21T10:17:25.9830364Z Working directory is '/home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager'
+2026-01-21T10:17:25.9833737Z [command]/usr/bin/git version
+2026-01-21T10:17:25.9902523Z git version 2.52.0
+2026-01-21T10:17:25.9932422Z ##[endgroup]
+2026-01-21T10:17:25.9947885Z Temporarily overriding HOME='/home/runner/work/_temp/a064809d-a3d2-47ed-a601-3145d6c3e755' before making global git config changes
+2026-01-21T10:17:25.9953055Z Adding repository directory to the temporary git global config as a safe directory
+2026-01-21T10:17:25.9957821Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager
+2026-01-21T10:17:26.0001055Z Deleting the contents of '/home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager'
+2026-01-21T10:17:26.0006897Z ##[group]Initializing the repository
+2026-01-21T10:17:26.0009521Z [command]/usr/bin/git init /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager
+2026-01-21T10:17:26.0130215Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-01-21T10:17:26.0132910Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-01-21T10:17:26.0135611Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-01-21T10:17:26.0137517Z hint: call:
+2026-01-21T10:17:26.0138241Z hint:
+2026-01-21T10:17:26.0139240Z hint: 	git config --global init.defaultBranch <name>
+2026-01-21T10:17:26.0140688Z hint:
+2026-01-21T10:17:26.0142061Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-01-21T10:17:26.0144993Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-01-21T10:17:26.0146954Z hint:
+2026-01-21T10:17:26.0147765Z hint: 	git branch -m <name>
+2026-01-21T10:17:26.0148773Z hint:
+2026-01-21T10:17:26.0150267Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-01-21T10:17:26.0154094Z Initialized empty Git repository in /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager/.git/
+2026-01-21T10:17:26.0160490Z [command]/usr/bin/git remote add origin https://github.com/ds-products/pj-skyperfectv-llm-idol-manager
+2026-01-21T10:17:26.0168012Z ##[endgroup]
+2026-01-21T10:17:26.0169655Z ##[group]Disabling automatic garbage collection
+2026-01-21T10:17:26.0171905Z [command]/usr/bin/git config --local gc.auto 0
+2026-01-21T10:17:26.0201644Z ##[endgroup]
+2026-01-21T10:17:26.0203349Z ##[group]Setting up auth
+2026-01-21T10:17:26.0211237Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-01-21T10:17:26.0247028Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-01-21T10:17:26.0566915Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-01-21T10:17:26.0596454Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-01-21T10:17:26.0842717Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-01-21T10:17:26.0872165Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-01-21T10:17:26.1107146Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-01-21T10:17:26.1144024Z ##[endgroup]
+2026-01-21T10:17:26.1147806Z ##[group]Fetching the repository
+2026-01-21T10:17:26.1156617Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +5ca9f296611200bb8057f49c3dbf6341af79c98a:refs/remotes/pull/245/merge
+2026-01-21T10:17:26.6319224Z From https://github.com/ds-products/pj-skyperfectv-llm-idol-manager
+2026-01-21T10:17:26.6338030Z  * [new ref]         5ca9f296611200bb8057f49c3dbf6341af79c98a -> pull/245/merge
+2026-01-21T10:17:26.6342669Z ##[endgroup]
+2026-01-21T10:17:26.6344826Z ##[group]Determining the checkout info
+2026-01-21T10:17:26.6346980Z ##[endgroup]
+2026-01-21T10:17:26.6348287Z [command]/usr/bin/git sparse-checkout disable
+2026-01-21T10:17:26.6352924Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-01-21T10:17:26.6362130Z ##[group]Checking out the ref
+2026-01-21T10:17:26.6364073Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/245/merge
+2026-01-21T10:17:26.6507069Z Note: switching to 'refs/remotes/pull/245/merge'.
+2026-01-21T10:17:26.6509567Z 
+2026-01-21T10:17:26.6510605Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-01-21T10:17:26.6513162Z changes and commit them, and you can discard any commits you make in this
+2026-01-21T10:17:26.6516702Z state without impacting any branches by switching back to a branch.
+2026-01-21T10:17:26.6518253Z 
+2026-01-21T10:17:26.6519259Z If you want to create a new branch to retain commits you create, you may
+2026-01-21T10:17:26.6521857Z do so (now or later) by using -c with the switch command. Example:
+2026-01-21T10:17:26.6522756Z 
+2026-01-21T10:17:26.6523098Z   git switch -c <new-branch-name>
+2026-01-21T10:17:26.6523667Z 
+2026-01-21T10:17:26.6523995Z Or undo this operation with:
+2026-01-21T10:17:26.6524935Z 
+2026-01-21T10:17:26.6525441Z   git switch -
+2026-01-21T10:17:26.6526161Z 
+2026-01-21T10:17:26.6527338Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-01-21T10:17:26.6529132Z 
+2026-01-21T10:17:26.6531097Z HEAD is now at 5ca9f29 Merge dbda69623a5150a29d9664d37b964d7f79012f6d into 17a347be1de888c3f94b6f8ff0c2840c3a9b6015
+2026-01-21T10:17:26.6539805Z ##[endgroup]
+2026-01-21T10:17:26.6562781Z [command]/usr/bin/git log -1 --format=%H
+2026-01-21T10:17:26.6585989Z 5ca9f296611200bb8057f49c3dbf6341af79c98a

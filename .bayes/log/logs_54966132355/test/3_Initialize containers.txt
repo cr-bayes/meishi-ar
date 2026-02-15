@@ -1,0 +1,109 @@
+﻿2026-01-21T10:17:35.0387163Z ##[group]Checking docker version
+2026-01-21T10:17:35.0399017Z ##[command]/usr/bin/docker version --format '{{.Server.APIVersion}}'
+2026-01-21T10:17:35.0574662Z '1.48'
+2026-01-21T10:17:35.0593044Z Docker daemon API version: '1.48'
+2026-01-21T10:17:35.0593473Z ##[command]/usr/bin/docker version --format '{{.Client.APIVersion}}'
+2026-01-21T10:17:35.0824321Z '1.48'
+2026-01-21T10:17:35.0836880Z Docker client API version: '1.48'
+2026-01-21T10:17:35.0841926Z ##[endgroup]
+2026-01-21T10:17:35.0844368Z ##[group]Clean up resources from previous jobs
+2026-01-21T10:17:35.0849598Z ##[command]/usr/bin/docker ps --all --quiet --no-trunc --filter "label=704a48"
+2026-01-21T10:17:35.0983190Z ##[command]/usr/bin/docker network prune --force --filter "label=704a48"
+2026-01-21T10:17:35.1109151Z ##[endgroup]
+2026-01-21T10:17:35.1109404Z ##[group]Create local container network
+2026-01-21T10:17:35.1118796Z ##[command]/usr/bin/docker network create --label 704a48 github_network_f18b2750295b41f0b89b6e281cae57d4
+2026-01-21T10:17:35.1789910Z c145c16413fdfef41b6fe091ad5e98b21ae16b597a0546a93b625dce06d863f5
+2026-01-21T10:17:35.1801226Z ##[endgroup]
+2026-01-21T10:17:35.1823700Z ##[group]Starting postgres service container
+2026-01-21T10:17:35.1843584Z ##[command]/usr/bin/docker pull postgres
+2026-01-21T10:17:35.1939016Z Using default tag: latest
+2026-01-21T10:17:36.1993168Z latest: Pulling from library/postgres
+2026-01-21T10:17:36.4632650Z 119d43eec815: Pulling fs layer
+2026-01-21T10:17:36.4633599Z e086e98b1962: Pulling fs layer
+2026-01-21T10:17:36.4638120Z d3b2038f0307: Pulling fs layer
+2026-01-21T10:17:36.4639106Z ade980a94d87: Pulling fs layer
+2026-01-21T10:17:36.4639760Z dcc21a450f56: Pulling fs layer
+2026-01-21T10:17:36.4640819Z 617e7a31540f: Pulling fs layer
+2026-01-21T10:17:36.4641606Z 7029853d8f47: Pulling fs layer
+2026-01-21T10:17:36.4642289Z 05c02d5e0a60: Pulling fs layer
+2026-01-21T10:17:36.4642785Z 2cb1625cf212: Pulling fs layer
+2026-01-21T10:17:36.4643153Z 97457a8dcb7d: Pulling fs layer
+2026-01-21T10:17:36.4643535Z b5e23963a3cd: Pulling fs layer
+2026-01-21T10:17:36.4644006Z c1bb9e333b95: Pulling fs layer
+2026-01-21T10:17:36.4644364Z fdfe2104fb23: Pulling fs layer
+2026-01-21T10:17:36.4644696Z 05c02d5e0a60: Waiting
+2026-01-21T10:17:36.4644998Z 2cb1625cf212: Waiting
+2026-01-21T10:17:36.4645452Z 97457a8dcb7d: Waiting
+2026-01-21T10:17:36.4645752Z b5e23963a3cd: Waiting
+2026-01-21T10:17:36.4646048Z c1bb9e333b95: Waiting
+2026-01-21T10:17:36.4646332Z fdfe2104fb23: Waiting
+2026-01-21T10:17:36.4646626Z ade980a94d87: Waiting
+2026-01-21T10:17:36.4646922Z dcc21a450f56: Waiting
+2026-01-21T10:17:36.4647207Z 617e7a31540f: Waiting
+2026-01-21T10:17:36.4647495Z 7029853d8f47: Waiting
+2026-01-21T10:17:36.7232888Z d3b2038f0307: Verifying Checksum
+2026-01-21T10:17:36.7235990Z d3b2038f0307: Download complete
+2026-01-21T10:17:36.7296235Z e086e98b1962: Verifying Checksum
+2026-01-21T10:17:36.7297066Z e086e98b1962: Download complete
+2026-01-21T10:17:36.8599980Z 119d43eec815: Verifying Checksum
+2026-01-21T10:17:36.8609027Z 119d43eec815: Download complete
+2026-01-21T10:17:36.9820087Z ade980a94d87: Verifying Checksum
+2026-01-21T10:17:36.9833564Z ade980a94d87: Download complete
+2026-01-21T10:17:37.0182597Z dcc21a450f56: Verifying Checksum
+2026-01-21T10:17:37.0186423Z dcc21a450f56: Download complete
+2026-01-21T10:17:37.1312855Z 617e7a31540f: Verifying Checksum
+2026-01-21T10:17:37.1314580Z 617e7a31540f: Download complete
+2026-01-21T10:17:37.2454102Z 7029853d8f47: Verifying Checksum
+2026-01-21T10:17:37.2454605Z 7029853d8f47: Download complete
+2026-01-21T10:17:37.2658177Z 05c02d5e0a60: Verifying Checksum
+2026-01-21T10:17:37.2662575Z 05c02d5e0a60: Download complete
+2026-01-21T10:17:37.5005222Z 97457a8dcb7d: Verifying Checksum
+2026-01-21T10:17:37.5007078Z 97457a8dcb7d: Download complete
+2026-01-21T10:17:37.5397955Z b5e23963a3cd: Verifying Checksum
+2026-01-21T10:17:37.5398798Z b5e23963a3cd: Download complete
+2026-01-21T10:17:37.7924901Z c1bb9e333b95: Verifying Checksum
+2026-01-21T10:17:37.7927628Z c1bb9e333b95: Download complete
+2026-01-21T10:17:37.8247945Z fdfe2104fb23: Verifying Checksum
+2026-01-21T10:17:37.8260736Z fdfe2104fb23: Download complete
+2026-01-21T10:17:37.8516038Z 2cb1625cf212: Verifying Checksum
+2026-01-21T10:17:37.8518375Z 2cb1625cf212: Download complete
+2026-01-21T10:17:38.0832138Z 119d43eec815: Pull complete
+2026-01-21T10:17:38.9298489Z e086e98b1962: Pull complete
+2026-01-21T10:17:39.1302359Z d3b2038f0307: Pull complete
+2026-01-21T10:17:39.1815691Z ade980a94d87: Pull complete
+2026-01-21T10:17:39.5098832Z dcc21a450f56: Pull complete
+2026-01-21T10:17:39.6211714Z 617e7a31540f: Pull complete
+2026-01-21T10:17:39.6300742Z 7029853d8f47: Pull complete
+2026-01-21T10:17:39.6401455Z 05c02d5e0a60: Pull complete
+2026-01-21T10:17:43.7691192Z 2cb1625cf212: Pull complete
+2026-01-21T10:17:43.7869101Z 97457a8dcb7d: Pull complete
+2026-01-21T10:17:43.8270021Z b5e23963a3cd: Pull complete
+2026-01-21T10:17:43.8410026Z c1bb9e333b95: Pull complete
+2026-01-21T10:17:43.8534080Z fdfe2104fb23: Pull complete
+2026-01-21T10:17:43.8578441Z Digest: sha256:5773fe724c49c42a7a9ca70202e11e1dff21fb7235b335a73f39297d200b73a2
+2026-01-21T10:17:43.8591581Z Status: Downloaded newer image for postgres:latest
+2026-01-21T10:17:43.8604234Z docker.io/library/postgres:latest
+2026-01-21T10:17:43.8664576Z ##[command]/usr/bin/docker create --name 5f8771db08dc45c7b8f94afbfacdc3cf_postgres_514f5f --label 704a48 --network github_network_f18b2750295b41f0b89b6e281cae57d4 --network-alias postgres -p 5432:5432 --health-cmd="pg_isready" --health-interval=10s --health-timeout=5s --health-retries=3 -e "POSTGRES_USER=postgres" -e "POSTGRES_PASSWORD=postgres" -e GITHUB_ACTIONS=true -e CI=true postgres
+2026-01-21T10:17:43.8962552Z e398163f8eb0493df9adf932792a17e1017bd05d0758a71fe15b683b9ba8a952
+2026-01-21T10:17:43.8984319Z ##[command]/usr/bin/docker start e398163f8eb0493df9adf932792a17e1017bd05d0758a71fe15b683b9ba8a952
+2026-01-21T10:17:44.8108721Z e398163f8eb0493df9adf932792a17e1017bd05d0758a71fe15b683b9ba8a952
+2026-01-21T10:17:44.8121474Z ##[command]/usr/bin/docker ps --all --filter id=e398163f8eb0493df9adf932792a17e1017bd05d0758a71fe15b683b9ba8a952 --filter status=running --no-trunc --format "{{.ID}} {{.Status}}"
+2026-01-21T10:17:44.8305168Z e398163f8eb0493df9adf932792a17e1017bd05d0758a71fe15b683b9ba8a952 Up Less than a second (health: starting)
+2026-01-21T10:17:44.8334581Z ##[command]/usr/bin/docker port e398163f8eb0493df9adf932792a17e1017bd05d0758a71fe15b683b9ba8a952
+2026-01-21T10:17:44.8516575Z 5432/tcp -> 0.0.0.0:5432
+2026-01-21T10:17:44.8517867Z 5432/tcp -> [::]:5432
+2026-01-21T10:17:44.8561851Z ##[endgroup]
+2026-01-21T10:17:44.8573591Z ##[group]Waiting for all services to be ready
+2026-01-21T10:17:44.8592218Z ##[command]/usr/bin/docker inspect --format="{{if .Config.Healthcheck}}{{print .State.Health.Status}}{{end}}" e398163f8eb0493df9adf932792a17e1017bd05d0758a71fe15b683b9ba8a952
+2026-01-21T10:17:44.8847079Z starting
+2026-01-21T10:17:44.8861721Z postgres service is starting, waiting 2 seconds before checking again.
+2026-01-21T10:17:46.8865450Z ##[command]/usr/bin/docker inspect --format="{{if .Config.Healthcheck}}{{print .State.Health.Status}}{{end}}" e398163f8eb0493df9adf932792a17e1017bd05d0758a71fe15b683b9ba8a952
+2026-01-21T10:17:46.8991688Z starting
+2026-01-21T10:17:46.9007536Z postgres service is starting, waiting 4 seconds before checking again.
+2026-01-21T10:17:50.9555877Z ##[command]/usr/bin/docker inspect --format="{{if .Config.Healthcheck}}{{print .State.Health.Status}}{{end}}" e398163f8eb0493df9adf932792a17e1017bd05d0758a71fe15b683b9ba8a952
+2026-01-21T10:17:50.9682691Z starting
+2026-01-21T10:17:50.9697875Z postgres service is starting, waiting 6 seconds before checking again.
+2026-01-21T10:17:57.9165718Z ##[command]/usr/bin/docker inspect --format="{{if .Config.Healthcheck}}{{print .State.Health.Status}}{{end}}" e398163f8eb0493df9adf932792a17e1017bd05d0758a71fe15b683b9ba8a952
+2026-01-21T10:17:57.9298368Z healthy
+2026-01-21T10:17:57.9317593Z postgres service is healthy.
+2026-01-21T10:17:57.9318182Z ##[endgroup]

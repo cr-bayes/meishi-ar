@@ -1,0 +1,5 @@
+﻿2026-01-21T05:06:26.5936167Z ##[group]Run bin/importmap audit
+2026-01-21T05:06:26.5936520Z [36;1mbin/importmap audit[0m
+2026-01-21T05:06:26.5975447Z shell: /usr/bin/bash -e {0}
+2026-01-21T05:06:26.5975715Z ##[endgroup]
+2026-01-21T05:06:31.4989982Z No vulnerable packages found

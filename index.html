@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>名刺AR</title>
+  <script src="https://aframe.io/releases/1.6.0/aframe.min.js"></script>
+  <script src="https://raw.githack.com/AR-js-org/AR.js/3.4.7/aframe/build/aframe-ar.js"></script>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+      color: #333333;
+      background: #FFFFFF;
+      overflow: hidden;
+    }
+
+    /* ===== SCR-002 ランディング画面 ===== */
+    #landing-screen {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: #FFFFFF;
+      z-index: 1000;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .landing-content {
+      max-width: 428px;
+      width: 100%;
+      padding: 0 24px;
+      padding-bottom: 40px;
+    }
+
+    .logo {
+      margin-top: 60px;
+      text-align: center;
+      font-size: 64px;
+      line-height: 1;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: bold;
+      text-align: center;
+      margin-top: 12px;
+    }
+
+    .subtitle {
+      font-size: 14px;
+      color: #666666;
+      text-align: center;
+      margin-top: 8px;
+      line-height: 1.6;
+    }
+
+    .section-title {
+      font-size: 20px;
+      margin-top: 36px;
+      margin-bottom: 16px;
+    }
+
+    .step {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid #F0F0F0;
+    }
+
+    .step-number {
+      flex-shrink: 0;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: #007AFF;
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .step-text {
+      font-size: 15px;
+      line-height: 1.6;
+      padding-top: 3px;
+    }
+
+    #start-ar-btn {
+      display: block;
+      width: 100%;
+      height: 56px;
+      margin-top: 32px;
+      background: #007AFF;
+      color: #FFFFFF;
+      border: none;
+      border-radius: 12px;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+      transition: opacity 0.2s;
+    }
+
+    #start-ar-btn:active {
+      opacity: 0.8;
+    }
+
+    #start-ar-btn:disabled {
+      background: #CCCCCC;
+      cursor: not-allowed;
+    }
+
+    .note {
+      font-size: 12px;
+      color: #999999;
+      text-align: center;
+      margin-top: 12px;
+    }
+
+    .error {
+      display: none;
+      margin-top: 16px;
+      padding: 12px 16px;
+      border-radius: 8px;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .error.show {
+      display: block;
+    }
+
+    #browser-error,
+    #camera-error {
+      background: #FFF3F3;
+      color: #D32F2F;
+    }
+
+    #ios-chrome-warning {
+      background: #FFF8E1;
+      color: #F57C00;
+    }
+
+    /* ===== SCR-001 ARカメラ画面 オーバーレイ ===== */
+    #ar-overlay {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 999;
+      pointer-events: none;
+    }
+
+    #ar-overlay.show {
+      display: block;
+    }
+
+    #guide-text {
+      position: absolute;
+      bottom: 100px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(0, 0, 0, 0.6);
+      color: #FFFFFF;
+      padding: 12px 24px;
+      border-radius: 24px;
+      font-size: 15px;
+      white-space: nowrap;
+      transition: opacity 0.3s;
+    }
+
+    #guide-text.hidden {
+      opacity: 0;
+    }
+
+    #back-btn {
+      position: absolute;
+      bottom: 32px;
+      left: 24px;
+      background: rgba(0, 0, 0, 0.5);
+      color: #FFFFFF;
+      border: none;
+      border-radius: 24px;
+      padding: 10px 20px;
+      font-size: 15px;
+      cursor: pointer;
+      pointer-events: auto;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    #back-btn:active {
+      background: rgba(0, 0, 0, 0.7);
+    }
+
+    /* A-Frame シーン非表示 */
+    .a-scene-hidden {
+      display: none !important;
+    }
+  </style>
+</head>
+<body>
+  <!-- ===== SCR-002 ランディング画面 ===== -->
+  <div id="landing-screen">
+    <div class="landing-content">
+      <div class="logo">&#x1F4C7;</div>
+      <h1>名刺AR</h1>
+      <p class="subtitle">名刺にスマホをかざすと<br>ARコンテンツが表示されます</p>
+
+      <h2 class="section-title">使い方</h2>
+      <div class="step">
+        <div class="step-number">1</div>
+        <div class="step-text">下のボタンをタップしてカメラを起動</div>
+      </div>
+      <div class="step">
+        <div class="step-number">2</div>
+        <div class="step-text">名刺（Hiroマーカー）にスマホをかざす</div>
+      </div>
+      <div class="step">
+        <div class="step-number">3</div>
+        <div class="step-text">ARコンテンツが表示されます</div>
+      </div>
+
+      <button id="start-ar-btn">ARを開始する</button>
+      <p class="note">※ カメラへのアクセスを許可してください</p>
+
+      <div class="error" id="browser-error">
+        お使いのブラウザはAR機能に対応していません。最新のSafari（iOS）またはChrome（Android）をご利用ください。
+      </div>
+      <div class="error" id="camera-error">
+        カメラへのアクセスが許可されていません。ブラウザの設定からカメラの使用を許可してください。
+      </div>
+      <div class="error" id="ios-chrome-warning">
+        iOSではSafariでご覧ください。Chromeではカメラ機能が使用できません。
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== SCR-001 ARカメラ画面 オーバーレイ ===== -->
+  <div id="ar-overlay">
+    <div id="guide-text">名刺にかざしてください</div>
+    <button id="back-btn">&#x2190; 戻る</button>
+  </div>
+
+  <!-- ===== A-Frame ARシーン ===== -->
+  <a-scene
+    id="ar-scene"
+    class="a-scene-hidden"
+    embedded
+    arjs="sourceType: webcam; debugUIEnabled: false;"
+    vr-mode-ui="enabled: false"
+    renderer="logarithmicDepthBuffer: true; antialias: true"
+    cursor="rayOrigin: mouse; fuse: false;"
+  >
+    <a-assets>
+      <img id="profile-photo" src="assets/profile.svg">
+    </a-assets>
+
+    <a-marker
+      id="ar-marker"
+      preset="hiro"
+      smooth="true"
+      smoothCount="5"
+      smoothTolerance="0.01"
+      emitevents="true"
+    >
+      <!-- プロフィール写真 -->
+      <a-image
+        src="#profile-photo"
+        width="0.4"
+        height="0.4"
+        position="0 0 0.45"
+        rotation="-90 0 0"
+      ></a-image>
+
+      <!-- 名前テキスト -->
+      <a-text
+        value="Taro Yamada"
+        color="#333333"
+        align="center"
+        width="1.5"
+        position="0 0 0.18"
+        rotation="-90 0 0"
+      ></a-text>
+
+      <!-- 肩書きテキスト -->
+      <a-text
+        value="Engineer / Example Inc."
+        color="#666666"
+        align="center"
+        width="1.5"
+        position="0 0 0.05"
+        rotation="-90 0 0"
+      ></a-text>
+
+      <!-- Webサイトボタン -->
+      <a-entity
+        position="-0.35 0 -0.15"
+        rotation="-90 0 0"
+        class="clickable"
+        link-handler
+        data-url="https://example.com"
+        data-link-type="website"
+      >
+        <a-box
+          width="0.25"
+          height="0.18"
+          depth="0.02"
+          color="#007AFF"
+          opacity="0.9"
+        ></a-box>
+        <a-text
+          value="Web"
+          color="#FFFFFF"
+          align="center"
+          width="0.8"
+          position="0 0 0.02"
+        ></a-text>
+      </a-entity>
+
+      <!-- SNSボタン -->
+      <a-entity
+        position="0 0 -0.15"
+        rotation="-90 0 0"
+        class="clickable"
+        link-handler
+        data-url="https://x.com/"
+        data-link-type="sns"
+      >
+        <a-box
+          width="0.25"
+          height="0.18"
+          depth="0.02"
+          color="#000000"
+          opacity="0.9"
+        ></a-box>
+        <a-text
+          value="X"
+          color="#FFFFFF"
+          align="center"
+          width="0.8"
+          position="0 0 0.02"
+        ></a-text>
+      </a-entity>
+
+      <!-- メールボタン -->
+      <a-entity
+        position="0.35 0 -0.15"
+        rotation="-90 0 0"
+        class="clickable"
+        link-handler
+        data-url="mailto:user@example.com"
+        data-link-type="email"
+      >
+        <a-box
+          width="0.25"
+          height="0.18"
+          depth="0.02"
+          color="#34C759"
+          opacity="0.9"
+        ></a-box>
+        <a-text
+          value="Mail"
+          color="#FFFFFF"
+          align="center"
+          width="0.8"
+          position="0 0 0.02"
+        ></a-text>
+      </a-entity>
+    </a-marker>
+
+    <a-entity camera></a-entity>
+  </a-scene>
+
+  <script>
+    // ===== A-Frame カスタムコンポーネント: link-handler =====
+    AFRAME.registerComponent('link-handler', {
+      init: function () {
+        var el = this.el;
+        el.addEventListener('click', function () {
+          var url = el.getAttribute('data-url');
+          var linkType = el.getAttribute('data-link-type');
+          if (!url) return;
+
+          // URLスキーム検証（https と mailto のみ許可）
+          if (linkType === 'email' && url.startsWith('mailto:')) {
+            window.location.href = url;
+          } else if (url.startsWith('https://')) {
+            window.open(url, '_blank', 'noopener,noreferrer');
+          }
+        });
+      }
+    });
+
+    // ===== DOM要素 =====
+    var landingScreen = document.getElementById('landing-screen');
+    var arOverlay = document.getElementById('ar-overlay');
+    var arScene = document.getElementById('ar-scene');
+    var startArBtn = document.getElementById('start-ar-btn');
+    var backBtn = document.getElementById('back-btn');
+    var guideText = document.getElementById('guide-text');
+    var browserError = document.getElementById('browser-error');
+    var cameraError = document.getElementById('camera-error');
+    var iosChromeWarning = document.getElementById('ios-chrome-warning');
+    var marker = document.getElementById('ar-marker');
+
+    // ===== FNC-007 ブラウザ互換性チェック =====
+    function checkBrowserCompatibility() {
+      // iOS Chrome検出
+      if (/CriOS/.test(navigator.userAgent)) {
+        iosChromeWarning.classList.add('show');
+        startArBtn.disabled = true;
+        return false;
+      }
+
+      // WebRTCチェック
+      if (!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia)) {
+        browserError.classList.add('show');
+        startArBtn.disabled = true;
+        return false;
+      }
+
+      // WebGLチェック
+      var canvas = document.createElement('canvas');
+      var gl = canvas.getContext('webgl') || canvas.getContext('experimental-webgl');
+      if (!gl) {
+        browserError.classList.add('show');
+        startArBtn.disabled = true;
+        return false;
+      }
+
+      return true;
+    }
+
+    // ===== 画面遷移: ランディング → AR =====
+    function showARScreen() {
+      landingScreen.style.display = 'none';
+      arScene.classList.remove('a-scene-hidden');
+      arOverlay.classList.add('show');
+    }
+
+    // ===== 画面遷移: AR → ランディング =====
+    function showLandingScreen() {
+      arOverlay.classList.remove('show');
+      arScene.classList.add('a-scene-hidden');
+      landingScreen.style.display = 'flex';
+
+      // エラーメッセージをクリア
+      cameraError.classList.remove('show');
+    }
+
+    // ===== FNC-005 カメラ権限リクエスト + AR開始 =====
+    startArBtn.addEventListener('click', function () {
+      // ブラウザ互換性チェック
+      if (!checkBrowserCompatibility()) return;
+
+      // カメラ権限テスト
+      navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment' } })
+        .then(function (stream) {
+          // テスト用ストリームを停止（AR.jsが独自にカメラを管理するため）
+          stream.getTracks().forEach(function (track) { track.stop(); });
+          showARScreen();
+        })
+        .catch(function (err) {
+          cameraError.classList.add('show');
+        });
+    });
+
+    // ===== 戻るボタン =====
+    backBtn.addEventListener('click', function () {
+      showLandingScreen();
+    });
+
+    // ===== FNC-004 マーカー検出/ロストイベント =====
+    marker.addEventListener('markerFound', function () {
+      guideText.classList.add('hidden');
+    });
+
+    marker.addEventListener('markerLost', function () {
+      guideText.classList.remove('hidden');
+    });
+
+    // ===== 初期化: ブラウザ互換性チェック =====
+    checkBrowserCompatibility();
+  </script>
+</body>
+</html>

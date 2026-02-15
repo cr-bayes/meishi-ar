@@ -1,0 +1,811 @@
+﻿2026-01-21T10:17:24.3329863Z Current runner version: '2.331.0'
+2026-01-21T10:17:24.3362825Z ##[group]Runner Image Provisioner
+2026-01-21T10:17:24.3363961Z Hosted Compute Agent
+2026-01-21T10:17:24.3365254Z Version: 20251211.462
+2026-01-21T10:17:24.3366175Z Commit: 6cbad8c2bb55d58165063d031ccabf57e2d2db61
+2026-01-21T10:17:24.3367287Z Build Date: 2025-12-11T16:28:49Z
+2026-01-21T10:17:24.3368389Z Worker ID: {b8614a65-f862-4885-9d99-488dfae26d47}
+2026-01-21T10:17:24.3369542Z ##[endgroup]
+2026-01-21T10:17:24.3370291Z ##[group]Operating System
+2026-01-21T10:17:24.3371314Z Ubuntu
+2026-01-21T10:17:24.3372052Z 24.04.3
+2026-01-21T10:17:24.3372770Z LTS
+2026-01-21T10:17:24.3373665Z ##[endgroup]
+2026-01-21T10:17:24.3374787Z ##[group]Runner Image
+2026-01-21T10:17:24.3375715Z Image: ubuntu-24.04
+2026-01-21T10:17:24.3376584Z Version: 20260111.209.1
+2026-01-21T10:17:24.3378373Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20260111.209/images/ubuntu/Ubuntu2404-Readme.md
+2026-01-21T10:17:24.3381000Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20260111.209
+2026-01-21T10:17:24.3382902Z ##[endgroup]
+2026-01-21T10:17:24.3387812Z ##[group]GITHUB_TOKEN Permissions
+2026-01-21T10:17:24.3390498Z Actions: write
+2026-01-21T10:17:24.3391304Z ArtifactMetadata: write
+2026-01-21T10:17:24.3392272Z Attestations: write
+2026-01-21T10:17:24.3393127Z Checks: write
+2026-01-21T10:17:24.3393918Z Contents: write
+2026-01-21T10:17:24.3394970Z Deployments: write
+2026-01-21T10:17:24.3395977Z Discussions: write
+2026-01-21T10:17:24.3396856Z Issues: write
+2026-01-21T10:17:24.3397576Z Metadata: read
+2026-01-21T10:17:24.3398556Z Models: read
+2026-01-21T10:17:24.3399346Z Packages: write
+2026-01-21T10:17:24.3400163Z Pages: write
+2026-01-21T10:17:24.3401055Z PullRequests: write
+2026-01-21T10:17:24.3402106Z RepositoryProjects: write
+2026-01-21T10:17:24.3403101Z SecurityEvents: write
+2026-01-21T10:17:24.3404258Z Statuses: write
+2026-01-21T10:17:24.3405374Z ##[endgroup]
+2026-01-21T10:17:24.3408235Z Secret source: Actions
+2026-01-21T10:17:24.3409473Z Prepare workflow directory
+2026-01-21T10:17:24.4043323Z Prepare all required actions
+2026-01-21T10:17:24.4126910Z Getting action download info
+2026-01-21T10:17:24.9430387Z Download action repository 'actions/checkout@v4' (SHA:34e114876b0b11c390a56381ad16ebd13914f8d5)
+2026-01-21T10:17:25.0512232Z Download action repository 'ruby/setup-ruby@v1' (SHA:e69dcf3ded5967f30d7ef595704928d91cdae930)
+2026-01-21T10:17:25.7889910Z Complete job name: scan_js
+2026-01-21T10:17:25.8681231Z ##[group]Run actions/checkout@v4
+2026-01-21T10:17:25.8682283Z with:
+2026-01-21T10:17:25.8682976Z   repository: ds-products/pj-skyperfectv-llm-idol-manager
+2026-01-21T10:17:25.8684263Z   token: ***
+2026-01-21T10:17:25.8684899Z   ssh-strict: true
+2026-01-21T10:17:25.8685411Z   ssh-user: git
+2026-01-21T10:17:25.8685932Z   persist-credentials: true
+2026-01-21T10:17:25.8686548Z   clean: true
+2026-01-21T10:17:25.8687055Z   sparse-checkout-cone-mode: true
+2026-01-21T10:17:25.8687765Z   fetch-depth: 1
+2026-01-21T10:17:25.8688253Z   fetch-tags: false
+2026-01-21T10:17:25.8688803Z   show-progress: true
+2026-01-21T10:17:25.8689332Z   lfs: false
+2026-01-21T10:17:25.8689790Z   submodules: false
+2026-01-21T10:17:25.8690352Z   set-safe-directory: true
+2026-01-21T10:17:25.8691192Z ##[endgroup]
+2026-01-21T10:17:25.9825027Z Syncing repository: ds-products/pj-skyperfectv-llm-idol-manager
+2026-01-21T10:17:25.9828179Z ##[group]Getting Git version info
+2026-01-21T10:17:25.9830468Z Working directory is '/home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager'
+2026-01-21T10:17:25.9833761Z [command]/usr/bin/git version
+2026-01-21T10:17:25.9902555Z git version 2.52.0
+2026-01-21T10:17:25.9932452Z ##[endgroup]
+2026-01-21T10:17:25.9947918Z Temporarily overriding HOME='/home/runner/work/_temp/a064809d-a3d2-47ed-a601-3145d6c3e755' before making global git config changes
+2026-01-21T10:17:25.9953084Z Adding repository directory to the temporary git global config as a safe directory
+2026-01-21T10:17:25.9957852Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager
+2026-01-21T10:17:26.0001088Z Deleting the contents of '/home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager'
+2026-01-21T10:17:26.0006924Z ##[group]Initializing the repository
+2026-01-21T10:17:26.0009532Z [command]/usr/bin/git init /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager
+2026-01-21T10:17:26.0130269Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-01-21T10:17:26.0132931Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-01-21T10:17:26.0135636Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-01-21T10:17:26.0137535Z hint: call:
+2026-01-21T10:17:26.0138253Z hint:
+2026-01-21T10:17:26.0139264Z hint: 	git config --global init.defaultBranch <name>
+2026-01-21T10:17:26.0140709Z hint:
+2026-01-21T10:17:26.0142084Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-01-21T10:17:26.0145025Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-01-21T10:17:26.0146975Z hint:
+2026-01-21T10:17:26.0147783Z hint: 	git branch -m <name>
+2026-01-21T10:17:26.0148791Z hint:
+2026-01-21T10:17:26.0150293Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-01-21T10:17:26.0154144Z Initialized empty Git repository in /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager/.git/
+2026-01-21T10:17:26.0160522Z [command]/usr/bin/git remote add origin https://github.com/ds-products/pj-skyperfectv-llm-idol-manager
+2026-01-21T10:17:26.0168041Z ##[endgroup]
+2026-01-21T10:17:26.0169676Z ##[group]Disabling automatic garbage collection
+2026-01-21T10:17:26.0171928Z [command]/usr/bin/git config --local gc.auto 0
+2026-01-21T10:17:26.0201680Z ##[endgroup]
+2026-01-21T10:17:26.0203375Z ##[group]Setting up auth
+2026-01-21T10:17:26.0211270Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-01-21T10:17:26.0247062Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-01-21T10:17:26.0566949Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-01-21T10:17:26.0596783Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-01-21T10:17:26.0842760Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-01-21T10:17:26.0872200Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-01-21T10:17:26.1107182Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-01-21T10:17:26.1144055Z ##[endgroup]
+2026-01-21T10:17:26.1147836Z ##[group]Fetching the repository
+2026-01-21T10:17:26.1156650Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +5ca9f296611200bb8057f49c3dbf6341af79c98a:refs/remotes/pull/245/merge
+2026-01-21T10:17:26.6319268Z From https://github.com/ds-products/pj-skyperfectv-llm-idol-manager
+2026-01-21T10:17:26.6338086Z  * [new ref]         5ca9f296611200bb8057f49c3dbf6341af79c98a -> pull/245/merge
+2026-01-21T10:17:26.6342696Z ##[endgroup]
+2026-01-21T10:17:26.6344851Z ##[group]Determining the checkout info
+2026-01-21T10:17:26.6346998Z ##[endgroup]
+2026-01-21T10:17:26.6348325Z [command]/usr/bin/git sparse-checkout disable
+2026-01-21T10:17:26.6352968Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-01-21T10:17:26.6362154Z ##[group]Checking out the ref
+2026-01-21T10:17:26.6364088Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/245/merge
+2026-01-21T10:17:26.6507107Z Note: switching to 'refs/remotes/pull/245/merge'.
+2026-01-21T10:17:26.6509594Z 
+2026-01-21T10:17:26.6510618Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-01-21T10:17:26.6513195Z changes and commit them, and you can discard any commits you make in this
+2026-01-21T10:17:26.6516731Z state without impacting any branches by switching back to a branch.
+2026-01-21T10:17:26.6518263Z 
+2026-01-21T10:17:26.6519306Z If you want to create a new branch to retain commits you create, you may
+2026-01-21T10:17:26.6521881Z do so (now or later) by using -c with the switch command. Example:
+2026-01-21T10:17:26.6522760Z 
+2026-01-21T10:17:26.6523102Z   git switch -c <new-branch-name>
+2026-01-21T10:17:26.6523670Z 
+2026-01-21T10:17:26.6523999Z Or undo this operation with:
+2026-01-21T10:17:26.6524952Z 
+2026-01-21T10:17:26.6525450Z   git switch -
+2026-01-21T10:17:26.6526173Z 
+2026-01-21T10:17:26.6527352Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-01-21T10:17:26.6529142Z 
+2026-01-21T10:17:26.6531114Z HEAD is now at 5ca9f29 Merge dbda69623a5150a29d9664d37b964d7f79012f6d into 17a347be1de888c3f94b6f8ff0c2840c3a9b6015
+2026-01-21T10:17:26.6539830Z ##[endgroup]
+2026-01-21T10:17:26.6562810Z [command]/usr/bin/git log -1 --format=%H
+2026-01-21T10:17:26.6586014Z 5ca9f296611200bb8057f49c3dbf6341af79c98a
+2026-01-21T10:17:26.6902562Z ##[group]Run ruby/setup-ruby@v1
+2026-01-21T10:17:26.6904199Z with:
+2026-01-21T10:17:26.6905745Z   ruby-version: .ruby-version
+2026-01-21T10:17:26.6907344Z   bundler-cache: true
+2026-01-21T10:17:26.6909168Z   token: ***
+2026-01-21T10:17:26.6910419Z ##[endgroup]
+2026-01-21T10:17:26.8794857Z Using 3.4.2 as input from file .ruby-version
+2026-01-21T10:17:26.8896406Z ##[group]Modifying PATH
+2026-01-21T10:17:26.8898681Z Entries added to PATH to use selected Ruby:
+2026-01-21T10:17:26.8905209Z   /opt/hostedtoolcache/Ruby/3.4.2/x64/bin
+2026-01-21T10:17:26.8911700Z ##[endgroup]
+2026-01-21T10:17:26.8923696Z ##[group]Downloading Ruby
+2026-01-21T10:17:26.8930619Z https://github.com/ruby/ruby-builder/releases/download/ruby-3.4.2/ruby-3.4.2-ubuntu-24.04-x64.tar.gz
+2026-01-21T10:17:27.6989515Z Took   0.81 seconds
+2026-01-21T10:17:27.6994195Z ##[endgroup]
+2026-01-21T10:17:27.6996441Z ##[group]Extracting  Ruby
+2026-01-21T10:17:27.7062319Z [command]/usr/bin/tar -xz -C /opt/hostedtoolcache/Ruby/3.4.2 -f /home/runner/work/_temp/a9237e81-be0e-44c2-ba91-abe6ccf2a923
+2026-01-21T10:17:28.3511915Z Took   0.65 seconds
+2026-01-21T10:17:28.3517712Z ##[endgroup]
+2026-01-21T10:17:28.3518374Z ##[group]Print Ruby version
+2026-01-21T10:17:28.3531424Z [command]/opt/hostedtoolcache/Ruby/3.4.2/x64/bin/ruby --version
+2026-01-21T10:17:28.3601848Z ruby 3.4.2 (2025-02-15 revision d2930f8e7a) +PRISM [x86_64-linux]
+2026-01-21T10:17:28.3611934Z Took   0.01 seconds
+2026-01-21T10:17:28.3613568Z ##[endgroup]
+2026-01-21T10:17:28.3616337Z ##[group]Installing Bundler
+2026-01-21T10:17:28.3622860Z Using Bundler 2.6.2 from Gemfile.lock BUNDLED WITH 2.6.2
+2026-01-21T10:17:28.3627544Z [command]/opt/hostedtoolcache/Ruby/3.4.2/x64/bin/gem install bundler -v 2.6.2
+2026-01-21T10:17:28.9141664Z Successfully installed bundler-2.6.2
+2026-01-21T10:17:28.9144230Z 1 gem installed
+2026-01-21T10:17:28.9195399Z Took   0.56 seconds
+2026-01-21T10:17:28.9199445Z ##[endgroup]
+2026-01-21T10:17:28.9200054Z > bundle install
+2026-01-21T10:17:28.9202159Z Setting BUNDLER_VERSION=2.6.2 for "bundle config|lock" commands below to ensure Bundler 2.6.2 is used
+2026-01-21T10:17:28.9230241Z [command]/opt/hostedtoolcache/Ruby/3.4.2/x64/bin/bundle config set --local path /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager/vendor/bundle
+2026-01-21T10:17:29.0455348Z [command]/opt/hostedtoolcache/Ruby/3.4.2/x64/bin/bundle config set --local deployment true
+2026-01-21T10:17:29.1642204Z ##[group]Print lockfile
+2026-01-21T10:17:29.1659615Z [command]/usr/bin/cat Gemfile.lock
+2026-01-21T10:17:29.1691342Z GIT
+2026-01-21T10:17:29.1693556Z   remote: https://github.com/Chuwrite/annotate_models.git
+2026-01-21T10:17:29.1695418Z   revision: 1887c06c4376ab4b389c37082ce30a63f1e5ba24
+2026-01-21T10:17:29.1696341Z   branch: rails-8
+2026-01-21T10:17:29.1697170Z   specs:
+2026-01-21T10:17:29.1697937Z     annotate (3.2.0)
+2026-01-21T10:17:29.1706924Z       activerecord (>= 3.2, < 9.0)
+2026-01-21T10:17:29.1707390Z       rake (>= 10.4, < 14.0)
+2026-01-21T10:17:29.1707678Z 
+2026-01-21T10:17:29.1707798Z GIT
+2026-01-21T10:17:29.1708227Z   remote: https://github.com/slim-template/html2slim.git
+2026-01-21T10:17:29.1708847Z   revision: e92e6bb80570dce0c413a6ff01b858754845df24
+2026-01-21T10:17:29.1709340Z   specs:
+2026-01-21T10:17:29.1709635Z     html2slim (0.2.0)
+2026-01-21T10:17:29.1709987Z       nokogiri
+2026-01-21T10:17:29.1710194Z 
+2026-01-21T10:17:29.1710322Z GEM
+2026-01-21T10:17:29.1710651Z   remote: https://rubygems.org/
+2026-01-21T10:17:29.1711079Z   specs:
+2026-01-21T10:17:29.1711387Z     actioncable (8.0.2)
+2026-01-21T10:17:29.1711758Z       actionpack (= 8.0.2)
+2026-01-21T10:17:29.1712135Z       activesupport (= 8.0.2)
+2026-01-21T10:17:29.1712547Z       nio4r (~> 2.0)
+2026-01-21T10:17:29.1712887Z       websocket-driver (>= 0.6.1)
+2026-01-21T10:17:29.1713274Z       zeitwerk (~> 2.6)
+2026-01-21T10:17:29.1713612Z     actionmailbox (8.0.2)
+2026-01-21T10:17:29.1713952Z       actionpack (= 8.0.2)
+2026-01-21T10:17:29.1714737Z       activejob (= 8.0.2)
+2026-01-21T10:17:29.1715363Z       activerecord (= 8.0.2)
+2026-01-21T10:17:29.1715730Z       activestorage (= 8.0.2)
+2026-01-21T10:17:29.1716085Z       activesupport (= 8.0.2)
+2026-01-21T10:17:29.1716424Z       mail (>= 2.8.0)
+2026-01-21T10:17:29.1716730Z     actionmailer (8.0.2)
+2026-01-21T10:17:29.1717076Z       actionpack (= 8.0.2)
+2026-01-21T10:17:29.1717411Z       actionview (= 8.0.2)
+2026-01-21T10:17:29.1717769Z       activejob (= 8.0.2)
+2026-01-21T10:17:29.1718145Z       activesupport (= 8.0.2)
+2026-01-21T10:17:29.1718526Z       mail (>= 2.8.0)
+2026-01-21T10:17:29.1718893Z       rails-dom-testing (~> 2.2)
+2026-01-21T10:17:29.1719290Z     actionpack (8.0.2)
+2026-01-21T10:17:29.1719661Z       actionview (= 8.0.2)
+2026-01-21T10:17:29.1720018Z       activesupport (= 8.0.2)
+2026-01-21T10:17:29.1720389Z       nokogiri (>= 1.8.5)
+2026-01-21T10:17:29.1720734Z       rack (>= 2.2.4)
+2026-01-21T10:17:29.1721079Z       rack-session (>= 1.0.1)
+2026-01-21T10:17:29.1721452Z       rack-test (>= 0.6.3)
+2026-01-21T10:17:29.1721851Z       rails-dom-testing (~> 2.2)
+2026-01-21T10:17:29.1722282Z       rails-html-sanitizer (~> 1.6)
+2026-01-21T10:17:29.1722731Z       useragent (~> 0.16)
+2026-01-21T10:17:29.1723102Z     actiontext (8.0.2)
+2026-01-21T10:17:29.1723447Z       actionpack (= 8.0.2)
+2026-01-21T10:17:29.1723818Z       activerecord (= 8.0.2)
+2026-01-21T10:17:29.1724188Z       activestorage (= 8.0.2)
+2026-01-21T10:17:29.1724833Z       activesupport (= 8.0.2)
+2026-01-21T10:17:29.1725222Z       globalid (>= 0.6.0)
+2026-01-21T10:17:29.1725590Z       nokogiri (>= 1.8.5)
+2026-01-21T10:17:29.1725934Z     actionview (8.0.2)
+2026-01-21T10:17:29.1726292Z       activesupport (= 8.0.2)
+2026-01-21T10:17:29.1726662Z       builder (~> 3.1)
+2026-01-21T10:17:29.1726999Z       erubi (~> 1.11)
+2026-01-21T10:17:29.1727365Z       rails-dom-testing (~> 2.2)
+2026-01-21T10:17:29.1727797Z       rails-html-sanitizer (~> 1.6)
+2026-01-21T10:17:29.1728229Z     activejob (8.0.2)
+2026-01-21T10:17:29.1728583Z       activesupport (= 8.0.2)
+2026-01-21T10:17:29.1728993Z       globalid (>= 0.3.6)
+2026-01-21T10:17:29.1729386Z     activemodel (8.0.2)
+2026-01-21T10:17:29.1729875Z       activesupport (= 8.0.2)
+2026-01-21T10:17:29.1730280Z     activerecord (8.0.2)
+2026-01-21T10:17:29.1730651Z       activemodel (= 8.0.2)
+2026-01-21T10:17:29.1731055Z       activesupport (= 8.0.2)
+2026-01-21T10:17:29.1731449Z       timeout (>= 0.4.0)
+2026-01-21T10:17:29.1731806Z     activestorage (8.0.2)
+2026-01-21T10:17:29.1732167Z       actionpack (= 8.0.2)
+2026-01-21T10:17:29.1732543Z       activejob (= 8.0.2)
+2026-01-21T10:17:29.1732907Z       activerecord (= 8.0.2)
+2026-01-21T10:17:29.1733385Z       activesupport (= 8.0.2)
+2026-01-21T10:17:29.1734042Z       marcel (~> 1.0)
+2026-01-21T10:17:29.1734607Z     activesupport (8.0.2)
+2026-01-21T10:17:29.1734981Z       base64
+2026-01-21T10:17:29.1735289Z       benchmark (>= 0.3)
+2026-01-21T10:17:29.1735661Z       bigdecimal
+2026-01-21T10:17:29.1736006Z       concurrent-ruby (~> 1.0, >= 1.3.1)
+2026-01-21T10:17:29.1736458Z       connection_pool (>= 2.2.5)
+2026-01-21T10:17:29.1736852Z       drb
+2026-01-21T10:17:29.1737162Z       i18n (>= 1.6, < 2)
+2026-01-21T10:17:29.1737512Z       logger (>= 1.4.2)
+2026-01-21T10:17:29.1737848Z       minitest (>= 5.1)
+2026-01-21T10:17:29.1738189Z       securerandom (>= 0.3)
+2026-01-21T10:17:29.1738568Z       tzinfo (~> 2.0, >= 2.0.5)
+2026-01-21T10:17:29.1738951Z       uri (>= 0.13.1)
+2026-01-21T10:17:29.1739290Z     addressable (2.8.7)
+2026-01-21T10:17:29.1739653Z       public_suffix (>= 2.0.2, < 7.0)
+2026-01-21T10:17:29.1740032Z     ast (2.4.3)
+2026-01-21T10:17:29.1740360Z     aws-eventstream (1.3.2)
+2026-01-21T10:17:29.1740734Z     aws-partitions (1.1065.0)
+2026-01-21T10:17:29.1741154Z     aws-sdk-core (3.220.1)
+2026-01-21T10:17:29.1741551Z       aws-eventstream (~> 1, >= 1.3.0)
+2026-01-21T10:17:29.1741995Z       aws-partitions (~> 1, >= 1.992.0)
+2026-01-21T10:17:29.1742414Z       aws-sigv4 (~> 1.9)
+2026-01-21T10:17:29.1742732Z       base64
+2026-01-21T10:17:29.1743024Z       jmespath (~> 1, >= 1.6.1)
+2026-01-21T10:17:29.1743708Z     aws-sdk-kms (1.99.0)
+2026-01-21T10:17:29.1744128Z       aws-sdk-core (~> 3, >= 3.216.0)
+2026-01-21T10:17:29.1744799Z       aws-sigv4 (~> 1.5)
+2026-01-21T10:17:29.1745180Z     aws-sdk-s3 (1.182.0)
+2026-01-21T10:17:29.1745551Z       aws-sdk-core (~> 3, >= 3.216.0)
+2026-01-21T10:17:29.1745981Z       aws-sdk-kms (~> 1)
+2026-01-21T10:17:29.1746353Z       aws-sigv4 (~> 1.5)
+2026-01-21T10:17:29.1746714Z     aws-sdk-ses (1.82.0)
+2026-01-21T10:17:29.1747091Z       aws-sdk-core (~> 3, >= 3.216.0)
+2026-01-21T10:17:29.1747515Z       aws-sigv4 (~> 1.5)
+2026-01-21T10:17:29.1747879Z     aws-sigv4 (1.11.0)
+2026-01-21T10:17:29.1748260Z       aws-eventstream (~> 1, >= 1.0.2)
+2026-01-21T10:17:29.1748708Z     base64 (0.2.0)
+2026-01-21T10:17:29.1749044Z     bcrypt (3.1.20)
+2026-01-21T10:17:29.1835475Z     bcrypt_pbkdf (1.1.1)
+2026-01-21T10:17:29.1835883Z     benchmark (0.4.0)
+2026-01-21T10:17:29.1836258Z     bigdecimal (3.1.9)
+2026-01-21T10:17:29.1836594Z     bindex (0.8.1)
+2026-01-21T10:17:29.1836931Z     bootsnap (1.18.4)
+2026-01-21T10:17:29.1837274Z       msgpack (~> 1.2)
+2026-01-21T10:17:29.1837641Z     bootstrap5-kaminari-views (0.0.1)
+2026-01-21T10:17:29.1838038Z       kaminari (>= 0.13)
+2026-01-21T10:17:29.1838343Z       rails (>= 3.1)
+2026-01-21T10:17:29.1838622Z     brakeman (7.1.1)
+2026-01-21T10:17:29.1838902Z       racc
+2026-01-21T10:17:29.1839175Z     builder (3.3.0)
+2026-01-21T10:17:29.1839468Z     bullet (8.0.1)
+2026-01-21T10:17:29.1839787Z       activesupport (>= 3.0.0)
+2026-01-21T10:17:29.1840152Z       uniform_notifier (~> 1.11)
+2026-01-21T10:17:29.1840511Z     capybara (3.40.0)
+2026-01-21T10:17:29.1840806Z       addressable
+2026-01-21T10:17:29.1841120Z       matrix
+2026-01-21T10:17:29.1841399Z       mini_mime (>= 0.1.3)
+2026-01-21T10:17:29.1841735Z       nokogiri (~> 1.11)
+2026-01-21T10:17:29.1842063Z       rack (>= 1.6.0)
+2026-01-21T10:17:29.1842380Z       rack-test (>= 0.6.3)
+2026-01-21T10:17:29.1842745Z       regexp_parser (>= 1.5, < 3.0)
+2026-01-21T10:17:29.1843146Z       xpath (~> 3.2)
+2026-01-21T10:17:29.1843501Z     childprocess (5.1.0)
+2026-01-21T10:17:29.1843855Z       logger (~> 1.5)
+2026-01-21T10:17:29.1844206Z     concurrent-ruby (1.3.5)
+2026-01-21T10:17:29.1844971Z     connection_pool (2.5.0)
+2026-01-21T10:17:29.1845361Z     crass (1.0.6)
+2026-01-21T10:17:29.1845693Z     cssbundling-rails (1.4.3)
+2026-01-21T10:17:29.1846089Z       railties (>= 6.0.0)
+2026-01-21T10:17:29.1846449Z     csv (3.3.3)
+2026-01-21T10:17:29.1846772Z     date (3.4.1)
+2026-01-21T10:17:29.1847077Z     debug (1.10.0)
+2026-01-21T10:17:29.1847365Z       irb (~> 1.10)
+2026-01-21T10:17:29.1847682Z       reline (>= 0.3.8)
+2026-01-21T10:17:29.1848007Z     devise (4.9.4)
+2026-01-21T10:17:29.1848627Z       bcrypt (~> 3.0)
+2026-01-21T10:17:29.1848957Z       orm_adapter (~> 0.1)
+2026-01-21T10:17:29.1849324Z       railties (>= 4.1.0)
+2026-01-21T10:17:29.1849686Z       responders
+2026-01-21T10:17:29.1850018Z       warden (~> 1.2.3)
+2026-01-21T10:17:29.1850382Z     devise_invitable (2.0.10)
+2026-01-21T10:17:29.1850777Z       actionmailer (>= 5.0)
+2026-01-21T10:17:29.1851151Z       devise (>= 4.6)
+2026-01-21T10:17:29.1851500Z     diff-lcs (1.6.0)
+2026-01-21T10:17:29.1851846Z     docile (1.4.1)
+2026-01-21T10:17:29.1852166Z     dotenv (3.1.7)
+2026-01-21T10:17:29.1852480Z     drb (2.2.1)
+2026-01-21T10:17:29.1852760Z     ed25519 (1.3.0)
+2026-01-21T10:17:29.1853064Z     erubi (1.13.1)
+2026-01-21T10:17:29.1853355Z     et-orbi (1.2.11)
+2026-01-21T10:17:29.1853651Z       tzinfo
+2026-01-21T10:17:29.1853919Z     factory_bot (6.5.1)
+2026-01-21T10:17:29.1854253Z       activesupport (>= 6.1.0)
+2026-01-21T10:17:29.1854837Z     factory_bot_rails (6.4.4)
+2026-01-21T10:17:29.1855179Z       factory_bot (~> 6.5)
+2026-01-21T10:17:29.1855528Z       railties (>= 5.0.0)
+2026-01-21T10:17:29.1855852Z     faker (3.5.1)
+2026-01-21T10:17:29.1856139Z       i18n (>= 1.8.11, < 2)
+2026-01-21T10:17:29.1856455Z     faraday (2.12.2)
+2026-01-21T10:17:29.1856783Z       faraday-net_http (>= 2.0, < 3.5)
+2026-01-21T10:17:29.1857161Z       json
+2026-01-21T10:17:29.1857429Z       logger
+2026-01-21T10:17:29.1857921Z     faraday-net_http (3.4.0)
+2026-01-21T10:17:29.1858296Z       net-http (>= 0.5.0)
+2026-01-21T10:17:29.1858622Z     fugit (1.11.1)
+2026-01-21T10:17:29.1858900Z       et-orbi (~> 1, >= 1.2.11)
+2026-01-21T10:17:29.1859218Z       raabro (~> 1.4)
+2026-01-21T10:17:29.1859530Z     globalid (1.2.1)
+2026-01-21T10:17:29.1859835Z       activesupport (>= 6.1)
+2026-01-21T10:17:29.1860186Z     good_job (4.9.3)
+2026-01-21T10:17:29.1860501Z       activejob (>= 6.1.0)
+2026-01-21T10:17:29.1860851Z       activerecord (>= 6.1.0)
+2026-01-21T10:17:29.1861234Z       concurrent-ruby (>= 1.3.1)
+2026-01-21T10:17:29.1861613Z       fugit (>= 1.11.0)
+2026-01-21T10:17:29.1861956Z       railties (>= 6.1.0)
+2026-01-21T10:17:29.1862284Z       thor (>= 1.0.0)
+2026-01-21T10:17:29.1862633Z     google-cloud-env (2.2.2)
+2026-01-21T10:17:29.1862994Z       base64 (~> 0.2)
+2026-01-21T10:17:29.1863304Z       faraday (>= 1.0, < 3.a)
+2026-01-21T10:17:29.1863681Z     google-logging-utils (0.1.0)
+2026-01-21T10:17:29.1864023Z     googleauth (1.14.0)
+2026-01-21T10:17:29.1864806Z       faraday (>= 1.0, < 3.a)
+2026-01-21T10:17:29.1865269Z       google-cloud-env (~> 2.2)
+2026-01-21T10:17:29.1865734Z       google-logging-utils (~> 0.1)
+2026-01-21T10:17:29.1866121Z       jwt (>= 1.4, < 3.0)
+2026-01-21T10:17:29.1866536Z       multi_json (~> 1.11)
+2026-01-21T10:17:29.1866897Z       os (>= 0.9, < 2.0)
+2026-01-21T10:17:29.1867197Z       signet (>= 0.16, < 2.a)
+2026-01-21T10:17:29.1867504Z     i18n (1.14.7)
+2026-01-21T10:17:29.1867777Z       concurrent-ruby (~> 1.0)
+2026-01-21T10:17:29.1868136Z     importmap-rails (2.1.0)
+2026-01-21T10:17:29.1868485Z       actionpack (>= 6.0.0)
+2026-01-21T10:17:29.1868833Z       activesupport (>= 6.0.0)
+2026-01-21T10:17:29.1869175Z       railties (>= 6.0.0)
+2026-01-21T10:17:29.1869489Z     io-console (0.8.0)
+2026-01-21T10:17:29.1869779Z     irb (1.15.1)
+2026-01-21T10:17:29.1870131Z       pp (>= 0.6.0)
+2026-01-21T10:17:29.1870448Z       rdoc (>= 4.0.0)
+2026-01-21T10:17:29.1870753Z       reline (>= 0.4.2)
+2026-01-21T10:17:29.1871089Z     jbuilder (2.13.0)
+2026-01-21T10:17:29.1871415Z       actionview (>= 5.0.0)
+2026-01-21T10:17:29.1871780Z       activesupport (>= 5.0.0)
+2026-01-21T10:17:29.1872149Z     jmespath (1.6.2)
+2026-01-21T10:17:29.1872475Z     json (2.10.2)
+2026-01-21T10:17:29.1872779Z     jwt (2.10.1)
+2026-01-21T10:17:29.1873084Z       base64
+2026-01-21T10:17:29.1873377Z     kamal (2.5.3)
+2026-01-21T10:17:29.1873691Z       activesupport (>= 7.0)
+2026-01-21T10:17:29.1874052Z       base64 (~> 0.2)
+2026-01-21T10:17:29.1874548Z       bcrypt_pbkdf (~> 1.0)
+2026-01-21T10:17:29.1874921Z       concurrent-ruby (~> 1.2)
+2026-01-21T10:17:29.1875287Z       dotenv (~> 3.1)
+2026-01-21T10:17:29.1875895Z       ed25519 (~> 1.2)
+2026-01-21T10:17:29.1876196Z       net-ssh (~> 7.3)
+2026-01-21T10:17:29.1876518Z       sshkit (>= 1.23.0, < 2.0)
+2026-01-21T10:17:29.1876864Z       thor (~> 1.3)
+2026-01-21T10:17:29.1877176Z       zeitwerk (>= 2.6.18, < 3.0)
+2026-01-21T10:17:29.1877547Z     kaminari (1.2.2)
+2026-01-21T10:17:29.1877874Z       activesupport (>= 4.1.0)
+2026-01-21T10:17:29.1878264Z       kaminari-actionview (= 1.2.2)
+2026-01-21T10:17:29.1878694Z       kaminari-activerecord (= 1.2.2)
+2026-01-21T10:17:29.1879127Z       kaminari-core (= 1.2.2)
+2026-01-21T10:17:29.1879515Z     kaminari-actionview (1.2.2)
+2026-01-21T10:17:29.1879884Z       actionview
+2026-01-21T10:17:29.1880191Z       kaminari-core (= 1.2.2)
+2026-01-21T10:17:29.1880569Z     kaminari-activerecord (1.2.2)
+2026-01-21T10:17:29.1881010Z       activerecord
+2026-01-21T10:17:29.1881366Z       kaminari-core (= 1.2.2)
+2026-01-21T10:17:29.1881717Z     kaminari-core (1.2.2)
+2026-01-21T10:17:29.1882135Z     language_server-protocol (3.17.0.4)
+2026-01-21T10:17:29.1882573Z     launchy (3.1.1)
+2026-01-21T10:17:29.1882880Z       addressable (~> 2.8)
+2026-01-21T10:17:29.1883254Z       childprocess (~> 5.0)
+2026-01-21T10:17:29.1883610Z       logger (~> 1.6)
+2026-01-21T10:17:29.1883948Z     letter_opener (1.10.0)
+2026-01-21T10:17:29.1884494Z       launchy (>= 2.2, < 4)
+2026-01-21T10:17:29.1885115Z     letter_opener_web (3.0.0)
+2026-01-21T10:17:29.1885537Z       actionmailer (>= 6.1)
+2026-01-21T10:17:29.1885912Z       letter_opener (~> 1.9)
+2026-01-21T10:17:29.1886235Z       railties (>= 6.1)
+2026-01-21T10:17:29.1886437Z       rexml
+2026-01-21T10:17:29.1886609Z     lint_roller (1.1.0)
+2026-01-21T10:17:29.1886788Z     logger (1.6.6)
+2026-01-21T10:17:29.1886968Z     loofah (2.24.0)
+2026-01-21T10:17:29.1887142Z       crass (~> 1.0.2)
+2026-01-21T10:17:29.1887417Z       nokogiri (>= 1.12.0)
+2026-01-21T10:17:29.1887604Z     mail (2.8.1)
+2026-01-21T10:17:29.1887786Z       mini_mime (>= 0.1.1)
+2026-01-21T10:17:29.1887973Z       net-imap
+2026-01-21T10:17:29.1888162Z       net-pop
+2026-01-21T10:17:29.1888325Z       net-smtp
+2026-01-21T10:17:29.1888497Z     marcel (1.0.4)
+2026-01-21T10:17:29.1888664Z     matrix (0.4.2)
+2026-01-21T10:17:29.1888840Z     mini_mime (1.1.5)
+2026-01-21T10:17:29.1889018Z     minitest (5.25.5)
+2026-01-21T10:17:29.1889199Z     msgpack (1.8.0)
+2026-01-21T10:17:29.1889383Z     multi_json (1.15.0)
+2026-01-21T10:17:29.1889567Z     net-http (0.6.0)
+2026-01-21T10:17:29.1889742Z       uri
+2026-01-21T10:17:29.1889894Z     net-imap (0.5.6)
+2026-01-21T10:17:29.1890066Z       date
+2026-01-21T10:17:29.1890223Z       net-protocol
+2026-01-21T10:17:29.1890395Z     net-pop (0.1.2)
+2026-01-21T10:17:29.1890564Z       net-protocol
+2026-01-21T10:17:29.1890741Z     net-protocol (0.2.2)
+2026-01-21T10:17:29.1890927Z       timeout
+2026-01-21T10:17:29.1891092Z     net-scp (4.1.0)
+2026-01-21T10:17:29.1891269Z       net-ssh (>= 2.6.5, < 8.0.0)
+2026-01-21T10:17:29.1891484Z     net-sftp (4.0.0)
+2026-01-21T10:17:29.1891667Z       net-ssh (>= 5.0.0, < 8.0.0)
+2026-01-21T10:17:29.1891874Z     net-smtp (0.5.1)
+2026-01-21T10:17:29.1892051Z       net-protocol
+2026-01-21T10:17:29.1892213Z     net-ssh (7.3.0)
+2026-01-21T10:17:29.1892386Z     nio4r (2.7.4)
+2026-01-21T10:17:29.1892573Z     nokogiri (1.18.6-aarch64-linux-gnu)
+2026-01-21T10:17:29.1892804Z       racc (~> 1.4)
+2026-01-21T10:17:29.1892996Z     nokogiri (1.18.6-aarch64-linux-musl)
+2026-01-21T10:17:29.1893228Z       racc (~> 1.4)
+2026-01-21T10:17:29.1893407Z     nokogiri (1.18.6-arm-linux-gnu)
+2026-01-21T10:17:29.1893628Z       racc (~> 1.4)
+2026-01-21T10:17:29.1893809Z     nokogiri (1.18.6-arm-linux-musl)
+2026-01-21T10:17:29.1894024Z       racc (~> 1.4)
+2026-01-21T10:17:29.1894208Z     nokogiri (1.18.6-arm64-darwin)
+2026-01-21T10:17:29.1894729Z       racc (~> 1.4)
+2026-01-21T10:17:29.1894934Z     nokogiri (1.18.6-x86_64-linux-gnu)
+2026-01-21T10:17:29.1895160Z       racc (~> 1.4)
+2026-01-21T10:17:29.1895348Z     nokogiri (1.18.6-x86_64-linux-musl)
+2026-01-21T10:17:29.1895567Z       racc (~> 1.4)
+2026-01-21T10:17:29.1895959Z     orm_adapter (0.5.0)
+2026-01-21T10:17:29.1896144Z     os (1.1.4)
+2026-01-21T10:17:29.1896313Z     ostruct (0.6.1)
+2026-01-21T10:17:29.1896484Z     parallel (1.26.3)
+2026-01-21T10:17:29.1896676Z     parser (3.3.8.0)
+2026-01-21T10:17:29.1896855Z       ast (~> 2.4.1)
+2026-01-21T10:17:29.1897013Z       racc
+2026-01-21T10:17:29.1897179Z     pg (1.5.9)
+2026-01-21T10:17:29.1897344Z     pp (0.6.2)
+2026-01-21T10:17:29.1897513Z       prettyprint
+2026-01-21T10:17:29.1897698Z     prettyprint (0.2.0)
+2026-01-21T10:17:29.1897883Z     prism (1.4.0)
+2026-01-21T10:17:29.1898069Z     propshaft (1.1.0)
+2026-01-21T10:17:29.1898253Z       actionpack (>= 7.0.0)
+2026-01-21T10:17:29.1898459Z       activesupport (>= 7.0.0)
+2026-01-21T10:17:29.1898660Z       rack
+2026-01-21T10:17:29.1898817Z       railties (>= 7.0.0)
+2026-01-21T10:17:29.1899011Z     psych (5.2.3)
+2026-01-21T10:17:29.1899173Z       date
+2026-01-21T10:17:29.1899326Z       stringio
+2026-01-21T10:17:29.1899493Z     public_suffix (6.0.1)
+2026-01-21T10:17:29.1899690Z     puma (6.6.0)
+2026-01-21T10:17:29.1899853Z       nio4r (~> 2.0)
+2026-01-21T10:17:29.1900033Z     raabro (1.4.0)
+2026-01-21T10:17:29.1900195Z     racc (1.8.1)
+2026-01-21T10:17:29.1900358Z     rack (3.1.12)
+2026-01-21T10:17:29.1900526Z     rack-session (2.1.0)
+2026-01-21T10:17:29.1900718Z       base64 (>= 0.1.0)
+2026-01-21T10:17:29.1901009Z       rack (>= 3.0.0)
+2026-01-21T10:17:29.1901189Z     rack-test (2.2.0)
+2026-01-21T10:17:29.1901363Z       rack (>= 1.3)
+2026-01-21T10:17:29.1901525Z     rackup (2.2.1)
+2026-01-21T10:17:29.1901691Z       rack (>= 3)
+2026-01-21T10:17:29.1901848Z     rails (8.0.2)
+2026-01-21T10:17:29.1902018Z       actioncable (= 8.0.2)
+2026-01-21T10:17:29.1902218Z       actionmailbox (= 8.0.2)
+2026-01-21T10:17:29.1902433Z       actionmailer (= 8.0.2)
+2026-01-21T10:17:29.1902634Z       actionpack (= 8.0.2)
+2026-01-21T10:17:29.1902830Z       actiontext (= 8.0.2)
+2026-01-21T10:17:29.1903018Z       actionview (= 8.0.2)
+2026-01-21T10:17:29.1903211Z       activejob (= 8.0.2)
+2026-01-21T10:17:29.1903407Z       activemodel (= 8.0.2)
+2026-01-21T10:17:29.1903602Z       activerecord (= 8.0.2)
+2026-01-21T10:17:29.1903814Z       activestorage (= 8.0.2)
+2026-01-21T10:17:29.1904018Z       activesupport (= 8.0.2)
+2026-01-21T10:17:29.1904222Z       bundler (>= 1.15.0)
+2026-01-21T10:17:29.1904640Z       railties (= 8.0.2)
+2026-01-21T10:17:29.1904863Z     rails-controller-testing (1.0.5)
+2026-01-21T10:17:29.1905105Z       actionpack (>= 5.0.1.rc1)
+2026-01-21T10:17:29.1905321Z       actionview (>= 5.0.1.rc1)
+2026-01-21T10:17:29.1905533Z       activesupport (>= 5.0.1.rc1)
+2026-01-21T10:17:29.1905765Z     rails-dom-testing (2.2.0)
+2026-01-21T10:17:29.1905982Z       activesupport (>= 5.0.0)
+2026-01-21T10:17:29.1906179Z       minitest
+2026-01-21T10:17:29.1906353Z       nokogiri (>= 1.6)
+2026-01-21T10:17:29.1906552Z     rails-html-sanitizer (1.6.2)
+2026-01-21T10:17:29.1906773Z       loofah (~> 2.21)
+2026-01-21T10:17:29.1907119Z       nokogiri (>= 1.15.7, != 1.16.7, != 1.16.6, != 1.16.5, != 1.16.4, != 1.16.3, != 1.16.2, != 1.16.1, != 1.16.0.rc1, != 1.16.0)
+2026-01-21T10:17:29.1907521Z     railties (8.0.2)
+2026-01-21T10:17:29.1907702Z       actionpack (= 8.0.2)
+2026-01-21T10:17:29.1907908Z       activesupport (= 8.0.2)
+2026-01-21T10:17:29.1908102Z       irb (~> 1.13)
+2026-01-21T10:17:29.1908287Z       rackup (>= 1.0.0)
+2026-01-21T10:17:29.1908473Z       rake (>= 12.2)
+2026-01-21T10:17:29.1908644Z       thor (~> 1.0, >= 1.2.2)
+2026-01-21T10:17:29.1908841Z       zeitwerk (~> 2.6)
+2026-01-21T10:17:29.1909017Z     rainbow (3.1.1)
+2026-01-21T10:17:29.1909187Z     rake (13.2.1)
+2026-01-21T10:17:29.1909349Z     ransack (4.3.0)
+2026-01-21T10:17:29.1909525Z       activerecord (>= 6.1.5)
+2026-01-21T10:17:29.1909725Z       activesupport (>= 6.1.5)
+2026-01-21T10:17:29.1909926Z       i18n
+2026-01-21T10:17:29.1910075Z     rdoc (6.13.0)
+2026-01-21T10:17:29.1910244Z       psych (>= 4.0.0)
+2026-01-21T10:17:29.1910427Z     regexp_parser (2.10.0)
+2026-01-21T10:17:29.1910619Z     reline (0.6.0)
+2026-01-21T10:17:29.1910926Z       io-console (~> 0.5)
+2026-01-21T10:17:29.1911119Z     responders (3.1.1)
+2026-01-21T10:17:29.1911305Z       actionpack (>= 5.2)
+2026-01-21T10:17:29.1911489Z       railties (>= 5.2)
+2026-01-21T10:17:29.1911668Z     rexml (3.4.1)
+2026-01-21T10:17:29.1911828Z     rolify (6.0.1)
+2026-01-21T10:17:29.1911994Z     roo (2.10.1)
+2026-01-21T10:17:29.1912161Z       nokogiri (~> 1)
+2026-01-21T10:17:29.1912347Z       rubyzip (>= 1.3.0, < 3.0.0)
+2026-01-21T10:17:29.1912554Z     rspec-core (3.13.3)
+2026-01-21T10:17:29.1912748Z       rspec-support (~> 3.13.0)
+2026-01-21T10:17:29.1912967Z     rspec-expectations (3.13.3)
+2026-01-21T10:17:29.1913178Z       diff-lcs (>= 1.2.0, < 2.0)
+2026-01-21T10:17:29.1913392Z       rspec-support (~> 3.13.0)
+2026-01-21T10:17:29.1913593Z     rspec-mocks (3.13.2)
+2026-01-21T10:17:29.1913790Z       diff-lcs (>= 1.2.0, < 2.0)
+2026-01-21T10:17:29.1913995Z       rspec-support (~> 3.13.0)
+2026-01-21T10:17:29.1914199Z     rspec-rails (7.1.1)
+2026-01-21T10:17:29.1914682Z       actionpack (>= 7.0)
+2026-01-21T10:17:29.1914942Z       activesupport (>= 7.0)
+2026-01-21T10:17:29.1915144Z       railties (>= 7.0)
+2026-01-21T10:17:29.1915334Z       rspec-core (~> 3.13)
+2026-01-21T10:17:29.1915539Z       rspec-expectations (~> 3.13)
+2026-01-21T10:17:29.1915768Z       rspec-mocks (~> 3.13)
+2026-01-21T10:17:29.1915975Z       rspec-support (~> 3.13)
+2026-01-21T10:17:29.1916311Z     rspec-support (3.13.2)
+2026-01-21T10:17:29.1916520Z     rubocop (1.74.0)
+2026-01-21T10:17:29.1916693Z       json (~> 2.3)
+2026-01-21T10:17:29.1916896Z       language_server-protocol (~> 3.17.0.2)
+2026-01-21T10:17:29.1917141Z       lint_roller (~> 1.1.0)
+2026-01-21T10:17:29.1917347Z       parallel (~> 1.10)
+2026-01-21T10:17:29.1917536Z       parser (>= 3.3.0.2)
+2026-01-21T10:17:29.1917731Z       rainbow (>= 2.2.2, < 4.0)
+2026-01-21T10:17:29.1917937Z       regexp_parser (>= 2.9.3, < 3.0)
+2026-01-21T10:17:29.1918169Z       rubocop-ast (>= 1.38.0, < 2.0)
+2026-01-21T10:17:29.1918400Z       ruby-progressbar (~> 1.7)
+2026-01-21T10:17:29.1918631Z       unicode-display_width (>= 2.4.0, < 4.0)
+2026-01-21T10:17:29.1918880Z     rubocop-ast (1.44.1)
+2026-01-21T10:17:29.1919070Z       parser (>= 3.3.7.2)
+2026-01-21T10:17:29.1919259Z       prism (~> 1.4)
+2026-01-21T10:17:29.1919444Z     rubocop-factory_bot (2.27.1)
+2026-01-21T10:17:29.1919657Z       lint_roller (~> 1.1)
+2026-01-21T10:17:29.1919855Z       rubocop (~> 1.72, >= 1.72.1)
+2026-01-21T10:17:29.1920079Z     rubocop-performance (1.24.0)
+2026-01-21T10:17:29.1920291Z       lint_roller (~> 1.1)
+2026-01-21T10:17:29.1920485Z       rubocop (>= 1.72.1, < 2.0)
+2026-01-21T10:17:29.1920691Z       rubocop-ast (>= 1.38.0, < 2.0)
+2026-01-21T10:17:29.1920904Z     rubocop-rails (2.30.3)
+2026-01-21T10:17:29.1921104Z       activesupport (>= 4.2.0)
+2026-01-21T10:17:29.1921305Z       lint_roller (~> 1.1)
+2026-01-21T10:17:29.1921491Z       rack (>= 1.1)
+2026-01-21T10:17:29.1921661Z       rubocop (>= 1.72.1, < 2.0)
+2026-01-21T10:17:29.1921868Z       rubocop-ast (>= 1.38.0, < 2.0)
+2026-01-21T10:17:29.1922092Z     rubocop-rails-omakase (1.1.0)
+2026-01-21T10:17:29.1922317Z       rubocop (>= 1.72)
+2026-01-21T10:17:29.1922513Z       rubocop-performance (>= 1.24)
+2026-01-21T10:17:29.1922743Z       rubocop-rails (>= 2.30)
+2026-01-21T10:17:29.1922954Z     rubocop-rake (0.7.1)
+2026-01-21T10:17:29.1923141Z       lint_roller (~> 1.1)
+2026-01-21T10:17:29.1923333Z       rubocop (>= 1.72.1)
+2026-01-21T10:17:29.1923528Z     rubocop-rspec (3.5.0)
+2026-01-21T10:17:29.1923728Z       lint_roller (~> 1.1)
+2026-01-21T10:17:29.1923917Z       rubocop (~> 1.72, >= 1.72.1)
+2026-01-21T10:17:29.1924131Z     rubocop-slim (0.2.8)
+2026-01-21T10:17:29.1924492Z       rubocop (~> 1.45)
+2026-01-21T10:17:29.1924745Z       slimi (~> 0.7)
+2026-01-21T10:17:29.1924932Z     ruby-progressbar (1.13.0)
+2026-01-21T10:17:29.1925151Z     rubyzip (2.4.1)
+2026-01-21T10:17:29.1925355Z     securerandom (0.4.1)
+2026-01-21T10:17:29.1925556Z     selenium-webdriver (4.30.1)
+2026-01-21T10:17:29.1925763Z       base64 (~> 0.2)
+2026-01-21T10:17:29.1925936Z       logger (~> 1.4)
+2026-01-21T10:17:29.1926251Z       rexml (~> 3.2, >= 3.2.5)
+2026-01-21T10:17:29.1926450Z       rubyzip (>= 1.2.2, < 3.0)
+2026-01-21T10:17:29.1926654Z       websocket (~> 1.0)
+2026-01-21T10:17:29.1926839Z     signet (0.19.0)
+2026-01-21T10:17:29.1927020Z       addressable (~> 2.8)
+2026-01-21T10:17:29.1927214Z       faraday (>= 0.17.5, < 3.a)
+2026-01-21T10:17:29.1927428Z       jwt (>= 1.5, < 3.0)
+2026-01-21T10:17:29.1927617Z       multi_json (~> 1.10)
+2026-01-21T10:17:29.1927817Z     simple_form (5.3.1)
+2026-01-21T10:17:29.1928010Z       actionpack (>= 5.2)
+2026-01-21T10:17:29.1928200Z       activemodel (>= 5.2)
+2026-01-21T10:17:29.1928396Z     simplecov (0.22.0)
+2026-01-21T10:17:29.1928577Z       docile (~> 1.1)
+2026-01-21T10:17:29.1928766Z       simplecov-html (~> 0.11)
+2026-01-21T10:17:29.1928988Z       simplecov_json_formatter (~> 0.1)
+2026-01-21T10:17:29.1929237Z     simplecov-html (0.13.1)
+2026-01-21T10:17:29.1929446Z     simplecov_json_formatter (0.1.4)
+2026-01-21T10:17:29.1929669Z     slim (5.2.1)
+2026-01-21T10:17:29.1929842Z       temple (~> 0.10.0)
+2026-01-21T10:17:29.1930026Z       tilt (>= 2.1.0)
+2026-01-21T10:17:29.1930201Z     slimi (0.7.5)
+2026-01-21T10:17:29.1930361Z       temple
+2026-01-21T10:17:29.1930519Z       thor
+2026-01-21T10:17:29.1930666Z       tilt
+2026-01-21T10:17:29.1930823Z     solid_cable (3.0.7)
+2026-01-21T10:17:29.1931118Z       actioncable (>= 7.2)
+2026-01-21T10:17:29.1931318Z       activejob (>= 7.2)
+2026-01-21T10:17:29.1931508Z       activerecord (>= 7.2)
+2026-01-21T10:17:29.1931701Z       railties (>= 7.2)
+2026-01-21T10:17:29.1931880Z     solid_cache (1.0.7)
+2026-01-21T10:17:29.1932063Z       activejob (>= 7.2)
+2026-01-21T10:17:29.1932249Z       activerecord (>= 7.2)
+2026-01-21T10:17:29.1932443Z       railties (>= 7.2)
+2026-01-21T10:17:29.1932625Z     solid_queue (1.1.4)
+2026-01-21T10:17:29.1932804Z       activejob (>= 7.1)
+2026-01-21T10:17:29.1932995Z       activerecord (>= 7.1)
+2026-01-21T10:17:29.1933192Z       concurrent-ruby (>= 1.3.1)
+2026-01-21T10:17:29.1933400Z       fugit (~> 1.11.0)
+2026-01-21T10:17:29.1933581Z       railties (>= 7.1)
+2026-01-21T10:17:29.1933757Z       thor (~> 1.3.1)
+2026-01-21T10:17:29.1933926Z     sshkit (1.24.0)
+2026-01-21T10:17:29.1934092Z       base64
+2026-01-21T10:17:29.1934242Z       logger
+2026-01-21T10:17:29.1934639Z       net-scp (>= 1.1.2)
+2026-01-21T10:17:29.1934830Z       net-sftp (>= 2.1.2)
+2026-01-21T10:17:29.1935030Z       net-ssh (>= 2.8.0)
+2026-01-21T10:17:29.1935214Z       ostruct
+2026-01-21T10:17:29.1935378Z     stimulus-rails (1.3.4)
+2026-01-21T10:17:29.1935576Z       railties (>= 6.0.0)
+2026-01-21T10:17:29.1935760Z     stringio (3.1.6)
+2026-01-21T10:17:29.1935937Z     temple (0.10.3)
+2026-01-21T10:17:29.1936100Z     thor (1.3.2)
+2026-01-21T10:17:29.1936266Z     thruster (0.1.12)
+2026-01-21T10:17:29.1936455Z     thruster (0.1.12-aarch64-linux)
+2026-01-21T10:17:29.1936688Z     thruster (0.1.12-arm64-darwin)
+2026-01-21T10:17:29.1936911Z     thruster (0.1.12-x86_64-linux)
+2026-01-21T10:17:29.1937120Z     tilt (2.6.0)
+2026-01-21T10:17:29.1937291Z     timeout (0.4.3)
+2026-01-21T10:17:29.1937472Z     turbo-rails (2.0.13)
+2026-01-21T10:17:29.1937668Z       actionpack (>= 7.1.0)
+2026-01-21T10:17:29.1937862Z       railties (>= 7.1.0)
+2026-01-21T10:17:29.1938052Z     tzinfo (2.0.6)
+2026-01-21T10:17:29.1938242Z       concurrent-ruby (~> 1.0)
+2026-01-21T10:17:29.1938459Z     unicode-display_width (3.1.4)
+2026-01-21T10:17:29.1938692Z       unicode-emoji (~> 4.0, >= 4.0.4)
+2026-01-21T10:17:29.1938920Z     unicode-emoji (4.0.4)
+2026-01-21T10:17:29.1939121Z     uniform_notifier (1.16.0)
+2026-01-21T10:17:29.1939315Z     uri (1.0.3)
+2026-01-21T10:17:29.1939486Z     useragent (0.16.11)
+2026-01-21T10:17:29.1939664Z     warden (1.2.9)
+2026-01-21T10:17:29.1939834Z       rack (>= 2.0.9)
+2026-01-21T10:17:29.1940013Z     web-console (4.2.1)
+2026-01-21T10:17:29.1940205Z       actionview (>= 6.0.0)
+2026-01-21T10:17:29.1940407Z       activemodel (>= 6.0.0)
+2026-01-21T10:17:29.1940604Z       bindex (>= 0.4.0)
+2026-01-21T10:17:29.1940784Z       railties (>= 6.0.0)
+2026-01-21T10:17:29.1941132Z     websocket (1.2.11)
+2026-01-21T10:17:29.1941322Z     websocket-driver (0.7.7)
+2026-01-21T10:17:29.1941516Z       base64
+2026-01-21T10:17:29.1941695Z       websocket-extensions (>= 0.1.0)
+2026-01-21T10:17:29.1941933Z     websocket-extensions (0.1.5)
+2026-01-21T10:17:29.1942149Z     xpath (3.2.0)
+2026-01-21T10:17:29.1942320Z       nokogiri (~> 1.8)
+2026-01-21T10:17:29.1942501Z     zeitwerk (2.7.2)
+2026-01-21T10:17:29.1942614Z 
+2026-01-21T10:17:29.1942691Z PLATFORMS
+2026-01-21T10:17:29.1942854Z   aarch64-linux
+2026-01-21T10:17:29.1943030Z   aarch64-linux-gnu
+2026-01-21T10:17:29.1943204Z   aarch64-linux-musl
+2026-01-21T10:17:29.1943382Z   arm-linux-gnu
+2026-01-21T10:17:29.1943549Z   arm-linux-musl
+2026-01-21T10:17:29.1943721Z   arm64-darwin-23
+2026-01-21T10:17:29.1943886Z   arm64-darwin-24
+2026-01-21T10:17:29.1944049Z   arm64-darwin-25
+2026-01-21T10:17:29.1944208Z   x86_64-linux
+2026-01-21T10:17:29.1944479Z   x86_64-linux-gnu
+2026-01-21T10:17:29.1944651Z   x86_64-linux-musl
+2026-01-21T10:17:29.1944768Z 
+2026-01-21T10:17:29.1944837Z DEPENDENCIES
+2026-01-21T10:17:29.1945001Z   annotate!
+2026-01-21T10:17:29.1945154Z   aws-sdk-s3
+2026-01-21T10:17:29.1945315Z   aws-sdk-ses
+2026-01-21T10:17:29.1945472Z   bootsnap
+2026-01-21T10:17:29.1945650Z   bootstrap5-kaminari-views
+2026-01-21T10:17:29.1945850Z   brakeman
+2026-01-21T10:17:29.1946002Z   bullet
+2026-01-21T10:17:29.1946326Z   capybara
+2026-01-21T10:17:29.1946491Z   cssbundling-rails
+2026-01-21T10:17:29.1946660Z   csv
+2026-01-21T10:17:29.1946816Z   debug
+2026-01-21T10:17:29.1946961Z   devise
+2026-01-21T10:17:29.1947115Z   devise_invitable
+2026-01-21T10:17:29.1947287Z   factory_bot_rails
+2026-01-21T10:17:29.1947454Z   faker
+2026-01-21T10:17:29.1947598Z   good_job
+2026-01-21T10:17:29.1947756Z   googleauth
+2026-01-21T10:17:29.1947914Z   html2slim!
+2026-01-21T10:17:29.1948073Z   importmap-rails
+2026-01-21T10:17:29.1948242Z   jbuilder
+2026-01-21T10:17:29.1948387Z   kamal
+2026-01-21T10:17:29.1948534Z   kaminari
+2026-01-21T10:17:29.1948686Z   letter_opener_web
+2026-01-21T10:17:29.1948869Z   pg (~> 1.1)
+2026-01-21T10:17:29.1949030Z   propshaft
+2026-01-21T10:17:29.1949190Z   puma (>= 5.0)
+2026-01-21T10:17:29.1949351Z   rails (~> 8.0.2)
+2026-01-21T10:17:29.1949538Z   rails-controller-testing
+2026-01-21T10:17:29.1949734Z   ransack
+2026-01-21T10:17:29.1949886Z   rolify
+2026-01-21T10:17:29.1950029Z   roo
+2026-01-21T10:17:29.1950188Z   rspec-rails
+2026-01-21T10:17:29.1950349Z   rubocop
+2026-01-21T10:17:29.1950504Z   rubocop-factory_bot
+2026-01-21T10:17:29.1950698Z   rubocop-performance
+2026-01-21T10:17:29.1950878Z   rubocop-rails
+2026-01-21T10:17:29.1951056Z   rubocop-rails-omakase
+2026-01-21T10:17:29.1951243Z   rubocop-rake
+2026-01-21T10:17:29.1951411Z   rubocop-rspec
+2026-01-21T10:17:29.1951576Z   rubocop-slim
+2026-01-21T10:17:29.1951745Z   selenium-webdriver
+2026-01-21T10:17:29.1951920Z   simple_form
+2026-01-21T10:17:29.1952081Z   simplecov
+2026-01-21T10:17:29.1952232Z   slim
+2026-01-21T10:17:29.1952383Z   solid_cable
+2026-01-21T10:17:29.1952537Z   solid_cache
+2026-01-21T10:17:29.1952700Z   solid_queue
+2026-01-21T10:17:29.1952861Z   stimulus-rails
+2026-01-21T10:17:29.1953022Z   thruster
+2026-01-21T10:17:29.1953179Z   turbo-rails
+2026-01-21T10:17:29.1953331Z   tzinfo-data
+2026-01-21T10:17:29.1953487Z   web-console
+2026-01-21T10:17:29.1953581Z 
+2026-01-21T10:17:29.1953649Z BUNDLED WITH
+2026-01-21T10:17:29.1953803Z    2.6.2
+2026-01-21T10:17:29.1954226Z ##[endgroup]
+2026-01-21T10:17:29.1955503Z Cache key: setup-ruby-bundler-cache-v6-ubuntu-24.04-x64-ruby-3.4.2-wd-/home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager-with--without--only--Gemfile.lock-23158416ca02e043bf43fb3ce4f4f53514e9fbc63e0f5ffeae12cafd72fd8c2c
+2026-01-21T10:17:29.3590387Z Cache hit for: setup-ruby-bundler-cache-v6-ubuntu-24.04-x64-ruby-3.4.2-wd-/home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager-with--without--only--Gemfile.lock-23158416ca02e043bf43fb3ce4f4f53514e9fbc63e0f5ffeae12cafd72fd8c2c
+2026-01-21T10:17:30.6058533Z Received 37748736 of 88403049 (42.7%), 35.9 MBs/sec
+2026-01-21T10:17:31.0268413Z Received 88403049 of 88403049 (100.0%), 59.2 MBs/sec
+2026-01-21T10:17:31.0271403Z Cache Size: ~84 MB (88403049 B)
+2026-01-21T10:17:31.0359493Z [command]/usr/bin/tar -xf /home/runner/work/_temp/5695c473-41e3-49ef-8cae-c9776ea2ff75/cache.tzst -P -C /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager --use-compress-program unzstd
+2026-01-21T10:17:31.9219133Z Cache restored successfully
+2026-01-21T10:17:31.9393850Z Found cache for key: setup-ruby-bundler-cache-v6-ubuntu-24.04-x64-ruby-3.4.2-wd-/home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager-with--without--only--Gemfile.lock-23158416ca02e043bf43fb3ce4f4f53514e9fbc63e0f5ffeae12cafd72fd8c2c
+2026-01-21T10:17:31.9408945Z [command]/opt/hostedtoolcache/Ruby/3.4.2/x64/bin/bundle install --jobs 2
+2026-01-21T10:17:32.3123342Z Bundle complete! 52 Gemfile dependencies, 184 gems now installed.
+2026-01-21T10:17:32.3128375Z Bundled gems are installed into `./vendor/bundle`
+2026-01-21T10:17:32.3133413Z 2 installed gems you directly depend on are looking for funding.
+2026-01-21T10:17:32.3133976Z   Run `bundle fund` for details
+2026-01-21T10:17:32.3263979Z Took   3.41 seconds
+2026-01-21T10:17:32.3396924Z ##[group]Run bin/importmap audit
+2026-01-21T10:17:32.3397244Z [36;1mbin/importmap audit[0m
+2026-01-21T10:17:32.3435296Z shell: /usr/bin/bash -e {0}
+2026-01-21T10:17:32.3435549Z ##[endgroup]
+2026-01-21T10:17:36.7739991Z No vulnerable packages found
+2026-01-21T10:17:36.7994887Z Post job cleanup.
+2026-01-21T10:17:36.9111311Z [command]/usr/bin/git version
+2026-01-21T10:17:36.9160892Z git version 2.52.0
+2026-01-21T10:17:36.9209239Z Temporarily overriding HOME='/home/runner/work/_temp/88f6ab55-7d5f-4e58-ad12-3221ed9a96c5' before making global git config changes
+2026-01-21T10:17:36.9211104Z Adding repository directory to the temporary git global config as a safe directory
+2026-01-21T10:17:36.9216267Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager
+2026-01-21T10:17:36.9411139Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-01-21T10:17:36.9445833Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-01-21T10:17:37.0991640Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-01-21T10:17:37.1019038Z http.https://github.com/.extraheader
+2026-01-21T10:17:37.1035542Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-01-21T10:17:37.1452643Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-01-21T10:17:37.1687881Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-01-21T10:17:37.1722878Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-01-21T10:17:37.2072500Z Cleaning up orphan processes

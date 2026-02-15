@@ -1,0 +1,10 @@
+﻿2026-01-21T10:18:54.8051693Z ##[group]Run actions/upload-artifact@v4
+2026-01-21T10:18:54.8051977Z with:
+2026-01-21T10:18:54.8052152Z   name: screenshots
+2026-01-21T10:18:54.8052587Z   path: /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager/tmp/screenshots
+2026-01-21T10:18:54.8053089Z   if-no-files-found: ignore
+2026-01-21T10:18:54.8053314Z   compression-level: 6
+2026-01-21T10:18:54.8053519Z   overwrite: false
+2026-01-21T10:18:54.8053720Z   include-hidden-files: false
+2026-01-21T10:18:54.8053945Z ##[endgroup]
+2026-01-21T10:18:55.0536607Z No files were found with the provided path: /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager/tmp/screenshots. No artifacts will be uploaded.

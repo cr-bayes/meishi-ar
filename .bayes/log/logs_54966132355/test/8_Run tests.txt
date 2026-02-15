@@ -1,0 +1,437 @@
+﻿2026-01-21T10:18:40.9664442Z ##[group]Run rm -rf coverage
+2026-01-21T10:18:40.9664940Z [36;1mrm -rf coverage[0m
+2026-01-21T10:18:40.9665606Z [36;1mbin/bundle exec rspec[0m
+2026-01-21T10:18:40.9711259Z shell: /usr/bin/bash -e {0}
+2026-01-21T10:18:40.9711719Z env:
+2026-01-21T10:18:40.9712022Z   RAILS_ENV: test
+2026-01-21T10:18:40.9712858Z   DATABASE_URL: ***localhost:5432
+2026-01-21T10:18:40.9713433Z   RAILS_MASTER_KEY: ***
+2026-01-21T10:18:40.9713803Z ##[endgroup]
+2026-01-21T10:18:44.2031395Z /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager/vendor/bundle/ruby/3.4.0/gems/activerecord-8.0.2/lib/active_record/associations.rb:1877: warning: already initialized constant User::HABTM_Roles
+2026-01-21T10:18:44.2034254Z /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager/vendor/bundle/ruby/3.4.0/gems/activerecord-8.0.2/lib/active_record/associations.rb:1877: warning: previous definition of HABTM_Roles was here
+2026-01-21T10:18:48.5562396Z ......................................*.......wget を使用して HTML を取得します...
+2026-01-21T10:18:48.9129974Z wgetでHTML取得成功（61065 bytes）
+2026-01-21T10:18:48.9172154Z グループ名一覧（17件）:
+2026-01-21T10:18:48.9172968Z ・AKB48
+2026-01-21T10:18:48.9173665Z ・SKE48
+2026-01-21T10:18:48.9174344Z ・NMB48
+2026-01-21T10:18:48.9174645Z ・HKT48
+2026-01-21T10:18:48.9174915Z ・NGT48
+2026-01-21T10:18:48.9175191Z ・STU48
+2026-01-21T10:18:48.9175668Z ・乃木坂46
+2026-01-21T10:18:48.9175954Z ・櫻坂46
+2026-01-21T10:18:48.9176231Z ・日向坂46
+2026-01-21T10:18:48.9176537Z ・僕が見たかった青空
+2026-01-21T10:18:48.9176825Z ・JKT48
+2026-01-21T10:18:48.9177103Z ・BNK48
+2026-01-21T10:18:48.9177381Z ・MNL48
+2026-01-21T10:18:48.9177643Z ・TSH48
+2026-01-21T10:18:48.9177920Z ・TPE48
+2026-01-21T10:18:48.9178214Z ・CGM48
+2026-01-21T10:18:48.9178479Z ・KLP48
+2026-01-21T10:18:48.9296571Z .wget を使用して HTML を取得します...
+2026-01-21T10:18:49.3406460Z wgetでHTML取得成功（61065 bytes）
+2026-01-21T10:18:49.3442430Z グループ名一覧（17件）:
+2026-01-21T10:18:49.3443285Z ・AKB48
+2026-01-21T10:18:49.3443930Z ・SKE48
+2026-01-21T10:18:49.3444602Z ・NMB48
+2026-01-21T10:18:49.3445862Z ・HKT48
+2026-01-21T10:18:49.3446408Z ・NGT48
+2026-01-21T10:18:49.3446941Z ・STU48
+2026-01-21T10:18:49.3447404Z ・乃木坂46
+2026-01-21T10:18:49.3453709Z ・櫻坂46
+2026-01-21T10:18:49.3454040Z ・日向坂46
+2026-01-21T10:18:49.3454398Z ・僕が見たかった青空
+2026-01-21T10:18:49.3454690Z ・JKT48
+2026-01-21T10:18:49.3454979Z ・BNK48
+2026-01-21T10:18:49.3455251Z ・MNL48
+2026-01-21T10:18:49.3455719Z ・TSH48
+2026-01-21T10:18:49.3455995Z ・TPE48
+2026-01-21T10:18:49.3456274Z ・CGM48
+2026-01-21T10:18:49.3456787Z ・KLP48
+2026-01-21T10:18:49.3643002Z .wget を使用して HTML を取得します...
+2026-01-21T10:18:49.7672116Z wgetでHTML取得成功（61065 bytes）
+2026-01-21T10:18:49.7708957Z グループ名一覧（17件）:
+2026-01-21T10:18:49.7709770Z ・AKB48
+2026-01-21T10:18:49.7710433Z ・SKE48
+2026-01-21T10:18:49.7710980Z ・NMB48
+2026-01-21T10:18:49.7712849Z ・HKT48
+2026-01-21T10:18:49.7713369Z ・NGT48
+2026-01-21T10:18:49.7713836Z ・STU48
+2026-01-21T10:18:49.7714296Z ・乃木坂46
+2026-01-21T10:18:49.7715080Z ・櫻坂46
+2026-01-21T10:18:49.7716062Z ・日向坂46
+2026-01-21T10:18:49.7716787Z ・僕が見たかった青空
+2026-01-21T10:18:49.7717649Z ・JKT48
+2026-01-21T10:18:49.7718184Z ・BNK48
+2026-01-21T10:18:49.7718740Z ・MNL48
+2026-01-21T10:18:49.7719256Z ・TSH48
+2026-01-21T10:18:49.7726231Z ・TPE48
+2026-01-21T10:18:49.7726810Z ・CGM48
+2026-01-21T10:18:49.7727797Z ・KLP48
+2026-01-21T10:18:49.7915788Z .wget を使用して HTML を取得します...
+2026-01-21T10:18:50.1921989Z wgetでHTML取得成功（61065 bytes）
+2026-01-21T10:18:50.1954497Z グループ名一覧（17件）:
+2026-01-21T10:18:50.1955173Z ・AKB48
+2026-01-21T10:18:50.1956053Z ・SKE48
+2026-01-21T10:18:50.1958729Z ・NMB48
+2026-01-21T10:18:50.1959026Z ・HKT48
+2026-01-21T10:18:50.1959303Z ・NGT48
+2026-01-21T10:18:50.1959580Z ・STU48
+2026-01-21T10:18:50.1959858Z ・乃木坂46
+2026-01-21T10:18:50.1960142Z ・櫻坂46
+2026-01-21T10:18:50.1960409Z ・日向坂46
+2026-01-21T10:18:50.1960696Z ・僕が見たかった青空
+2026-01-21T10:18:50.1960973Z ・JKT48
+2026-01-21T10:18:50.1961235Z ・BNK48
+2026-01-21T10:18:50.1961493Z ・MNL48
+2026-01-21T10:18:50.1961747Z ・TSH48
+2026-01-21T10:18:50.1962008Z ・TPE48
+2026-01-21T10:18:50.1962276Z ・CGM48
+2026-01-21T10:18:50.1962539Z ・KLP48
+2026-01-21T10:18:54.5084702Z ...............FFFFFF...FFF...FFF..................FFF...FFF......FFFF............
+2026-01-21T10:18:54.5088692Z 
+2026-01-21T10:18:54.5096250Z Pending: (Failures listed here are expected and do not affect your suite's status)
+2026-01-21T10:18:54.5098000Z 
+2026-01-21T10:18:54.5099028Z   1) ScraperErrorMailer add some examples to (or delete) /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager/spec/mailers/scraper_error_mailer_spec.rb
+2026-01-21T10:18:54.5100339Z      # Not yet implemented
+2026-01-21T10:18:54.5100757Z      # ./spec/mailers/scraper_error_mailer_spec.rb:4
+2026-01-21T10:18:54.5974469Z 
+2026-01-21T10:18:54.5976084Z Failures:
+2026-01-21T10:18:54.5977412Z 
+2026-01-21T10:18:54.5981206Z   1) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 認証API GET /users/sign_in Access-Control-Allow-Originヘッダーが付与されない
+2026-01-21T10:18:54.5991485Z      Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.5993022Z 
+2026-01-21T10:18:54.5994393Z      ActionView::Template::Error:
+2026-01-21T10:18:54.5995063Z        The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.5996310Z      Shared Example Group: "CORSヘッダーが付与されない" called from ./spec/requests/cors_spec.rb:29
+2026-01-21T10:18:54.5997465Z      # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.5998529Z      # ./spec/requests/cors_spec.rb:26:in 'block (5 levels) in <top (required)>'
+2026-01-21T10:18:54.5999213Z      # ------------------
+2026-01-21T10:18:54.5999628Z      # --- Caused by: ---
+2026-01-21T10:18:54.6000071Z      # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6000660Z      #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6001711Z      #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6002682Z 
+2026-01-21T10:18:54.6003605Z   2) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 認証API GET /users/sign_in Access-Control-Allow-Credentialsヘッダーが付与されない
+2026-01-21T10:18:54.6006605Z      Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6007201Z 
+2026-01-21T10:18:54.6007368Z      ActionView::Template::Error:
+2026-01-21T10:18:54.6007904Z        The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6008893Z      Shared Example Group: "CORSヘッダーが付与されない" called from ./spec/requests/cors_spec.rb:29
+2026-01-21T10:18:54.6010009Z      # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6011068Z      # ./spec/requests/cors_spec.rb:26:in 'block (5 levels) in <top (required)>'
+2026-01-21T10:18:54.6011692Z      # ------------------
+2026-01-21T10:18:54.6012044Z      # --- Caused by: ---
+2026-01-21T10:18:54.6012421Z      # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6012928Z      #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6013921Z      #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6015003Z 
+2026-01-21T10:18:54.6016015Z   3) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 認証API GET /users/sign_in Access-Control-Allow-Methodsヘッダーが付与されない
+2026-01-21T10:18:54.6017065Z      Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6017601Z 
+2026-01-21T10:18:54.6017771Z      ActionView::Template::Error:
+2026-01-21T10:18:54.6018289Z        The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6019176Z      Shared Example Group: "CORSヘッダーが付与されない" called from ./spec/requests/cors_spec.rb:29
+2026-01-21T10:18:54.6020183Z      # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6021154Z      # ./spec/requests/cors_spec.rb:26:in 'block (5 levels) in <top (required)>'
+2026-01-21T10:18:54.6022058Z      # ------------------
+2026-01-21T10:18:54.6022392Z      # --- Caused by: ---
+2026-01-21T10:18:54.6022762Z      # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6023299Z      #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6024246Z      #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6025022Z 
+2026-01-21T10:18:54.6025878Z   4) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 認証API POST /users/sign_in Access-Control-Allow-Originヘッダーが付与されない
+2026-01-21T10:18:54.6026859Z      Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6027370Z 
+2026-01-21T10:18:54.6027517Z      ActionView::Template::Error:
+2026-01-21T10:18:54.6028022Z        The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6028886Z      Shared Example Group: "CORSヘッダーが付与されない" called from ./spec/requests/cors_spec.rb:39
+2026-01-21T10:18:54.6029945Z      # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6030962Z      # ./spec/requests/cors_spec.rb:34:in 'block (5 levels) in <top (required)>'
+2026-01-21T10:18:54.6031539Z      # ------------------
+2026-01-21T10:18:54.6031881Z      # --- Caused by: ---
+2026-01-21T10:18:54.6032225Z      # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6032776Z      #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6033708Z      #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6034441Z 
+2026-01-21T10:18:54.6035140Z   5) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 認証API POST /users/sign_in Access-Control-Allow-Credentialsヘッダーが付与されない
+2026-01-21T10:18:54.6036380Z      Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6036910Z 
+2026-01-21T10:18:54.6037063Z      ActionView::Template::Error:
+2026-01-21T10:18:54.6037548Z        The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6038427Z      Shared Example Group: "CORSヘッダーが付与されない" called from ./spec/requests/cors_spec.rb:39
+2026-01-21T10:18:54.6039460Z      # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6040441Z      # ./spec/requests/cors_spec.rb:34:in 'block (5 levels) in <top (required)>'
+2026-01-21T10:18:54.6041002Z      # ------------------
+2026-01-21T10:18:54.6041327Z      # --- Caused by: ---
+2026-01-21T10:18:54.6041681Z      # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6042202Z      #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6043140Z      #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6043827Z 
+2026-01-21T10:18:54.6044489Z   6) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 認証API POST /users/sign_in Access-Control-Allow-Methodsヘッダーが付与されない
+2026-01-21T10:18:54.6105177Z      Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6106295Z 
+2026-01-21T10:18:54.6106512Z      ActionView::Template::Error:
+2026-01-21T10:18:54.6107131Z        The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6108326Z      Shared Example Group: "CORSヘッダーが付与されない" called from ./spec/requests/cors_spec.rb:39
+2026-01-21T10:18:54.6109527Z      # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6110635Z      # ./spec/requests/cors_spec.rb:34:in 'block (5 levels) in <top (required)>'
+2026-01-21T10:18:54.6111384Z      # ------------------
+2026-01-21T10:18:54.6111908Z      # --- Caused by: ---
+2026-01-21T10:18:54.6112393Z      # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6113237Z      #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6114299Z      #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6115096Z 
+2026-01-21T10:18:54.6115992Z   7) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 認証API GET /users/password/new Access-Control-Allow-Originヘッダーが付与されない
+2026-01-21T10:18:54.6117222Z      Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6117766Z 
+2026-01-21T10:18:54.6117992Z      ActionView::Template::Error:
+2026-01-21T10:18:54.6118549Z        The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6119580Z      Shared Example Group: "CORSヘッダーが付与されない" called from ./spec/requests/cors_spec.rb:56
+2026-01-21T10:18:54.6120691Z      # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6121802Z      # ./spec/requests/cors_spec.rb:53:in 'block (5 levels) in <top (required)>'
+2026-01-21T10:18:54.6122600Z      # ------------------
+2026-01-21T10:18:54.6123007Z      # --- Caused by: ---
+2026-01-21T10:18:54.6188655Z      # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6189220Z      #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6190168Z      #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6190883Z 
+2026-01-21T10:18:54.6191677Z   8) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 認証API GET /users/password/new Access-Control-Allow-Credentialsヘッダーが付与されない
+2026-01-21T10:18:54.6192706Z      Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6193206Z 
+2026-01-21T10:18:54.6193353Z      ActionView::Template::Error:
+2026-01-21T10:18:54.6193820Z        The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6194660Z      Shared Example Group: "CORSヘッダーが付与されない" called from ./spec/requests/cors_spec.rb:56
+2026-01-21T10:18:54.6195950Z      # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6197173Z      # ./spec/requests/cors_spec.rb:53:in 'block (5 levels) in <top (required)>'
+2026-01-21T10:18:54.6197730Z      # ------------------
+2026-01-21T10:18:54.6198048Z      # --- Caused by: ---
+2026-01-21T10:18:54.6198394Z      # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6198895Z      #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6199777Z      #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6200454Z 
+2026-01-21T10:18:54.6201116Z   9) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 認証API GET /users/password/new Access-Control-Allow-Methodsヘッダーが付与されない
+2026-01-21T10:18:54.6202094Z      Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6202741Z 
+2026-01-21T10:18:54.6202875Z      ActionView::Template::Error:
+2026-01-21T10:18:54.6203327Z        The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6204179Z      Shared Example Group: "CORSヘッダーが付与されない" called from ./spec/requests/cors_spec.rb:56
+2026-01-21T10:18:54.6205224Z      # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6206384Z      # ./spec/requests/cors_spec.rb:53:in 'block (5 levels) in <top (required)>'
+2026-01-21T10:18:54.6206947Z      # ------------------
+2026-01-21T10:18:54.6207267Z      # --- Caused by: ---
+2026-01-21T10:18:54.6207612Z      # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6208113Z      #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6209043Z      #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6209748Z 
+2026-01-21T10:18:54.6210398Z   10) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 ユーザー管理API GET /users（管理者） Access-Control-Allow-Originヘッダーが付与されない
+2026-01-21T10:18:54.6211357Z       Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6211864Z 
+2026-01-21T10:18:54.6212002Z       ActionView::Template::Error:
+2026-01-21T10:18:54.6212483Z         The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6213343Z       Shared Example Group: "CORSヘッダーが付与されない" called from ./spec/requests/cors_spec.rb:77
+2026-01-21T10:18:54.6214365Z       # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6215518Z       # ./spec/requests/cors_spec.rb:74:in 'block (5 levels) in <top (required)>'
+2026-01-21T10:18:54.6216085Z       # ------------------
+2026-01-21T10:18:54.6216410Z       # --- Caused by: ---
+2026-01-21T10:18:54.6216785Z       # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6217301Z       #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6218247Z       #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6218964Z 
+2026-01-21T10:18:54.6219587Z   11) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 ユーザー管理API GET /users（管理者） Access-Control-Allow-Credentialsヘッダーが付与されない
+2026-01-21T10:18:54.6220501Z       Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6220982Z 
+2026-01-21T10:18:54.6221121Z       ActionView::Template::Error:
+2026-01-21T10:18:54.6221597Z         The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6222389Z       Shared Example Group: "CORSヘッダーが付与されない" called from ./spec/requests/cors_spec.rb:77
+2026-01-21T10:18:54.6223377Z       # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6224375Z       # ./spec/requests/cors_spec.rb:74:in 'block (5 levels) in <top (required)>'
+2026-01-21T10:18:54.6225002Z       # ------------------
+2026-01-21T10:18:54.6225680Z       # --- Caused by: ---
+2026-01-21T10:18:54.6226027Z       # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6226501Z       #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6227389Z       #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6228080Z 
+2026-01-21T10:18:54.6228701Z   12) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 ユーザー管理API GET /users（管理者） Access-Control-Allow-Methodsヘッダーが付与されない
+2026-01-21T10:18:54.6229655Z       Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6230171Z 
+2026-01-21T10:18:54.6230314Z       ActionView::Template::Error:
+2026-01-21T10:18:54.6230814Z         The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6231795Z       Shared Example Group: "CORSヘッダーが付与されない" called from ./spec/requests/cors_spec.rb:77
+2026-01-21T10:18:54.6232695Z       # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6233551Z       # ./spec/requests/cors_spec.rb:74:in 'block (5 levels) in <top (required)>'
+2026-01-21T10:18:54.6234086Z       # ------------------
+2026-01-21T10:18:54.6234373Z       # --- Caused by: ---
+2026-01-21T10:18:54.6234692Z       # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6235141Z       #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6236091Z       #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6236694Z 
+2026-01-21T10:18:54.6237287Z   13) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 アイドルチェックAPI GET /idol_check_jobs（認証済み） Access-Control-Allow-Originヘッダーが付与されない
+2026-01-21T10:18:54.6238151Z       Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6238576Z 
+2026-01-21T10:18:54.6238712Z       ActionView::Template::Error:
+2026-01-21T10:18:54.6239180Z         The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6239997Z       Shared Example Group: "CORSヘッダーが付与されない" called from ./spec/requests/cors_spec.rb:148
+2026-01-21T10:18:54.6240971Z       # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6241885Z       # ./spec/requests/cors_spec.rb:145:in 'block (5 levels) in <top (required)>'
+2026-01-21T10:18:54.6242423Z       # ------------------
+2026-01-21T10:18:54.6242769Z       # --- Caused by: ---
+2026-01-21T10:18:54.6243115Z       # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6243600Z       #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6244478Z       #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6245142Z 
+2026-01-21T10:18:54.6245992Z   14) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 アイドルチェックAPI GET /idol_check_jobs（認証済み） Access-Control-Allow-Credentialsヘッダーが付与されない
+2026-01-21T10:18:54.6247065Z       Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6247544Z 
+2026-01-21T10:18:54.6247682Z       ActionView::Template::Error:
+2026-01-21T10:18:54.6248153Z         The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6248964Z       Shared Example Group: "CORSヘッダーが付与されない" called from ./spec/requests/cors_spec.rb:148
+2026-01-21T10:18:54.6249938Z       # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6250870Z       # ./spec/requests/cors_spec.rb:145:in 'block (5 levels) in <top (required)>'
+2026-01-21T10:18:54.6251584Z       # ------------------
+2026-01-21T10:18:54.6251894Z       # --- Caused by: ---
+2026-01-21T10:18:54.6252229Z       # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6252703Z       #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6253735Z       #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6254392Z 
+2026-01-21T10:18:54.6255051Z   15) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 アイドルチェックAPI GET /idol_check_jobs（認証済み） Access-Control-Allow-Methodsヘッダーが付与されない
+2026-01-21T10:18:54.6267902Z       Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6268412Z 
+2026-01-21T10:18:54.6268562Z       ActionView::Template::Error:
+2026-01-21T10:18:54.6269076Z         The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6269986Z       Shared Example Group: "CORSヘッダーが付与されない" called from ./spec/requests/cors_spec.rb:148
+2026-01-21T10:18:54.6271122Z       # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6271975Z       # ./spec/requests/cors_spec.rb:145:in 'block (5 levels) in <top (required)>'
+2026-01-21T10:18:54.6272485Z       # ------------------
+2026-01-21T10:18:54.6272814Z       # --- Caused by: ---
+2026-01-21T10:18:54.6273193Z       # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6273714Z       #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6274664Z       #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6275564Z 
+2026-01-21T10:18:54.6276311Z   16) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 アイドルチェックAPI GET /idol_check_jobs/:id（認証済み） Access-Control-Allow-Originヘッダーが付与されない
+2026-01-21T10:18:54.6277351Z       Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6277882Z 
+2026-01-21T10:18:54.6278026Z       ActionView::Template::Error:
+2026-01-21T10:18:54.6278526Z         The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6279412Z       Shared Example Group: "CORSヘッダーが付与されない" called from ./spec/requests/cors_spec.rb:170
+2026-01-21T10:18:54.6280467Z       # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6281471Z       # ./spec/requests/cors_spec.rb:167:in 'block (5 levels) in <top (required)>'
+2026-01-21T10:18:54.6282060Z       # ------------------
+2026-01-21T10:18:54.6282390Z       # --- Caused by: ---
+2026-01-21T10:18:54.6282760Z       # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6283266Z       #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6284209Z       #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6284939Z 
+2026-01-21T10:18:54.6285851Z   17) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 アイドルチェックAPI GET /idol_check_jobs/:id（認証済み） Access-Control-Allow-Credentialsヘッダーが付与されない
+2026-01-21T10:18:54.6287128Z       Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6287641Z 
+2026-01-21T10:18:54.6287791Z       ActionView::Template::Error:
+2026-01-21T10:18:54.6288285Z         The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6289160Z       Shared Example Group: "CORSヘッダーが付与されない" called from ./spec/requests/cors_spec.rb:170
+2026-01-21T10:18:54.6290217Z       # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6291239Z       # ./spec/requests/cors_spec.rb:167:in 'block (5 levels) in <top (required)>'
+2026-01-21T10:18:54.6291822Z       # ------------------
+2026-01-21T10:18:54.6292138Z       # --- Caused by: ---
+2026-01-21T10:18:54.6292508Z       # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6293188Z       #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6294130Z       #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6294854Z 
+2026-01-21T10:18:54.6295819Z   18) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 アイドルチェックAPI GET /idol_check_jobs/:id（認証済み） Access-Control-Allow-Methodsヘッダーが付与されない
+2026-01-21T10:18:54.6296856Z       Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6297375Z 
+2026-01-21T10:18:54.6297520Z       ActionView::Template::Error:
+2026-01-21T10:18:54.6298021Z         The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6298898Z       Shared Example Group: "CORSヘッダーが付与されない" called from ./spec/requests/cors_spec.rb:170
+2026-01-21T10:18:54.6299940Z       # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6300964Z       # ./spec/requests/cors_spec.rb:167:in 'block (5 levels) in <top (required)>'
+2026-01-21T10:18:54.6301554Z       # ------------------
+2026-01-21T10:18:54.6301902Z       # --- Caused by: ---
+2026-01-21T10:18:54.6302266Z       # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6302771Z       #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6303715Z       #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6304430Z 
+2026-01-21T10:18:54.6305576Z   19) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 複数の悪意あるOriginからのリクエスト Origin: https://malicious-site.com https://malicious-site.comからのリクエストにCORSヘッダーが付与されない
+2026-01-21T10:18:54.6306801Z       Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6307320Z 
+2026-01-21T10:18:54.6307469Z       ActionView::Template::Error:
+2026-01-21T10:18:54.6307976Z         The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6308929Z       # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6309968Z       # ./spec/requests/cors_spec.rb:210:in 'block (6 levels) in <top (required)>'
+2026-01-21T10:18:54.6310568Z       # ------------------
+2026-01-21T10:18:54.6310900Z       # --- Caused by: ---
+2026-01-21T10:18:54.6311260Z       # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6311783Z       #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6312737Z       #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6313459Z 
+2026-01-21T10:18:54.6314423Z   20) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 複数の悪意あるOriginからのリクエスト Origin: https://attacker.example.com https://attacker.example.comからのリクエストにCORSヘッダーが付与されない
+2026-01-21T10:18:54.6315818Z       Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6316330Z 
+2026-01-21T10:18:54.6316471Z       ActionView::Template::Error:
+2026-01-21T10:18:54.6317146Z         The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6318084Z       # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6319111Z       # ./spec/requests/cors_spec.rb:210:in 'block (6 levels) in <top (required)>'
+2026-01-21T10:18:54.6319698Z       # ------------------
+2026-01-21T10:18:54.6320021Z       # --- Caused by: ---
+2026-01-21T10:18:54.6320377Z       # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6320893Z       #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6321834Z       #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6322544Z 
+2026-01-21T10:18:54.6323574Z   21) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 複数の悪意あるOriginからのリクエスト Origin: http://localhost:8080 http://localhost:8080からのリクエストにCORSヘッダーが付与されない
+2026-01-21T10:18:54.6324785Z       Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6325452Z 
+2026-01-21T10:18:54.6325599Z       ActionView::Template::Error:
+2026-01-21T10:18:54.6326095Z         The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6327047Z       # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6328071Z       # ./spec/requests/cors_spec.rb:210:in 'block (6 levels) in <top (required)>'
+2026-01-21T10:18:54.6328666Z       # ------------------
+2026-01-21T10:18:54.6328994Z       # --- Caused by: ---
+2026-01-21T10:18:54.6329355Z       # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6329861Z       #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6330835Z       #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6331568Z 
+2026-01-21T10:18:54.6332812Z   22) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 複数の悪意あるOriginからのリクエスト Origin: https://fake-hantei.contents-rdb.com.evil.com https://fake-hantei.contents-rdb.com.evil.comからのリクエストにCORSヘッダーが付与されない
+2026-01-21T10:18:54.6334300Z       Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6334818Z 
+2026-01-21T10:18:54.6334963Z       ActionView::Template::Error:
+2026-01-21T10:18:54.6335597Z         The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6336535Z       # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6337557Z       # ./spec/requests/cors_spec.rb:210:in 'block (6 levels) in <top (required)>'
+2026-01-21T10:18:54.6338144Z       # ------------------
+2026-01-21T10:18:54.6338486Z       # --- Caused by: ---
+2026-01-21T10:18:54.6338843Z       # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6339351Z       #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6340522Z       #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6342646Z 
+2026-01-21T10:18:54.6342898Z Finished in 6.85 seconds (files took 6.43 seconds to load)
+2026-01-21T10:18:54.6343425Z 131 examples, 22 failures, 1 pending
+2026-01-21T10:18:54.6343706Z 
+2026-01-21T10:18:54.6343830Z Failed examples:
+2026-01-21T10:18:54.6344012Z 
+2026-01-21T10:18:54.6344941Z rspec ./spec/requests/cors_spec.rb[1:1:1:1:1] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 認証API GET /users/sign_in Access-Control-Allow-Originヘッダーが付与されない
+2026-01-21T10:18:54.6346842Z rspec ./spec/requests/cors_spec.rb[1:1:1:1:2] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 認証API GET /users/sign_in Access-Control-Allow-Credentialsヘッダーが付与されない
+2026-01-21T10:18:54.6348774Z rspec ./spec/requests/cors_spec.rb[1:1:1:1:3] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 認証API GET /users/sign_in Access-Control-Allow-Methodsヘッダーが付与されない
+2026-01-21T10:18:54.6350500Z rspec ./spec/requests/cors_spec.rb[1:1:1:2:1] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 認証API POST /users/sign_in Access-Control-Allow-Originヘッダーが付与されない
+2026-01-21T10:18:54.6352229Z rspec ./spec/requests/cors_spec.rb[1:1:1:2:2] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 認証API POST /users/sign_in Access-Control-Allow-Credentialsヘッダーが付与されない
+2026-01-21T10:18:54.6353966Z rspec ./spec/requests/cors_spec.rb[1:1:1:2:3] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 認証API POST /users/sign_in Access-Control-Allow-Methodsヘッダーが付与されない
+2026-01-21T10:18:54.6355823Z rspec ./spec/requests/cors_spec.rb[1:1:1:4:1] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 認証API GET /users/password/new Access-Control-Allow-Originヘッダーが付与されない
+2026-01-21T10:18:54.6357620Z rspec ./spec/requests/cors_spec.rb[1:1:1:4:2] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 認証API GET /users/password/new Access-Control-Allow-Credentialsヘッダーが付与されない
+2026-01-21T10:18:54.6359389Z rspec ./spec/requests/cors_spec.rb[1:1:1:4:3] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 認証API GET /users/password/new Access-Control-Allow-Methodsヘッダーが付与されない
+2026-01-21T10:18:54.6361132Z rspec ./spec/requests/cors_spec.rb[1:1:2:1:1] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 ユーザー管理API GET /users（管理者） Access-Control-Allow-Originヘッダーが付与されない
+2026-01-21T10:18:54.6362852Z rspec ./spec/requests/cors_spec.rb[1:1:2:1:2] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 ユーザー管理API GET /users（管理者） Access-Control-Allow-Credentialsヘッダーが付与されない
+2026-01-21T10:18:54.6364572Z rspec ./spec/requests/cors_spec.rb[1:1:2:1:3] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 ユーザー管理API GET /users（管理者） Access-Control-Allow-Methodsヘッダーが付与されない
+2026-01-21T10:18:54.6366479Z rspec ./spec/requests/cors_spec.rb[1:1:3:1:1] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 アイドルチェックAPI GET /idol_check_jobs（認証済み） Access-Control-Allow-Originヘッダーが付与されない
+2026-01-21T10:18:54.6368373Z rspec ./spec/requests/cors_spec.rb[1:1:3:1:2] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 アイドルチェックAPI GET /idol_check_jobs（認証済み） Access-Control-Allow-Credentialsヘッダーが付与されない
+2026-01-21T10:18:54.6370446Z rspec ./spec/requests/cors_spec.rb[1:1:3:1:3] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 アイドルチェックAPI GET /idol_check_jobs（認証済み） Access-Control-Allow-Methodsヘッダーが付与されない
+2026-01-21T10:18:54.6372225Z rspec ./spec/requests/cors_spec.rb[1:1:3:3:1] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 アイドルチェックAPI GET /idol_check_jobs/:id（認証済み） Access-Control-Allow-Originヘッダーが付与されない
+2026-01-21T10:18:54.6374030Z rspec ./spec/requests/cors_spec.rb[1:1:3:3:2] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 アイドルチェックAPI GET /idol_check_jobs/:id（認証済み） Access-Control-Allow-Credentialsヘッダーが付与されない
+2026-01-21T10:18:54.6375991Z rspec ./spec/requests/cors_spec.rb[1:1:3:3:3] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 アイドルチェックAPI GET /idol_check_jobs/:id（認証済み） Access-Control-Allow-Methodsヘッダーが付与されない
+2026-01-21T10:18:54.6378156Z rspec ./spec/requests/cors_spec.rb[1:1:5:1:1] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 複数の悪意あるOriginからのリクエスト Origin: https://malicious-site.com https://malicious-site.comからのリクエストにCORSヘッダーが付与されない
+2026-01-21T10:18:54.6380344Z rspec ./spec/requests/cors_spec.rb[1:1:5:2:1] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 複数の悪意あるOriginからのリクエスト Origin: https://attacker.example.com https://attacker.example.comからのリクエストにCORSヘッダーが付与されない
+2026-01-21T10:18:54.6382416Z rspec ./spec/requests/cors_spec.rb[1:1:5:3:1] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 複数の悪意あるOriginからのリクエスト Origin: http://localhost:8080 http://localhost:8080からのリクエストにCORSヘッダーが付与されない
+2026-01-21T10:18:54.6384762Z rspec ./spec/requests/cors_spec.rb[1:1:5:4:1] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 複数の悪意あるOriginからのリクエスト Origin: https://fake-hantei.contents-rdb.com.evil.com https://fake-hantei.contents-rdb.com.evil.comからのリクエストにCORSヘッダーが付与されない
+2026-01-21T10:18:54.6386232Z 
+2026-01-21T10:18:54.7364998Z Stopped processing SimpleCov as a previous error not related to SimpleCov has been detected
+2026-01-21T10:18:54.7366612Z Coverage report generated for RSpec to /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager/coverage.
+2026-01-21T10:18:54.7368920Z Line Coverage: 68.15% (353 / 518)
+2026-01-21T10:18:54.7960883Z ##[error]Process completed with exit code 1.

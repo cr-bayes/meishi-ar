@@ -1,0 +1,2009 @@
+﻿2026-01-21T10:17:24.8480940Z Current runner version: '2.331.0'
+2026-01-21T10:17:24.8517870Z ##[group]Runner Image Provisioner
+2026-01-21T10:17:24.8519364Z Hosted Compute Agent
+2026-01-21T10:17:24.8520318Z Version: 20251211.462
+2026-01-21T10:17:24.8521383Z Commit: 6cbad8c2bb55d58165063d031ccabf57e2d2db61
+2026-01-21T10:17:24.8522553Z Build Date: 2025-12-11T16:28:49Z
+2026-01-21T10:17:24.8523900Z Worker ID: {d7b08298-851b-4254-aaf9-b9977b3252e4}
+2026-01-21T10:17:24.8525160Z ##[endgroup]
+2026-01-21T10:17:24.8526326Z ##[group]Operating System
+2026-01-21T10:17:24.8527466Z Ubuntu
+2026-01-21T10:17:24.8528342Z 24.04.3
+2026-01-21T10:17:24.8529070Z LTS
+2026-01-21T10:17:24.8530064Z ##[endgroup]
+2026-01-21T10:17:24.8530912Z ##[group]Runner Image
+2026-01-21T10:17:24.8531889Z Image: ubuntu-24.04
+2026-01-21T10:17:24.8532994Z Version: 20260111.209.1
+2026-01-21T10:17:24.8534778Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20260111.209/images/ubuntu/Ubuntu2404-Readme.md
+2026-01-21T10:17:24.8537984Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20260111.209
+2026-01-21T10:17:24.8539700Z ##[endgroup]
+2026-01-21T10:17:24.8544515Z ##[group]GITHUB_TOKEN Permissions
+2026-01-21T10:17:24.8547646Z Actions: write
+2026-01-21T10:17:24.8548764Z ArtifactMetadata: write
+2026-01-21T10:17:24.8549871Z Attestations: write
+2026-01-21T10:17:24.8550692Z Checks: write
+2026-01-21T10:17:24.8551474Z Contents: write
+2026-01-21T10:17:24.8552418Z Deployments: write
+2026-01-21T10:17:24.8553303Z Discussions: write
+2026-01-21T10:17:24.8554129Z Issues: write
+2026-01-21T10:17:24.8555010Z Metadata: read
+2026-01-21T10:17:24.8556148Z Models: read
+2026-01-21T10:17:24.8556905Z Packages: write
+2026-01-21T10:17:24.8557865Z Pages: write
+2026-01-21T10:17:24.8558746Z PullRequests: write
+2026-01-21T10:17:24.8559816Z RepositoryProjects: write
+2026-01-21T10:17:24.8560992Z SecurityEvents: write
+2026-01-21T10:17:24.8561980Z Statuses: write
+2026-01-21T10:17:24.8562895Z ##[endgroup]
+2026-01-21T10:17:24.8566937Z Secret source: Actions
+2026-01-21T10:17:24.8568127Z Prepare workflow directory
+2026-01-21T10:17:24.9239954Z Prepare all required actions
+2026-01-21T10:17:24.9295680Z Getting action download info
+2026-01-21T10:17:25.6431696Z Download action repository 'actions/checkout@v4' (SHA:34e114876b0b11c390a56381ad16ebd13914f8d5)
+2026-01-21T10:17:25.7826670Z Download action repository 'ruby/setup-ruby@v1' (SHA:e69dcf3ded5967f30d7ef595704928d91cdae930)
+2026-01-21T10:17:26.3926532Z Download action repository 'joshmfrankel/simplecov-check-action@main' (SHA:0743d75f9c88262f651e1ec402bbd3d586f6e7ac)
+2026-01-21T10:17:27.0446044Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-01-21T10:17:27.4311115Z Complete job name: test
+2026-01-21T10:17:27.4959477Z ##[group]Build container for action use: '/home/runner/work/_actions/joshmfrankel/simplecov-check-action/main/Dockerfile'.
+2026-01-21T10:17:27.4977713Z ##[command]/usr/bin/docker build -t 704a48:324a4b06b4b54fe991862cfa59803172 -f "/home/runner/work/_actions/joshmfrankel/simplecov-check-action/main/Dockerfile" "/home/runner/work/_actions/joshmfrankel/simplecov-check-action/main"
+2026-01-21T10:17:31.4752127Z #0 building with "default" instance using docker driver
+2026-01-21T10:17:31.4753022Z 
+2026-01-21T10:17:31.4753423Z #1 [internal] load build definition from Dockerfile
+2026-01-21T10:17:31.4754340Z #1 transferring dockerfile: 119B done
+2026-01-21T10:17:31.4755081Z #1 DONE 0.0s
+2026-01-21T10:17:31.4755705Z 
+2026-01-21T10:17:31.4756204Z #2 [internal] load metadata for docker.io/library/ruby:3.1.0-alpine
+2026-01-21T10:17:31.7394772Z #2 ...
+2026-01-21T10:17:31.7395039Z 
+2026-01-21T10:17:31.7395566Z #3 [auth] library/ruby:pull token for registry-1.docker.io
+2026-01-21T10:17:31.7396330Z #3 DONE 0.0s
+2026-01-21T10:17:31.8901872Z 
+2026-01-21T10:17:31.8902552Z #2 [internal] load metadata for docker.io/library/ruby:3.1.0-alpine
+2026-01-21T10:17:32.4088622Z #2 DONE 1.1s
+2026-01-21T10:17:32.5402095Z 
+2026-01-21T10:17:32.5402832Z #4 [internal] load .dockerignore
+2026-01-21T10:17:32.5404092Z #4 transferring context: 2B done
+2026-01-21T10:17:32.5404656Z #4 DONE 0.0s
+2026-01-21T10:17:32.5404919Z 
+2026-01-21T10:17:32.5405127Z #5 [internal] load build context
+2026-01-21T10:17:32.5405946Z #5 transferring context: 11.22kB 0.0s done
+2026-01-21T10:17:32.5406562Z #5 DONE 0.0s
+2026-01-21T10:17:32.5407056Z 
+2026-01-21T10:17:32.5407763Z #6 [1/2] FROM docker.io/library/ruby:3.1.0-alpine@sha256:0602d61c893480f4cd05c1941459e371e2d30ff82203fd3dabaaf2358f301894
+2026-01-21T10:17:32.5409702Z #6 resolve docker.io/library/ruby:3.1.0-alpine@sha256:0602d61c893480f4cd05c1941459e371e2d30ff82203fd3dabaaf2358f301894 0.0s done
+2026-01-21T10:17:32.5411046Z #6 sha256:4d3623b2d344961bbca718e985b81bc5ddad455bb331748835318a965bf1dfa5 6.10kB / 6.10kB done
+2026-01-21T10:17:32.5412037Z #6 sha256:59bf1c3509f33515622619af21ed55bbe26d24913cedbca106468a5fb37a50c3 0B / 2.82MB 0.1s
+2026-01-21T10:17:32.5413070Z #6 sha256:ecfdfc99c764bed7ef3f6377b64d99601e47cc4087154ed69e70fa5b8cc8fa92 0B / 3.69MB 0.1s
+2026-01-21T10:17:32.5414228Z #6 sha256:dfcec1f1cb7c30b5406814a3edc744a6a23fb0c8c6f304e2a2ca9521daa1da01 0B / 223B 0.1s
+2026-01-21T10:17:32.5415597Z #6 sha256:0602d61c893480f4cd05c1941459e371e2d30ff82203fd3dabaaf2358f301894 1.65kB / 1.65kB done
+2026-01-21T10:17:32.5416841Z #6 sha256:e721ce0434fad05e191d2afd13007bb1a3b6a44e46c8e2472bbdc36c123eda4e 1.36kB / 1.36kB done
+2026-01-21T10:17:32.6561176Z #6 sha256:59bf1c3509f33515622619af21ed55bbe26d24913cedbca106468a5fb37a50c3 2.82MB / 2.82MB 0.1s done
+2026-01-21T10:17:32.6568485Z #6 extracting sha256:59bf1c3509f33515622619af21ed55bbe26d24913cedbca106468a5fb37a50c3 0.1s done
+2026-01-21T10:17:32.6569251Z #6 sha256:691c1f50e01403588d8b8f755f9ab1bf69de2c575a3ab75d99eecb114667a784 0B / 30.55MB 0.2s
+2026-01-21T10:17:32.8375903Z #6 sha256:ecfdfc99c764bed7ef3f6377b64d99601e47cc4087154ed69e70fa5b8cc8fa92 3.69MB / 3.69MB 0.2s done
+2026-01-21T10:17:32.8401421Z #6 sha256:dfcec1f1cb7c30b5406814a3edc744a6a23fb0c8c6f304e2a2ca9521daa1da01 223B / 223B 0.3s done
+2026-01-21T10:17:32.8402563Z #6 sha256:691c1f50e01403588d8b8f755f9ab1bf69de2c575a3ab75d99eecb114667a784 8.39MB / 30.55MB 0.3s
+2026-01-21T10:17:32.8403668Z #6 extracting sha256:ecfdfc99c764bed7ef3f6377b64d99601e47cc4087154ed69e70fa5b8cc8fa92 0.1s
+2026-01-21T10:17:32.8404817Z #6 sha256:08ed73db5271f34a96de6ddd3c590904e9d4f64f33c0212c5bf03e53cbf9d5e2 0B / 172B 0.3s
+2026-01-21T10:17:32.9399140Z #6 sha256:691c1f50e01403588d8b8f755f9ab1bf69de2c575a3ab75d99eecb114667a784 30.55MB / 30.55MB 0.4s done
+2026-01-21T10:17:32.9400432Z #6 sha256:08ed73db5271f34a96de6ddd3c590904e9d4f64f33c0212c5bf03e53cbf9d5e2 172B / 172B 0.4s done
+2026-01-21T10:17:33.1748724Z #6 extracting sha256:ecfdfc99c764bed7ef3f6377b64d99601e47cc4087154ed69e70fa5b8cc8fa92 0.4s done
+2026-01-21T10:17:33.1752299Z #6 extracting sha256:dfcec1f1cb7c30b5406814a3edc744a6a23fb0c8c6f304e2a2ca9521daa1da01
+2026-01-21T10:17:33.3160683Z #6 extracting sha256:dfcec1f1cb7c30b5406814a3edc744a6a23fb0c8c6f304e2a2ca9521daa1da01 done
+2026-01-21T10:17:33.3167503Z #6 extracting sha256:691c1f50e01403588d8b8f755f9ab1bf69de2c575a3ab75d99eecb114667a784 0.1s
+2026-01-21T10:17:34.1900198Z #6 extracting sha256:691c1f50e01403588d8b8f755f9ab1bf69de2c575a3ab75d99eecb114667a784 0.8s done
+2026-01-21T10:17:34.2205218Z #6 extracting sha256:08ed73db5271f34a96de6ddd3c590904e9d4f64f33c0212c5bf03e53cbf9d5e2
+2026-01-21T10:17:34.4292896Z #6 extracting sha256:08ed73db5271f34a96de6ddd3c590904e9d4f64f33c0212c5bf03e53cbf9d5e2 done
+2026-01-21T10:17:34.4293860Z #6 DONE 1.8s
+2026-01-21T10:17:34.4294778Z 
+2026-01-21T10:17:34.4295969Z #7 [2/2] COPY lib /action/lib
+2026-01-21T10:17:34.4304044Z #7 DONE 0.0s
+2026-01-21T10:17:34.4304548Z 
+2026-01-21T10:17:34.4305043Z #8 exporting to image
+2026-01-21T10:17:34.4305877Z #8 exporting layers
+2026-01-21T10:17:35.0041922Z #8 exporting layers 0.7s done
+2026-01-21T10:17:35.0258735Z #8 writing image sha256:ba0b83c7a80ac450ed84c94e0f65d484faca742d016055e9c99f83c4192cddad done
+2026-01-21T10:17:35.0259839Z #8 naming to docker.io/library/704a48:324a4b06b4b54fe991862cfa59803172 done
+2026-01-21T10:17:35.0260665Z #8 DONE 0.7s
+2026-01-21T10:17:35.0326520Z ##[endgroup]
+2026-01-21T10:17:35.0387184Z ##[group]Checking docker version
+2026-01-21T10:17:35.0399050Z ##[command]/usr/bin/docker version --format '{{.Server.APIVersion}}'
+2026-01-21T10:17:35.0574702Z '1.48'
+2026-01-21T10:17:35.0593057Z Docker daemon API version: '1.48'
+2026-01-21T10:17:35.0593477Z ##[command]/usr/bin/docker version --format '{{.Client.APIVersion}}'
+2026-01-21T10:17:35.0824346Z '1.48'
+2026-01-21T10:17:35.0836888Z Docker client API version: '1.48'
+2026-01-21T10:17:35.0841939Z ##[endgroup]
+2026-01-21T10:17:35.0844379Z ##[group]Clean up resources from previous jobs
+2026-01-21T10:17:35.0849608Z ##[command]/usr/bin/docker ps --all --quiet --no-trunc --filter "label=704a48"
+2026-01-21T10:17:35.0983202Z ##[command]/usr/bin/docker network prune --force --filter "label=704a48"
+2026-01-21T10:17:35.1109167Z ##[endgroup]
+2026-01-21T10:17:35.1109408Z ##[group]Create local container network
+2026-01-21T10:17:35.1118864Z ##[command]/usr/bin/docker network create --label 704a48 github_network_f18b2750295b41f0b89b6e281cae57d4
+2026-01-21T10:17:35.1789938Z c145c16413fdfef41b6fe091ad5e98b21ae16b597a0546a93b625dce06d863f5
+2026-01-21T10:17:35.1801240Z ##[endgroup]
+2026-01-21T10:17:35.1823709Z ##[group]Starting postgres service container
+2026-01-21T10:17:35.1843597Z ##[command]/usr/bin/docker pull postgres
+2026-01-21T10:17:35.1939033Z Using default tag: latest
+2026-01-21T10:17:36.1993192Z latest: Pulling from library/postgres
+2026-01-21T10:17:36.4632676Z 119d43eec815: Pulling fs layer
+2026-01-21T10:17:36.4633605Z e086e98b1962: Pulling fs layer
+2026-01-21T10:17:36.4638132Z d3b2038f0307: Pulling fs layer
+2026-01-21T10:17:36.4639112Z ade980a94d87: Pulling fs layer
+2026-01-21T10:17:36.4639767Z dcc21a450f56: Pulling fs layer
+2026-01-21T10:17:36.4640828Z 617e7a31540f: Pulling fs layer
+2026-01-21T10:17:36.4641613Z 7029853d8f47: Pulling fs layer
+2026-01-21T10:17:36.4642300Z 05c02d5e0a60: Pulling fs layer
+2026-01-21T10:17:36.4642790Z 2cb1625cf212: Pulling fs layer
+2026-01-21T10:17:36.4643156Z 97457a8dcb7d: Pulling fs layer
+2026-01-21T10:17:36.4643553Z b5e23963a3cd: Pulling fs layer
+2026-01-21T10:17:36.4644011Z c1bb9e333b95: Pulling fs layer
+2026-01-21T10:17:36.4644367Z fdfe2104fb23: Pulling fs layer
+2026-01-21T10:17:36.4644700Z 05c02d5e0a60: Waiting
+2026-01-21T10:17:36.4645001Z 2cb1625cf212: Waiting
+2026-01-21T10:17:36.4645457Z 97457a8dcb7d: Waiting
+2026-01-21T10:17:36.4645756Z b5e23963a3cd: Waiting
+2026-01-21T10:17:36.4646051Z c1bb9e333b95: Waiting
+2026-01-21T10:17:36.4646335Z fdfe2104fb23: Waiting
+2026-01-21T10:17:36.4646630Z ade980a94d87: Waiting
+2026-01-21T10:17:36.4646925Z dcc21a450f56: Waiting
+2026-01-21T10:17:36.4647210Z 617e7a31540f: Waiting
+2026-01-21T10:17:36.4647499Z 7029853d8f47: Waiting
+2026-01-21T10:17:36.7232915Z d3b2038f0307: Verifying Checksum
+2026-01-21T10:17:36.7236003Z d3b2038f0307: Download complete
+2026-01-21T10:17:36.7296250Z e086e98b1962: Verifying Checksum
+2026-01-21T10:17:36.7297073Z e086e98b1962: Download complete
+2026-01-21T10:17:36.8600001Z 119d43eec815: Verifying Checksum
+2026-01-21T10:17:36.8609064Z 119d43eec815: Download complete
+2026-01-21T10:17:36.9820127Z ade980a94d87: Verifying Checksum
+2026-01-21T10:17:36.9833583Z ade980a94d87: Download complete
+2026-01-21T10:17:37.0182617Z dcc21a450f56: Verifying Checksum
+2026-01-21T10:17:37.0186435Z dcc21a450f56: Download complete
+2026-01-21T10:17:37.1312889Z 617e7a31540f: Verifying Checksum
+2026-01-21T10:17:37.1314593Z 617e7a31540f: Download complete
+2026-01-21T10:17:37.2454143Z 7029853d8f47: Verifying Checksum
+2026-01-21T10:17:37.2454609Z 7029853d8f47: Download complete
+2026-01-21T10:17:37.2658192Z 05c02d5e0a60: Verifying Checksum
+2026-01-21T10:17:37.2662589Z 05c02d5e0a60: Download complete
+2026-01-21T10:17:37.5005254Z 97457a8dcb7d: Verifying Checksum
+2026-01-21T10:17:37.5007087Z 97457a8dcb7d: Download complete
+2026-01-21T10:17:37.5397978Z b5e23963a3cd: Verifying Checksum
+2026-01-21T10:17:37.5398803Z b5e23963a3cd: Download complete
+2026-01-21T10:17:37.7924946Z c1bb9e333b95: Verifying Checksum
+2026-01-21T10:17:37.7927641Z c1bb9e333b95: Download complete
+2026-01-21T10:17:37.8248245Z fdfe2104fb23: Verifying Checksum
+2026-01-21T10:17:37.8260749Z fdfe2104fb23: Download complete
+2026-01-21T10:17:37.8516056Z 2cb1625cf212: Verifying Checksum
+2026-01-21T10:17:37.8518389Z 2cb1625cf212: Download complete
+2026-01-21T10:17:38.0832169Z 119d43eec815: Pull complete
+2026-01-21T10:17:38.9298527Z e086e98b1962: Pull complete
+2026-01-21T10:17:39.1302395Z d3b2038f0307: Pull complete
+2026-01-21T10:17:39.1815731Z ade980a94d87: Pull complete
+2026-01-21T10:17:39.5098877Z dcc21a450f56: Pull complete
+2026-01-21T10:17:39.6211746Z 617e7a31540f: Pull complete
+2026-01-21T10:17:39.6300756Z 7029853d8f47: Pull complete
+2026-01-21T10:17:39.6401470Z 05c02d5e0a60: Pull complete
+2026-01-21T10:17:43.7691235Z 2cb1625cf212: Pull complete
+2026-01-21T10:17:43.7869126Z 97457a8dcb7d: Pull complete
+2026-01-21T10:17:43.8270037Z b5e23963a3cd: Pull complete
+2026-01-21T10:17:43.8410047Z c1bb9e333b95: Pull complete
+2026-01-21T10:17:43.8534098Z fdfe2104fb23: Pull complete
+2026-01-21T10:17:43.8578471Z Digest: sha256:5773fe724c49c42a7a9ca70202e11e1dff21fb7235b335a73f39297d200b73a2
+2026-01-21T10:17:43.8591594Z Status: Downloaded newer image for postgres:latest
+2026-01-21T10:17:43.8604249Z docker.io/library/postgres:latest
+2026-01-21T10:17:43.8664589Z ##[command]/usr/bin/docker create --name 5f8771db08dc45c7b8f94afbfacdc3cf_postgres_514f5f --label 704a48 --network github_network_f18b2750295b41f0b89b6e281cae57d4 --network-alias postgres -p 5432:5432 --health-cmd="pg_isready" --health-interval=10s --health-timeout=5s --health-retries=3 -e "POSTGRES_USER=postgres" -e "POSTGRES_PASSWORD=postgres" -e GITHUB_ACTIONS=true -e CI=true postgres
+2026-01-21T10:17:43.8962573Z e398163f8eb0493df9adf932792a17e1017bd05d0758a71fe15b683b9ba8a952
+2026-01-21T10:17:43.8984330Z ##[command]/usr/bin/docker start e398163f8eb0493df9adf932792a17e1017bd05d0758a71fe15b683b9ba8a952
+2026-01-21T10:17:44.8108745Z e398163f8eb0493df9adf932792a17e1017bd05d0758a71fe15b683b9ba8a952
+2026-01-21T10:17:44.8121510Z ##[command]/usr/bin/docker ps --all --filter id=e398163f8eb0493df9adf932792a17e1017bd05d0758a71fe15b683b9ba8a952 --filter status=running --no-trunc --format "{{.ID}} {{.Status}}"
+2026-01-21T10:17:44.8305186Z e398163f8eb0493df9adf932792a17e1017bd05d0758a71fe15b683b9ba8a952 Up Less than a second (health: starting)
+2026-01-21T10:17:44.8334594Z ##[command]/usr/bin/docker port e398163f8eb0493df9adf932792a17e1017bd05d0758a71fe15b683b9ba8a952
+2026-01-21T10:17:44.8516596Z 5432/tcp -> 0.0.0.0:5432
+2026-01-21T10:17:44.8517877Z 5432/tcp -> [::]:5432
+2026-01-21T10:17:44.8561867Z ##[endgroup]
+2026-01-21T10:17:44.8573606Z ##[group]Waiting for all services to be ready
+2026-01-21T10:17:44.8592233Z ##[command]/usr/bin/docker inspect --format="{{if .Config.Healthcheck}}{{print .State.Health.Status}}{{end}}" e398163f8eb0493df9adf932792a17e1017bd05d0758a71fe15b683b9ba8a952
+2026-01-21T10:17:44.8847109Z starting
+2026-01-21T10:17:44.8861770Z postgres service is starting, waiting 2 seconds before checking again.
+2026-01-21T10:17:46.8865516Z ##[command]/usr/bin/docker inspect --format="{{if .Config.Healthcheck}}{{print .State.Health.Status}}{{end}}" e398163f8eb0493df9adf932792a17e1017bd05d0758a71fe15b683b9ba8a952
+2026-01-21T10:17:46.8991716Z starting
+2026-01-21T10:17:46.9007544Z postgres service is starting, waiting 4 seconds before checking again.
+2026-01-21T10:17:50.9555912Z ##[command]/usr/bin/docker inspect --format="{{if .Config.Healthcheck}}{{print .State.Health.Status}}{{end}}" e398163f8eb0493df9adf932792a17e1017bd05d0758a71fe15b683b9ba8a952
+2026-01-21T10:17:50.9682712Z starting
+2026-01-21T10:17:50.9697886Z postgres service is starting, waiting 6 seconds before checking again.
+2026-01-21T10:17:57.9165749Z ##[command]/usr/bin/docker inspect --format="{{if .Config.Healthcheck}}{{print .State.Health.Status}}{{end}}" e398163f8eb0493df9adf932792a17e1017bd05d0758a71fe15b683b9ba8a952
+2026-01-21T10:17:57.9298393Z healthy
+2026-01-21T10:17:57.9317605Z postgres service is healthy.
+2026-01-21T10:17:57.9318186Z ##[endgroup]
+2026-01-21T10:17:57.9482283Z ##[group]Run sudo apt-get update && sudo apt-get install --no-install-recommends -y build-essential git libpq-dev node-gyp pkg-config python-is-python3 google-chrome-stable
+2026-01-21T10:17:57.9483747Z [36;1msudo apt-get update && sudo apt-get install --no-install-recommends -y build-essential git libpq-dev node-gyp pkg-config python-is-python3 google-chrome-stable[0m
+2026-01-21T10:17:57.9518937Z shell: /usr/bin/bash -e {0}
+2026-01-21T10:17:57.9519419Z ##[endgroup]
+2026-01-21T10:17:58.1047028Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+2026-01-21T10:17:58.2021895Z Hit:2 http://azure.archive.ubuntu.com/ubuntu noble InRelease
+2026-01-21T10:17:58.2022732Z Get:6 https://packages.microsoft.com/repos/azure-cli noble InRelease [3564 B]
+2026-01-21T10:17:58.2023651Z Get:7 https://packages.microsoft.com/ubuntu/24.04/prod noble InRelease [3600 B]
+2026-01-21T10:17:58.2086342Z Get:3 http://azure.archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+2026-01-21T10:17:58.2177122Z Get:4 http://azure.archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+2026-01-21T10:17:58.2178081Z Get:5 http://azure.archive.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+2026-01-21T10:17:58.3861481Z Get:8 https://packages.microsoft.com/repos/azure-cli noble/main amd64 Packages [1948 B]
+2026-01-21T10:17:58.4592924Z Get:9 https://packages.microsoft.com/ubuntu/24.04/prod noble/main arm64 Packages [62.7 kB]
+2026-01-21T10:17:58.4676478Z Get:10 https://packages.microsoft.com/ubuntu/24.04/prod noble/main amd64 Packages [81.3 kB]
+2026-01-21T10:17:58.4717621Z Get:11 https://packages.microsoft.com/ubuntu/24.04/prod noble/main armhf Packages [11.4 kB]
+2026-01-21T10:17:58.5108690Z Get:12 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1697 kB]
+2026-01-21T10:17:58.5373167Z Get:13 http://azure.archive.ubuntu.com/ubuntu noble-updates/main Translation-en [314 kB]
+2026-01-21T10:17:58.5397133Z Get:14 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 Components [175 kB]
+2026-01-21T10:17:58.5400674Z Get:15 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 c-n-f Metadata [16.0 kB]
+2026-01-21T10:17:58.5406472Z Get:16 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [1519 kB]
+2026-01-21T10:17:58.5606116Z Get:17 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe Translation-en [310 kB]
+2026-01-21T10:17:58.5636457Z Get:18 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 Components [386 kB]
+2026-01-21T10:17:58.5709813Z Get:19 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 c-n-f Metadata [31.6 kB]
+2026-01-21T10:17:58.5776982Z Get:20 http://azure.archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2426 kB]
+2026-01-21T10:17:58.6020897Z Get:21 http://azure.archive.ubuntu.com/ubuntu noble-updates/restricted Translation-en [554 kB]
+2026-01-21T10:17:58.6540225Z Get:22 http://azure.archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Components [212 B]
+2026-01-21T10:17:58.6541358Z Get:23 http://azure.archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [30.4 kB]
+2026-01-21T10:17:58.6581351Z Get:24 http://azure.archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Components [940 B]
+2026-01-21T10:17:58.6582434Z Get:25 http://azure.archive.ubuntu.com/ubuntu noble-backports/main amd64 Components [7284 B]
+2026-01-21T10:17:58.6590638Z Get:26 http://azure.archive.ubuntu.com/ubuntu noble-backports/universe amd64 Components [10.5 kB]
+2026-01-21T10:17:58.6598571Z Get:27 http://azure.archive.ubuntu.com/ubuntu noble-backports/restricted amd64 Components [216 B]
+2026-01-21T10:17:58.6605703Z Get:28 http://azure.archive.ubuntu.com/ubuntu noble-backports/multiverse amd64 Components [212 B]
+2026-01-21T10:17:58.6657896Z Get:29 http://azure.archive.ubuntu.com/ubuntu noble-security/main amd64 Packages [1408 kB]
+2026-01-21T10:17:58.6800781Z Get:30 http://azure.archive.ubuntu.com/ubuntu noble-security/main Translation-en [229 kB]
+2026-01-21T10:17:58.6808173Z Get:31 http://azure.archive.ubuntu.com/ubuntu noble-security/main amd64 Components [21.5 kB]
+2026-01-21T10:17:58.6826025Z Get:32 http://azure.archive.ubuntu.com/ubuntu noble-security/main amd64 c-n-f Metadata [9772 B]
+2026-01-21T10:17:58.6847012Z Get:33 http://azure.archive.ubuntu.com/ubuntu noble-security/universe amd64 Packages [924 kB]
+2026-01-21T10:17:58.6977613Z Get:34 http://azure.archive.ubuntu.com/ubuntu noble-security/universe Translation-en [209 kB]
+2026-01-21T10:17:58.7014614Z Get:35 http://azure.archive.ubuntu.com/ubuntu noble-security/universe amd64 Components [74.2 kB]
+2026-01-21T10:17:58.7528511Z Get:36 http://azure.archive.ubuntu.com/ubuntu noble-security/universe amd64 c-n-f Metadata [19.7 kB]
+2026-01-21T10:17:58.7534041Z Get:37 http://azure.archive.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [2302 kB]
+2026-01-21T10:17:58.7686689Z Get:38 http://azure.archive.ubuntu.com/ubuntu noble-security/restricted Translation-en [527 kB]
+2026-01-21T10:17:58.7734728Z Get:39 http://azure.archive.ubuntu.com/ubuntu noble-security/restricted amd64 Components [208 B]
+2026-01-21T10:17:58.7759701Z Get:40 http://azure.archive.ubuntu.com/ubuntu noble-security/multiverse amd64 Components [208 B]
+2026-01-21T10:18:08.1042210Z Fetched 13.7 MB in 2s (7046 kB/s)
+2026-01-21T10:18:08.8931183Z Reading package lists...
+2026-01-21T10:18:08.9276400Z Reading package lists...
+2026-01-21T10:18:09.0983277Z Building dependency tree...
+2026-01-21T10:18:09.0991503Z Reading state information...
+2026-01-21T10:18:09.2650042Z git is already the newest version (1:2.52.0-0ppa1~ubuntu24.04.3).
+2026-01-21T10:18:09.2651812Z git set to manually installed.
+2026-01-21T10:18:09.2653387Z libpq-dev is already the newest version (18.1-1.pgdg24.04+2).
+2026-01-21T10:18:09.2654121Z pkg-config is already the newest version (1.8.1-2build1).
+2026-01-21T10:18:09.2654686Z python-is-python3 is already the newest version (3.11.4-1).
+2026-01-21T10:18:09.2655645Z google-chrome-stable is already the newest version (143.0.7499.192-1).
+2026-01-21T10:18:09.2656370Z The following additional packages will be installed:
+2026-01-21T10:18:09.2661416Z   gyp libjs-inherits libnode-dev libnode109 libuv1-dev node-abbrev node-acorn
+2026-01-21T10:18:09.2662761Z   node-agent-base node-ansi-regex node-ansi-styles node-aproba
+2026-01-21T10:18:09.2665844Z   node-are-we-there-yet node-balanced-match node-brace-expansion node-busboy
+2026-01-21T10:18:09.2666648Z   node-chownr node-cjs-module-lexer node-clone node-color-convert
+2026-01-21T10:18:09.2667429Z   node-color-name node-console-control-strings node-core-util-is
+2026-01-21T10:18:09.2668082Z   node-data-uri-to-buffer node-debug node-defaults node-delegates
+2026-01-21T10:18:09.2668774Z   node-encoding node-fancy-log node-fetch node-fs.realpath node-gauge
+2026-01-21T10:18:09.2669478Z   node-glob node-graceful-fs node-has-unicode node-https-proxy-agent
+2026-01-21T10:18:09.2670131Z   node-iconv-lite node-inflight node-inherits node-isarray node-isexe
+2026-01-21T10:18:09.2670865Z   node-jsonparse node-lru-cache node-minimatch node-minipass node-mkdirp
+2026-01-21T10:18:09.2671666Z   node-ms node-nopt node-npmlog node-once node-osenv node-process-nextick-args
+2026-01-21T10:18:09.2672398Z   node-readable-stream node-rimraf node-safe-buffer node-semver
+2026-01-21T10:18:09.2673470Z   node-set-blocking node-signal-exit node-slice-ansi node-string-decoder
+2026-01-21T10:18:09.2674269Z   node-string-width node-strip-ansi node-tar node-time-stamp node-undici
+2026-01-21T10:18:09.2675082Z   node-util-deprecate node-wcwidth.js node-which node-wide-align node-wrappy
+2026-01-21T10:18:09.2680080Z   node-xtend node-yallist nodejs
+2026-01-21T10:18:09.2680508Z Suggested packages:
+2026-01-21T10:18:09.2680839Z   npm
+2026-01-21T10:18:09.2681432Z Recommended packages:
+2026-01-21T10:18:09.2681772Z   nodejs-doc
+2026-01-21T10:18:09.3267905Z The following NEW packages will be installed:
+2026-01-21T10:18:09.3272969Z   build-essential gyp libjs-inherits libnode-dev libnode109 libuv1-dev
+2026-01-21T10:18:09.3280738Z   node-abbrev node-acorn node-agent-base node-ansi-regex node-ansi-styles
+2026-01-21T10:18:09.3281662Z   node-aproba node-are-we-there-yet node-balanced-match node-brace-expansion
+2026-01-21T10:18:09.3282887Z   node-busboy node-chownr node-cjs-module-lexer node-clone node-color-convert
+2026-01-21T10:18:09.3283713Z   node-color-name node-console-control-strings node-core-util-is
+2026-01-21T10:18:09.3284508Z   node-data-uri-to-buffer node-debug node-defaults node-delegates
+2026-01-21T10:18:09.3285237Z   node-encoding node-fancy-log node-fetch node-fs.realpath node-gauge
+2026-01-21T10:18:09.3286179Z   node-glob node-graceful-fs node-gyp node-has-unicode node-https-proxy-agent
+2026-01-21T10:18:09.3286992Z   node-iconv-lite node-inflight node-inherits node-isarray node-isexe
+2026-01-21T10:18:09.3287773Z   node-jsonparse node-lru-cache node-minimatch node-minipass node-mkdirp
+2026-01-21T10:18:09.3288601Z   node-ms node-nopt node-npmlog node-once node-osenv node-process-nextick-args
+2026-01-21T10:18:09.3289413Z   node-readable-stream node-rimraf node-safe-buffer node-semver
+2026-01-21T10:18:09.3290230Z   node-set-blocking node-signal-exit node-slice-ansi node-string-decoder
+2026-01-21T10:18:09.3291080Z   node-string-width node-strip-ansi node-tar node-time-stamp node-undici
+2026-01-21T10:18:09.3291963Z   node-util-deprecate node-wcwidth.js node-which node-wide-align node-wrappy
+2026-01-21T10:18:09.3292595Z   node-xtend node-yallist nodejs
+2026-01-21T10:18:09.3475057Z 0 upgraded, 74 newly installed, 0 to remove and 116 not upgraded.
+2026-01-21T10:18:09.3479911Z Need to get 14.9 MB of archives.
+2026-01-21T10:18:09.3480475Z After this operation, 72.0 MB of additional disk space will be used.
+2026-01-21T10:18:09.3481126Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+2026-01-21T10:18:09.4351156Z Get:2 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 build-essential amd64 12.10ubuntu1 [4928 B]
+2026-01-21T10:18:09.5043981Z Get:3 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 gyp all 0.1+20220404git9ecf45e-2 [238 kB]
+2026-01-21T10:18:09.6404034Z Get:4 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libuv1-dev amd64 1.48.0-1.1build1 [136 kB]
+2026-01-21T10:18:09.7212273Z Get:5 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-xtend all 4.0.2-3 [3902 B]
+2026-01-21T10:18:09.7900767Z Get:6 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 nodejs amd64 18.19.1+dfsg-6ubuntu5 [306 kB]
+2026-01-21T10:18:09.8887675Z Get:7 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-acorn all 8.8.1+ds+~cs25.17.7-2 [115 kB]
+2026-01-21T10:18:09.9709921Z Get:8 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-cjs-module-lexer all 1.2.3+dfsg-1 [32.1 kB]
+2026-01-21T10:18:10.0401860Z Get:9 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-busboy all 1.6.0+~cs2.6.0-2 [17.3 kB]
+2026-01-21T10:18:10.1102137Z Get:10 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-undici all 5.26.3+dfsg1+~cs23.10.12-2 [325 kB]
+2026-01-21T10:18:10.2063820Z Get:11 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libnode109 amd64 18.19.1+dfsg-6ubuntu5 [11.6 MB]
+2026-01-21T10:18:10.7665091Z Get:12 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libnode-dev amd64 18.19.1+dfsg-6ubuntu5 [501 kB]
+2026-01-21T10:18:10.8356162Z Get:13 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-ms all 2.1.3+~cs0.7.31-3 [5738 B]
+2026-01-21T10:18:10.9000715Z Get:14 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-debug all 4.3.4+~cs4.1.7-1 [17.7 kB]
+2026-01-21T10:18:10.9648702Z Get:15 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-agent-base all 7.1.0~0~2023071921-5 [9738 B]
+2026-01-21T10:18:11.0291885Z Get:16 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-ansi-regex all 5.0.1-1 [4984 B]
+2026-01-21T10:18:11.0963765Z Get:17 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-aproba all 2.0.0-3 [5698 B]
+2026-01-21T10:18:11.1612484Z Get:18 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-delegates all 1.0.0-3 [4280 B]
+2026-01-21T10:18:11.2258918Z Get:19 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libjs-inherits all 2.0.4-6 [3412 B]
+2026-01-21T10:18:11.2909768Z Get:20 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-inherits all 2.0.4-6 [3004 B]
+2026-01-21T10:18:11.3550757Z Get:21 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-core-util-is all 1.0.3-1 [4066 B]
+2026-01-21T10:18:11.4194236Z Get:22 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-safe-buffer all 5.2.1+~cs2.1.2-3 [15.8 kB]
+2026-01-21T10:18:11.4840090Z Get:23 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-string-decoder all 1.3.0-6 [7044 B]
+2026-01-21T10:18:11.5488978Z Get:24 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-process-nextick-args all 2.0.1-3 [3804 B]
+2026-01-21T10:18:11.6176894Z Get:25 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-util-deprecate all 1.0.2-3 [4202 B]
+2026-01-21T10:18:11.6876764Z Get:26 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-isarray all 2.0.5-4 [4024 B]
+2026-01-21T10:18:11.7571459Z Get:27 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-readable-stream all 3.6.0+~cs3.0.0-4build1 [32.4 kB]
+2026-01-21T10:18:11.8268313Z Get:28 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-are-we-there-yet all 3.0.1+~1.1.0-1 [9066 B]
+2026-01-21T10:18:11.8957270Z Get:29 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-chownr all 2.0.0-2 [4446 B]
+2026-01-21T10:18:11.9647674Z Get:30 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-clone all 2.1.2+~2.1.2-1 [9340 B]
+2026-01-21T10:18:12.0340612Z Get:31 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-color-name all 1.1.4+~1.1.1-2 [6076 B]
+2026-01-21T10:18:12.1030231Z Get:32 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-color-convert all 2.0.1+~cs2.0.0-2 [12.8 kB]
+2026-01-21T10:18:12.1702308Z Get:33 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-console-control-strings all 1.1.0-3 [5616 B]
+2026-01-21T10:18:12.2348074Z Get:34 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-data-uri-to-buffer all 5.0.1~0~2023071921-5 [6848 B]
+2026-01-21T10:18:12.2994900Z Get:35 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-defaults all 1.0.4+~1.0.3-1 [4394 B]
+2026-01-21T10:18:12.3644202Z Get:36 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-time-stamp all 2.2.0-2 [6012 B]
+2026-01-21T10:18:12.4288948Z Get:37 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-fancy-log all 1.3.3+~cs1.3.1-2 [8102 B]
+2026-01-21T10:18:12.4939144Z Get:38 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-fetch all 3.3.2+~cs11.4.11-1 [559 kB]
+2026-01-21T10:18:12.5646347Z Get:39 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-fs.realpath all 1.0.0-3 [6176 B]
+2026-01-21T10:18:12.6294003Z Get:40 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-has-unicode all 2.0.1-5 [3962 B]
+2026-01-21T10:18:12.6939309Z Get:41 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-signal-exit all 4.1.0-6 [14.1 kB]
+2026-01-21T10:18:12.7592408Z Get:42 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-ansi-styles all 6.2.1-2 [8768 B]
+2026-01-21T10:18:12.8239662Z Get:43 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-slice-ansi all 5.0.0+~cs9.0.0-5 [9044 B]
+2026-01-21T10:18:12.8889123Z Get:44 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-strip-ansi all 6.0.1-2 [4128 B]
+2026-01-21T10:18:12.9536367Z Get:45 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-wcwidth.js all 1.0.2-2 [7204 B]
+2026-01-21T10:18:13.0181198Z Get:46 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-string-width all 4.2.3+~cs13.2.3-1 [11.4 kB]
+2026-01-21T10:18:13.0864007Z Get:47 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-wide-align all 1.1.3-4 [4228 B]
+2026-01-21T10:18:13.1534694Z Get:48 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-gauge all 4.0.4-2 [16.1 kB]
+2026-01-21T10:18:13.2181521Z Get:49 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-https-proxy-agent all 7.0.1~0~2023071921-5 [11.3 kB]
+2026-01-21T10:18:13.2827603Z Get:50 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-iconv-lite all 0.6.3-3 [158 kB]
+2026-01-21T10:18:13.3505952Z Get:51 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-wrappy all 1.0.2-3 [3732 B]
+2026-01-21T10:18:13.4155903Z Get:52 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-once all 1.4.1-1 [4664 B]
+2026-01-21T10:18:13.4801257Z Get:53 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-inflight all 1.0.6-2 [3940 B]
+2026-01-21T10:18:13.5449237Z Get:54 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-isexe all 2.0.0+~2.0.1-5 [6078 B]
+2026-01-21T10:18:13.6095694Z Get:55 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-encoding all 0.1.13-2 [4366 B]
+2026-01-21T10:18:13.6746518Z Get:56 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-jsonparse all 1.3.1-10 [8060 B]
+2026-01-21T10:18:13.7393745Z Get:57 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-yallist all 4.0.0+~4.0.1-1 [8322 B]
+2026-01-21T10:18:13.8043297Z Get:58 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-minipass all 3.3.6+~cs9.4.19-1 [42.3 kB]
+2026-01-21T10:18:13.8689034Z Get:59 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-set-blocking all 2.0.0-2 [3766 B]
+2026-01-21T10:18:13.9333542Z Get:60 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-abbrev all 1.1.1+~1.1.2-1 [5784 B]
+2026-01-21T10:18:13.9980833Z Get:61 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-balanced-match all 2.0.0-1 [4910 B]
+2026-01-21T10:18:14.0661425Z Get:62 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-brace-expansion all 2.0.1+~1.1.0-1 [8072 B]
+2026-01-21T10:18:14.1375953Z Get:63 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-minimatch all 9.0.3-4build5 [51.1 kB]
+2026-01-21T10:18:14.2031710Z Get:64 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-glob all 8.1.0+~cs8.5.15-1 [137 kB]
+2026-01-21T10:18:14.2723696Z Get:65 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-graceful-fs all 4.2.10-1 [14.0 kB]
+2026-01-21T10:18:14.3375890Z Get:66 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-mkdirp all 1.0.4+~1.0.2-4 [11.3 kB]
+2026-01-21T10:18:14.4023776Z Get:67 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-nopt all 5.0.0-4 [10.9 kB]
+2026-01-21T10:18:14.4669154Z Get:68 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-npmlog all 7.0.1+~4.1.4-1 [9826 B]
+2026-01-21T10:18:14.5318342Z Get:69 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-osenv all 0.1.5+~0.1.1-1 [5972 B]
+2026-01-21T10:18:14.5960436Z Get:70 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-rimraf all 3.0.2-2 [10.4 kB]
+2026-01-21T10:18:14.6692991Z Get:71 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-lru-cache all 7.14.1-1 [23.9 kB]
+2026-01-21T10:18:14.7661670Z Get:72 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-semver all 7.5.4+~7.5.0-2 [44.3 kB]
+2026-01-21T10:18:14.8843026Z Get:73 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-tar all 6.1.13+~cs7.0.5-3 [51.1 kB]
+2026-01-21T10:18:14.9923699Z Get:74 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-which all 2.0.2+~cs1.3.2-3 [7154 B]
+2026-01-21T10:18:15.0613379Z Get:75 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-gyp all 9.3.0-3 [36.1 kB]
+2026-01-21T10:18:15.4079417Z Fetched 14.9 MB in 6s (2583 kB/s)
+2026-01-21T10:18:15.4635478Z Selecting previously unselected package build-essential.
+2026-01-21T10:18:15.5648837Z (Reading database ... 
+2026-01-21T10:18:15.5649243Z (Reading database ... 5%
+2026-01-21T10:18:15.5649732Z (Reading database ... 10%
+2026-01-21T10:18:15.5650205Z (Reading database ... 15%
+2026-01-21T10:18:15.5651098Z (Reading database ... 20%
+2026-01-21T10:18:15.5651775Z (Reading database ... 25%
+2026-01-21T10:18:15.5652945Z (Reading database ... 30%
+2026-01-21T10:18:15.5653974Z (Reading database ... 35%
+2026-01-21T10:18:15.5654333Z (Reading database ... 40%
+2026-01-21T10:18:15.5654648Z (Reading database ... 45%
+2026-01-21T10:18:15.5655133Z (Reading database ... 50%
+2026-01-21T10:18:15.6573226Z (Reading database ... 55%
+2026-01-21T10:18:16.0199679Z (Reading database ... 60%
+2026-01-21T10:18:16.2051139Z (Reading database ... 65%
+2026-01-21T10:18:16.2888241Z (Reading database ... 70%
+2026-01-21T10:18:16.4506727Z (Reading database ... 75%
+2026-01-21T10:18:16.9758374Z (Reading database ... 80%
+2026-01-21T10:18:17.5411076Z (Reading database ... 85%
+2026-01-21T10:18:18.1673487Z (Reading database ... 90%
+2026-01-21T10:18:18.7753878Z (Reading database ... 95%
+2026-01-21T10:18:18.7756373Z (Reading database ... 100%
+2026-01-21T10:18:18.7759252Z (Reading database ... 217536 files and directories currently installed.)
+2026-01-21T10:18:18.7803432Z Preparing to unpack .../00-build-essential_12.10ubuntu1_amd64.deb ...
+2026-01-21T10:18:18.7826204Z Unpacking build-essential (12.10ubuntu1) ...
+2026-01-21T10:18:18.8082304Z Selecting previously unselected package gyp.
+2026-01-21T10:18:18.8215853Z Preparing to unpack .../01-gyp_0.1+20220404git9ecf45e-2_all.deb ...
+2026-01-21T10:18:18.8223823Z Unpacking gyp (0.1+20220404git9ecf45e-2) ...
+2026-01-21T10:18:18.8657438Z Selecting previously unselected package libuv1-dev:amd64.
+2026-01-21T10:18:18.8796607Z Preparing to unpack .../02-libuv1-dev_1.48.0-1.1build1_amd64.deb ...
+2026-01-21T10:18:18.8806203Z Unpacking libuv1-dev:amd64 (1.48.0-1.1build1) ...
+2026-01-21T10:18:18.9097256Z Selecting previously unselected package node-xtend.
+2026-01-21T10:18:18.9235655Z Preparing to unpack .../03-node-xtend_4.0.2-3_all.deb ...
+2026-01-21T10:18:18.9244306Z Unpacking node-xtend (4.0.2-3) ...
+2026-01-21T10:18:18.9460727Z Selecting previously unselected package nodejs.
+2026-01-21T10:18:18.9597322Z Preparing to unpack .../04-nodejs_18.19.1+dfsg-6ubuntu5_amd64.deb ...
+2026-01-21T10:18:18.9606467Z Unpacking nodejs (18.19.1+dfsg-6ubuntu5) ...
+2026-01-21T10:18:19.0534109Z Selecting previously unselected package node-acorn.
+2026-01-21T10:18:19.0671917Z Preparing to unpack .../05-node-acorn_8.8.1+ds+~cs25.17.7-2_all.deb ...
+2026-01-21T10:18:19.0683484Z Unpacking node-acorn (8.8.1+ds+~cs25.17.7-2) ...
+2026-01-21T10:18:19.1282886Z Selecting previously unselected package node-cjs-module-lexer.
+2026-01-21T10:18:19.1422557Z Preparing to unpack .../06-node-cjs-module-lexer_1.2.3+dfsg-1_all.deb ...
+2026-01-21T10:18:19.1430679Z Unpacking node-cjs-module-lexer (1.2.3+dfsg-1) ...
+2026-01-21T10:18:19.1660921Z Selecting previously unselected package node-busboy.
+2026-01-21T10:18:19.1799096Z Preparing to unpack .../07-node-busboy_1.6.0+~cs2.6.0-2_all.deb ...
+2026-01-21T10:18:19.1808075Z Unpacking node-busboy (1.6.0+~cs2.6.0-2) ...
+2026-01-21T10:18:19.2034794Z Selecting previously unselected package node-undici.
+2026-01-21T10:18:19.2175617Z Preparing to unpack .../08-node-undici_5.26.3+dfsg1+~cs23.10.12-2_all.deb ...
+2026-01-21T10:18:19.2184249Z Unpacking node-undici (5.26.3+dfsg1+~cs23.10.12-2) ...
+2026-01-21T10:18:19.2756898Z Selecting previously unselected package libnode109:amd64.
+2026-01-21T10:18:19.2892577Z Preparing to unpack .../09-libnode109_18.19.1+dfsg-6ubuntu5_amd64.deb ...
+2026-01-21T10:18:19.2910525Z Unpacking libnode109:amd64 (18.19.1+dfsg-6ubuntu5) ...
+2026-01-21T10:18:19.5011185Z Selecting previously unselected package libnode-dev.
+2026-01-21T10:18:19.5150495Z Preparing to unpack .../10-libnode-dev_18.19.1+dfsg-6ubuntu5_amd64.deb ...
+2026-01-21T10:18:19.5158386Z Unpacking libnode-dev (18.19.1+dfsg-6ubuntu5) ...
+2026-01-21T10:18:19.5998807Z Selecting previously unselected package node-ms.
+2026-01-21T10:18:19.6138492Z Preparing to unpack .../11-node-ms_2.1.3+~cs0.7.31-3_all.deb ...
+2026-01-21T10:18:19.6146955Z Unpacking node-ms (2.1.3+~cs0.7.31-3) ...
+2026-01-21T10:18:19.6359795Z Selecting previously unselected package node-debug.
+2026-01-21T10:18:19.6502930Z Preparing to unpack .../12-node-debug_4.3.4+~cs4.1.7-1_all.deb ...
+2026-01-21T10:18:19.6508302Z Unpacking node-debug (4.3.4+~cs4.1.7-1) ...
+2026-01-21T10:18:19.6716556Z Selecting previously unselected package node-agent-base.
+2026-01-21T10:18:19.6861522Z Preparing to unpack .../13-node-agent-base_7.1.0~0~2023071921-5_all.deb ...
+2026-01-21T10:18:19.6869992Z Unpacking node-agent-base (7.1.0~0~2023071921-5) ...
+2026-01-21T10:18:19.7085658Z Selecting previously unselected package node-ansi-regex.
+2026-01-21T10:18:19.7222010Z Preparing to unpack .../14-node-ansi-regex_5.0.1-1_all.deb ...
+2026-01-21T10:18:19.7232500Z Unpacking node-ansi-regex (5.0.1-1) ...
+2026-01-21T10:18:19.7487345Z Selecting previously unselected package node-aproba.
+2026-01-21T10:18:19.7627749Z Preparing to unpack .../15-node-aproba_2.0.0-3_all.deb ...
+2026-01-21T10:18:19.7635765Z Unpacking node-aproba (2.0.0-3) ...
+2026-01-21T10:18:19.7834315Z Selecting previously unselected package node-delegates.
+2026-01-21T10:18:19.7974005Z Preparing to unpack .../16-node-delegates_1.0.0-3_all.deb ...
+2026-01-21T10:18:19.7982155Z Unpacking node-delegates (1.0.0-3) ...
+2026-01-21T10:18:19.8183987Z Selecting previously unselected package libjs-inherits.
+2026-01-21T10:18:19.8321073Z Preparing to unpack .../17-libjs-inherits_2.0.4-6_all.deb ...
+2026-01-21T10:18:19.8330300Z Unpacking libjs-inherits (2.0.4-6) ...
+2026-01-21T10:18:19.8567923Z Selecting previously unselected package node-inherits.
+2026-01-21T10:18:19.8703410Z Preparing to unpack .../18-node-inherits_2.0.4-6_all.deb ...
+2026-01-21T10:18:19.8712405Z Unpacking node-inherits (2.0.4-6) ...
+2026-01-21T10:18:19.8910729Z Selecting previously unselected package node-core-util-is.
+2026-01-21T10:18:19.9045940Z Preparing to unpack .../19-node-core-util-is_1.0.3-1_all.deb ...
+2026-01-21T10:18:19.9056094Z Unpacking node-core-util-is (1.0.3-1) ...
+2026-01-21T10:18:19.9263662Z Selecting previously unselected package node-safe-buffer.
+2026-01-21T10:18:19.9402175Z Preparing to unpack .../20-node-safe-buffer_5.2.1+~cs2.1.2-3_all.deb ...
+2026-01-21T10:18:19.9410146Z Unpacking node-safe-buffer (5.2.1+~cs2.1.2-3) ...
+2026-01-21T10:18:19.9614597Z Selecting previously unselected package node-string-decoder.
+2026-01-21T10:18:19.9749841Z Preparing to unpack .../21-node-string-decoder_1.3.0-6_all.deb ...
+2026-01-21T10:18:19.9757188Z Unpacking node-string-decoder (1.3.0-6) ...
+2026-01-21T10:18:19.9959943Z Selecting previously unselected package node-process-nextick-args.
+2026-01-21T10:18:20.0102956Z Preparing to unpack .../22-node-process-nextick-args_2.0.1-3_all.deb ...
+2026-01-21T10:18:20.0110787Z Unpacking node-process-nextick-args (2.0.1-3) ...
+2026-01-21T10:18:20.0344826Z Selecting previously unselected package node-util-deprecate.
+2026-01-21T10:18:20.0484896Z Preparing to unpack .../23-node-util-deprecate_1.0.2-3_all.deb ...
+2026-01-21T10:18:20.0504987Z Unpacking node-util-deprecate (1.0.2-3) ...
+2026-01-21T10:18:20.0715695Z Selecting previously unselected package node-isarray.
+2026-01-21T10:18:20.0856837Z Preparing to unpack .../24-node-isarray_2.0.5-4_all.deb ...
+2026-01-21T10:18:20.0867270Z Unpacking node-isarray (2.0.5-4) ...
+2026-01-21T10:18:20.1078932Z Selecting previously unselected package node-readable-stream.
+2026-01-21T10:18:20.1214329Z Preparing to unpack .../25-node-readable-stream_3.6.0+~cs3.0.0-4build1_all.deb ...
+2026-01-21T10:18:20.1225619Z Unpacking node-readable-stream (3.6.0+~cs3.0.0-4build1) ...
+2026-01-21T10:18:20.1476817Z Selecting previously unselected package node-are-we-there-yet.
+2026-01-21T10:18:20.1612885Z Preparing to unpack .../26-node-are-we-there-yet_3.0.1+~1.1.0-1_all.deb ...
+2026-01-21T10:18:20.1622918Z Unpacking node-are-we-there-yet (3.0.1+~1.1.0-1) ...
+2026-01-21T10:18:20.1832057Z Selecting previously unselected package node-chownr.
+2026-01-21T10:18:20.1967715Z Preparing to unpack .../27-node-chownr_2.0.0-2_all.deb ...
+2026-01-21T10:18:20.1976809Z Unpacking node-chownr (2.0.0-2) ...
+2026-01-21T10:18:20.2177601Z Selecting previously unselected package node-clone.
+2026-01-21T10:18:20.2315172Z Preparing to unpack .../28-node-clone_2.1.2+~2.1.2-1_all.deb ...
+2026-01-21T10:18:20.2320789Z Unpacking node-clone (2.1.2+~2.1.2-1) ...
+2026-01-21T10:18:20.2523935Z Selecting previously unselected package node-color-name.
+2026-01-21T10:18:20.2658272Z Preparing to unpack .../29-node-color-name_1.1.4+~1.1.1-2_all.deb ...
+2026-01-21T10:18:20.2669471Z Unpacking node-color-name (1.1.4+~1.1.1-2) ...
+2026-01-21T10:18:20.3089215Z Selecting previously unselected package node-color-convert.
+2026-01-21T10:18:20.3225072Z Preparing to unpack .../30-node-color-convert_2.0.1+~cs2.0.0-2_all.deb ...
+2026-01-21T10:18:20.3235887Z Unpacking node-color-convert (2.0.1+~cs2.0.0-2) ...
+2026-01-21T10:18:20.3445199Z Selecting previously unselected package node-console-control-strings.
+2026-01-21T10:18:20.3582445Z Preparing to unpack .../31-node-console-control-strings_1.1.0-3_all.deb ...
+2026-01-21T10:18:20.3594406Z Unpacking node-console-control-strings (1.1.0-3) ...
+2026-01-21T10:18:20.3799187Z Selecting previously unselected package node-data-uri-to-buffer.
+2026-01-21T10:18:20.3934837Z Preparing to unpack .../32-node-data-uri-to-buffer_5.0.1~0~2023071921-5_all.deb ...
+2026-01-21T10:18:20.3944476Z Unpacking node-data-uri-to-buffer (5.0.1~0~2023071921-5) ...
+2026-01-21T10:18:20.4185183Z Selecting previously unselected package node-defaults.
+2026-01-21T10:18:20.4323348Z Preparing to unpack .../33-node-defaults_1.0.4+~1.0.3-1_all.deb ...
+2026-01-21T10:18:20.4332717Z Unpacking node-defaults (1.0.4+~1.0.3-1) ...
+2026-01-21T10:18:20.4534746Z Selecting previously unselected package node-time-stamp.
+2026-01-21T10:18:20.4670021Z Preparing to unpack .../34-node-time-stamp_2.2.0-2_all.deb ...
+2026-01-21T10:18:20.4679706Z Unpacking node-time-stamp (2.2.0-2) ...
+2026-01-21T10:18:20.4878297Z Selecting previously unselected package node-fancy-log.
+2026-01-21T10:18:20.5013741Z Preparing to unpack .../35-node-fancy-log_1.3.3+~cs1.3.1-2_all.deb ...
+2026-01-21T10:18:20.5023410Z Unpacking node-fancy-log (1.3.3+~cs1.3.1-2) ...
+2026-01-21T10:18:20.5248190Z Selecting previously unselected package node-fetch.
+2026-01-21T10:18:20.5387402Z Preparing to unpack .../36-node-fetch_3.3.2+~cs11.4.11-1_all.deb ...
+2026-01-21T10:18:20.5417472Z Unpacking node-fetch (3.3.2+~cs11.4.11-1) ...
+2026-01-21T10:18:20.6009076Z Selecting previously unselected package node-fs.realpath.
+2026-01-21T10:18:20.6152077Z Preparing to unpack .../37-node-fs.realpath_1.0.0-3_all.deb ...
+2026-01-21T10:18:20.6162283Z Unpacking node-fs.realpath (1.0.0-3) ...
+2026-01-21T10:18:20.6368245Z Selecting previously unselected package node-has-unicode.
+2026-01-21T10:18:20.6506418Z Preparing to unpack .../38-node-has-unicode_2.0.1-5_all.deb ...
+2026-01-21T10:18:20.6515032Z Unpacking node-has-unicode (2.0.1-5) ...
+2026-01-21T10:18:20.6717621Z Selecting previously unselected package node-signal-exit.
+2026-01-21T10:18:20.6861803Z Preparing to unpack .../39-node-signal-exit_4.1.0-6_all.deb ...
+2026-01-21T10:18:20.6869306Z Unpacking node-signal-exit (4.1.0-6) ...
+2026-01-21T10:18:20.7114142Z Selecting previously unselected package node-ansi-styles.
+2026-01-21T10:18:20.7253076Z Preparing to unpack .../40-node-ansi-styles_6.2.1-2_all.deb ...
+2026-01-21T10:18:20.7261998Z Unpacking node-ansi-styles (6.2.1-2) ...
+2026-01-21T10:18:20.7467398Z Selecting previously unselected package node-slice-ansi.
+2026-01-21T10:18:20.7606247Z Preparing to unpack .../41-node-slice-ansi_5.0.0+~cs9.0.0-5_all.deb ...
+2026-01-21T10:18:20.7616133Z Unpacking node-slice-ansi (5.0.0+~cs9.0.0-5) ...
+2026-01-21T10:18:20.7828799Z Selecting previously unselected package node-strip-ansi.
+2026-01-21T10:18:20.7963375Z Preparing to unpack .../42-node-strip-ansi_6.0.1-2_all.deb ...
+2026-01-21T10:18:20.7974306Z Unpacking node-strip-ansi (6.0.1-2) ...
+2026-01-21T10:18:20.8331042Z Selecting previously unselected package node-wcwidth.js.
+2026-01-21T10:18:20.8466510Z Preparing to unpack .../43-node-wcwidth.js_1.0.2-2_all.deb ...
+2026-01-21T10:18:20.8472847Z Unpacking node-wcwidth.js (1.0.2-2) ...
+2026-01-21T10:18:20.8673381Z Selecting previously unselected package node-string-width.
+2026-01-21T10:18:20.8807933Z Preparing to unpack .../44-node-string-width_4.2.3+~cs13.2.3-1_all.deb ...
+2026-01-21T10:18:20.8816404Z Unpacking node-string-width (4.2.3+~cs13.2.3-1) ...
+2026-01-21T10:18:20.9043925Z Selecting previously unselected package node-wide-align.
+2026-01-21T10:18:20.9178521Z Preparing to unpack .../45-node-wide-align_1.1.3-4_all.deb ...
+2026-01-21T10:18:20.9188448Z Unpacking node-wide-align (1.1.3-4) ...
+2026-01-21T10:18:20.9388056Z Selecting previously unselected package node-gauge.
+2026-01-21T10:18:20.9521104Z Preparing to unpack .../46-node-gauge_4.0.4-2_all.deb ...
+2026-01-21T10:18:20.9527574Z Unpacking node-gauge (4.0.4-2) ...
+2026-01-21T10:18:20.9746576Z Selecting previously unselected package node-https-proxy-agent.
+2026-01-21T10:18:20.9879930Z Preparing to unpack .../47-node-https-proxy-agent_7.0.1~0~2023071921-5_all.deb ...
+2026-01-21T10:18:20.9889574Z Unpacking node-https-proxy-agent (7.0.1~0~2023071921-5) ...
+2026-01-21T10:18:21.0097103Z Selecting previously unselected package node-iconv-lite.
+2026-01-21T10:18:21.0230837Z Preparing to unpack .../48-node-iconv-lite_0.6.3-3_all.deb ...
+2026-01-21T10:18:21.0241018Z Unpacking node-iconv-lite (0.6.3-3) ...
+2026-01-21T10:18:21.0489403Z Selecting previously unselected package node-wrappy.
+2026-01-21T10:18:21.0624876Z Preparing to unpack .../49-node-wrappy_1.0.2-3_all.deb ...
+2026-01-21T10:18:21.0639184Z Unpacking node-wrappy (1.0.2-3) ...
+2026-01-21T10:18:21.0849424Z Selecting previously unselected package node-once.
+2026-01-21T10:18:21.0985255Z Preparing to unpack .../50-node-once_1.4.1-1_all.deb ...
+2026-01-21T10:18:21.0994794Z Unpacking node-once (1.4.1-1) ...
+2026-01-21T10:18:21.1197172Z Selecting previously unselected package node-inflight.
+2026-01-21T10:18:21.1330468Z Preparing to unpack .../51-node-inflight_1.0.6-2_all.deb ...
+2026-01-21T10:18:21.1339434Z Unpacking node-inflight (1.0.6-2) ...
+2026-01-21T10:18:21.1538640Z Selecting previously unselected package node-isexe.
+2026-01-21T10:18:21.1671479Z Preparing to unpack .../52-node-isexe_2.0.0+~2.0.1-5_all.deb ...
+2026-01-21T10:18:21.1681135Z Unpacking node-isexe (2.0.0+~2.0.1-5) ...
+2026-01-21T10:18:21.1910347Z Selecting previously unselected package node-encoding.
+2026-01-21T10:18:21.2043011Z Preparing to unpack .../53-node-encoding_0.1.13-2_all.deb ...
+2026-01-21T10:18:21.2053658Z Unpacking node-encoding (0.1.13-2) ...
+2026-01-21T10:18:21.2255824Z Selecting previously unselected package node-jsonparse.
+2026-01-21T10:18:21.2391547Z Preparing to unpack .../54-node-jsonparse_1.3.1-10_all.deb ...
+2026-01-21T10:18:21.2401957Z Unpacking node-jsonparse (1.3.1-10) ...
+2026-01-21T10:18:21.2617658Z Selecting previously unselected package node-yallist.
+2026-01-21T10:18:21.2752656Z Preparing to unpack .../55-node-yallist_4.0.0+~4.0.1-1_all.deb ...
+2026-01-21T10:18:21.2762510Z Unpacking node-yallist (4.0.0+~4.0.1-1) ...
+2026-01-21T10:18:21.2970062Z Selecting previously unselected package node-minipass.
+2026-01-21T10:18:21.3105845Z Preparing to unpack .../56-node-minipass_3.3.6+~cs9.4.19-1_all.deb ...
+2026-01-21T10:18:21.3117212Z Unpacking node-minipass (3.3.6+~cs9.4.19-1) ...
+2026-01-21T10:18:21.3395230Z Selecting previously unselected package node-set-blocking.
+2026-01-21T10:18:21.3529865Z Preparing to unpack .../57-node-set-blocking_2.0.0-2_all.deb ...
+2026-01-21T10:18:21.3542258Z Unpacking node-set-blocking (2.0.0-2) ...
+2026-01-21T10:18:21.3752816Z Selecting previously unselected package node-abbrev.
+2026-01-21T10:18:21.3884541Z Preparing to unpack .../58-node-abbrev_1.1.1+~1.1.2-1_all.deb ...
+2026-01-21T10:18:21.3895516Z Unpacking node-abbrev (1.1.1+~1.1.2-1) ...
+2026-01-21T10:18:21.4101552Z Selecting previously unselected package node-balanced-match.
+2026-01-21T10:18:21.4232930Z Preparing to unpack .../59-node-balanced-match_2.0.0-1_all.deb ...
+2026-01-21T10:18:21.4241542Z Unpacking node-balanced-match (2.0.0-1) ...
+2026-01-21T10:18:21.4444827Z Selecting previously unselected package node-brace-expansion.
+2026-01-21T10:18:21.4576912Z Preparing to unpack .../60-node-brace-expansion_2.0.1+~1.1.0-1_all.deb ...
+2026-01-21T10:18:21.4586694Z Unpacking node-brace-expansion (2.0.1+~1.1.0-1) ...
+2026-01-21T10:18:21.4789908Z Selecting previously unselected package node-minimatch.
+2026-01-21T10:18:21.4921943Z Preparing to unpack .../61-node-minimatch_9.0.3-4build5_all.deb ...
+2026-01-21T10:18:21.4933199Z Unpacking node-minimatch (9.0.3-4build5) ...
+2026-01-21T10:18:21.5233790Z Selecting previously unselected package node-glob.
+2026-01-21T10:18:21.5366056Z Preparing to unpack .../62-node-glob_8.1.0+~cs8.5.15-1_all.deb ...
+2026-01-21T10:18:21.5374869Z Unpacking node-glob (8.1.0+~cs8.5.15-1) ...
+2026-01-21T10:18:21.5616595Z Selecting previously unselected package node-graceful-fs.
+2026-01-21T10:18:21.5747340Z Preparing to unpack .../63-node-graceful-fs_4.2.10-1_all.deb ...
+2026-01-21T10:18:21.5757558Z Unpacking node-graceful-fs (4.2.10-1) ...
+2026-01-21T10:18:21.5969136Z Selecting previously unselected package node-mkdirp.
+2026-01-21T10:18:21.6099343Z Preparing to unpack .../64-node-mkdirp_1.0.4+~1.0.2-4_all.deb ...
+2026-01-21T10:18:21.6108925Z Unpacking node-mkdirp (1.0.4+~1.0.2-4) ...
+2026-01-21T10:18:21.6319563Z Selecting previously unselected package node-nopt.
+2026-01-21T10:18:21.6447817Z Preparing to unpack .../65-node-nopt_5.0.0-4_all.deb ...
+2026-01-21T10:18:21.6456155Z Unpacking node-nopt (5.0.0-4) ...
+2026-01-21T10:18:21.6661825Z Selecting previously unselected package node-npmlog.
+2026-01-21T10:18:21.6789742Z Preparing to unpack .../66-node-npmlog_7.0.1+~4.1.4-1_all.deb ...
+2026-01-21T10:18:21.6802433Z Unpacking node-npmlog (7.0.1+~4.1.4-1) ...
+2026-01-21T10:18:21.7011799Z Selecting previously unselected package node-osenv.
+2026-01-21T10:18:21.7141364Z Preparing to unpack .../67-node-osenv_0.1.5+~0.1.1-1_all.deb ...
+2026-01-21T10:18:21.7149147Z Unpacking node-osenv (0.1.5+~0.1.1-1) ...
+2026-01-21T10:18:21.7348871Z Selecting previously unselected package node-rimraf.
+2026-01-21T10:18:21.7474635Z Preparing to unpack .../68-node-rimraf_3.0.2-2_all.deb ...
+2026-01-21T10:18:21.7483553Z Unpacking node-rimraf (3.0.2-2) ...
+2026-01-21T10:18:21.7735028Z Selecting previously unselected package node-lru-cache.
+2026-01-21T10:18:21.7864316Z Preparing to unpack .../69-node-lru-cache_7.14.1-1_all.deb ...
+2026-01-21T10:18:21.7874040Z Unpacking node-lru-cache (7.14.1-1) ...
+2026-01-21T10:18:21.8078007Z Selecting previously unselected package node-semver.
+2026-01-21T10:18:21.8207014Z Preparing to unpack .../70-node-semver_7.5.4+~7.5.0-2_all.deb ...
+2026-01-21T10:18:21.8216179Z Unpacking node-semver (7.5.4+~7.5.0-2) ...
+2026-01-21T10:18:21.8589644Z Selecting previously unselected package node-tar.
+2026-01-21T10:18:21.8723753Z Preparing to unpack .../71-node-tar_6.1.13+~cs7.0.5-3_all.deb ...
+2026-01-21T10:18:21.8733581Z Unpacking node-tar (6.1.13+~cs7.0.5-3) ...
+2026-01-21T10:18:21.8997832Z Selecting previously unselected package node-which.
+2026-01-21T10:18:21.9133603Z Preparing to unpack .../72-node-which_2.0.2+~cs1.3.2-3_all.deb ...
+2026-01-21T10:18:21.9143875Z Unpacking node-which (2.0.2+~cs1.3.2-3) ...
+2026-01-21T10:18:21.9349570Z Selecting previously unselected package node-gyp.
+2026-01-21T10:18:21.9481600Z Preparing to unpack .../73-node-gyp_9.3.0-3_all.deb ...
+2026-01-21T10:18:21.9490272Z Unpacking node-gyp (9.3.0-3) ...
+2026-01-21T10:18:22.0072065Z Setting up libuv1-dev:amd64 (1.48.0-1.1build1) ...
+2026-01-21T10:18:22.0095047Z Setting up node-fs.realpath (1.0.0-3) ...
+2026-01-21T10:18:22.0115064Z Setting up node-abbrev (1.1.1+~1.1.2-1) ...
+2026-01-21T10:18:22.0134879Z Setting up node-yallist (4.0.0+~4.0.1-1) ...
+2026-01-21T10:18:22.0156748Z Setting up libjs-inherits (2.0.4-6) ...
+2026-01-21T10:18:22.0183469Z Setting up node-ansi-regex (5.0.1-1) ...
+2026-01-21T10:18:22.0206668Z Setting up node-util-deprecate (1.0.2-3) ...
+2026-01-21T10:18:22.0229886Z Setting up node-delegates (1.0.0-3) ...
+2026-01-21T10:18:22.0250607Z Setting up node-isexe (2.0.0+~2.0.1-5) ...
+2026-01-21T10:18:22.0271642Z Setting up node-jsonparse (1.3.1-10) ...
+2026-01-21T10:18:22.0293808Z Setting up node-color-name (1.1.4+~1.1.1-2) ...
+2026-01-21T10:18:22.0313656Z Setting up node-cjs-module-lexer (1.2.3+dfsg-1) ...
+2026-01-21T10:18:22.0337029Z Setting up node-console-control-strings (1.1.0-3) ...
+2026-01-21T10:18:22.0358165Z Setting up node-clone (2.1.2+~2.1.2-1) ...
+2026-01-21T10:18:22.0381294Z Setting up node-chownr (2.0.0-2) ...
+2026-01-21T10:18:22.0402130Z Setting up node-inherits (2.0.4-6) ...
+2026-01-21T10:18:22.0422500Z Setting up node-safe-buffer (5.2.1+~cs2.1.2-3) ...
+2026-01-21T10:18:22.0444070Z Setting up node-balanced-match (2.0.0-1) ...
+2026-01-21T10:18:22.0464593Z Setting up node-brace-expansion (2.0.1+~1.1.0-1) ...
+2026-01-21T10:18:22.0485568Z Setting up node-set-blocking (2.0.0-2) ...
+2026-01-21T10:18:22.0530646Z Setting up node-signal-exit (4.1.0-6) ...
+2026-01-21T10:18:22.0574009Z Setting up node-wrappy (1.0.2-3) ...
+2026-01-21T10:18:22.0611759Z Setting up node-defaults (1.0.4+~1.0.3-1) ...
+2026-01-21T10:18:22.0636142Z Setting up node-graceful-fs (4.2.10-1) ...
+2026-01-21T10:18:22.0661799Z Setting up node-aproba (2.0.0-3) ...
+2026-01-21T10:18:22.0799916Z Setting up build-essential (12.10ubuntu1) ...
+2026-01-21T10:18:22.0825555Z Setting up node-string-decoder (1.3.0-6) ...
+2026-01-21T10:18:22.0850525Z Setting up node-time-stamp (2.2.0-2) ...
+2026-01-21T10:18:22.0877315Z Setting up node-core-util-is (1.0.3-1) ...
+2026-01-21T10:18:22.0903091Z Setting up node-minimatch (9.0.3-4build5) ...
+2026-01-21T10:18:22.0945804Z Setting up node-xtend (4.0.2-3) ...
+2026-01-21T10:18:22.0976942Z Setting up node-color-convert (2.0.1+~cs2.0.0-2) ...
+2026-01-21T10:18:22.1009841Z Setting up node-data-uri-to-buffer (5.0.1~0~2023071921-5) ...
+2026-01-21T10:18:22.1045663Z Setting up node-isarray (2.0.5-4) ...
+2026-01-21T10:18:22.1071719Z Setting up node-osenv (0.1.5+~0.1.1-1) ...
+2026-01-21T10:18:22.1099068Z Setting up node-process-nextick-args (2.0.1-3) ...
+2026-01-21T10:18:22.1122234Z Setting up node-has-unicode (2.0.1-5) ...
+2026-01-21T10:18:22.1147580Z Setting up node-busboy (1.6.0+~cs2.6.0-2) ...
+2026-01-21T10:18:22.1168317Z Setting up gyp (0.1+20220404git9ecf45e-2) ...
+2026-01-21T10:18:22.4077539Z Setting up node-readable-stream (3.6.0+~cs3.0.0-4build1) ...
+2026-01-21T10:18:22.4101507Z Setting up node-lru-cache (7.14.1-1) ...
+2026-01-21T10:18:22.4123599Z Setting up node-once (1.4.1-1) ...
+2026-01-21T10:18:22.4147200Z Setting up node-are-we-there-yet (3.0.1+~1.1.0-1) ...
+2026-01-21T10:18:22.4172391Z Setting up node-fancy-log (1.3.3+~cs1.3.1-2) ...
+2026-01-21T10:18:22.4203673Z Setting up node-wcwidth.js (1.0.2-2) ...
+2026-01-21T10:18:22.4231661Z Setting up node-fetch (3.3.2+~cs11.4.11-1) ...
+2026-01-21T10:18:22.4253392Z Setting up node-iconv-lite (0.6.3-3) ...
+2026-01-21T10:18:22.4280791Z Setting up node-ansi-styles (6.2.1-2) ...
+2026-01-21T10:18:22.4308845Z Setting up node-undici (5.26.3+dfsg1+~cs23.10.12-2) ...
+2026-01-21T10:18:22.4335187Z Setting up node-inflight (1.0.6-2) ...
+2026-01-21T10:18:22.4373942Z Setting up node-encoding (0.1.13-2) ...
+2026-01-21T10:18:22.4423697Z Setting up node-slice-ansi (5.0.0+~cs9.0.0-5) ...
+2026-01-21T10:18:22.4459581Z Setting up node-glob (8.1.0+~cs8.5.15-1) ...
+2026-01-21T10:18:22.4486790Z Setting up node-minipass (3.3.6+~cs9.4.19-1) ...
+2026-01-21T10:18:22.4569816Z Setting up node-acorn (8.8.1+ds+~cs25.17.7-2) ...
+2026-01-21T10:18:22.4624532Z Setting up libnode109:amd64 (18.19.1+dfsg-6ubuntu5) ...
+2026-01-21T10:18:22.4655633Z Setting up nodejs (18.19.1+dfsg-6ubuntu5) ...
+2026-01-21T10:18:22.4717840Z update-alternatives: using /usr/bin/nodejs to provide /usr/bin/js (js) in auto mode
+2026-01-21T10:18:22.4746728Z Setting up node-strip-ansi (6.0.1-2) ...
+2026-01-21T10:18:22.4772544Z Setting up node-which (2.0.2+~cs1.3.2-3) ...
+2026-01-21T10:18:22.4816733Z Setting up node-mkdirp (1.0.4+~1.0.2-4) ...
+2026-01-21T10:18:22.4838959Z Setting up node-nopt (5.0.0-4) ...
+2026-01-21T10:18:22.4868937Z Setting up node-ms (2.1.3+~cs0.7.31-3) ...
+2026-01-21T10:18:22.4895940Z Setting up node-rimraf (3.0.2-2) ...
+2026-01-21T10:18:22.4921217Z Setting up node-string-width (4.2.3+~cs13.2.3-1) ...
+2026-01-21T10:18:22.4945231Z Setting up node-semver (7.5.4+~7.5.0-2) ...
+2026-01-21T10:18:22.4967822Z Setting up libnode-dev (18.19.1+dfsg-6ubuntu5) ...
+2026-01-21T10:18:22.4993175Z Setting up node-debug (4.3.4+~cs4.1.7-1) ...
+2026-01-21T10:18:22.5020286Z Setting up node-agent-base (7.1.0~0~2023071921-5) ...
+2026-01-21T10:18:22.5055062Z Setting up node-tar (6.1.13+~cs7.0.5-3) ...
+2026-01-21T10:18:22.5079058Z Setting up node-wide-align (1.1.3-4) ...
+2026-01-21T10:18:22.5108130Z Setting up node-https-proxy-agent (7.0.1~0~2023071921-5) ...
+2026-01-21T10:18:22.5133031Z Setting up node-gauge (4.0.4-2) ...
+2026-01-21T10:18:22.5163158Z Setting up node-npmlog (7.0.1+~4.1.4-1) ...
+2026-01-21T10:18:22.5193355Z Setting up node-gyp (9.3.0-3) ...
+2026-01-21T10:18:22.5221017Z Processing triggers for libc-bin (2.39-0ubuntu8.6) ...
+2026-01-21T10:18:24.2396834Z Processing triggers for man-db (2.12.0-4build2) ...
+2026-01-21T10:18:24.2536982Z Not building database; man-db/auto-update is not 'true'.
+2026-01-21T10:18:25.5159969Z 
+2026-01-21T10:18:25.5160843Z Running kernel seems to be up-to-date.
+2026-01-21T10:18:25.5161552Z 
+2026-01-21T10:18:25.5162933Z No services need to be restarted.
+2026-01-21T10:18:25.5163434Z 
+2026-01-21T10:18:25.5164771Z No containers need to be restarted.
+2026-01-21T10:18:25.5165244Z 
+2026-01-21T10:18:25.5165810Z No user sessions are running outdated binaries.
+2026-01-21T10:18:25.5166698Z 
+2026-01-21T10:18:25.5167314Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+2026-01-21T10:18:26.3651020Z ##[group]Run actions/checkout@v4
+2026-01-21T10:18:26.3651289Z with:
+2026-01-21T10:18:26.3651549Z   repository: ds-products/pj-skyperfectv-llm-idol-manager
+2026-01-21T10:18:26.3651987Z   token: ***
+2026-01-21T10:18:26.3652174Z   ssh-strict: true
+2026-01-21T10:18:26.3652359Z   ssh-user: git
+2026-01-21T10:18:26.3652538Z   persist-credentials: true
+2026-01-21T10:18:26.3652750Z   clean: true
+2026-01-21T10:18:26.3652933Z   sparse-checkout-cone-mode: true
+2026-01-21T10:18:26.3653163Z   fetch-depth: 1
+2026-01-21T10:18:26.3653340Z   fetch-tags: false
+2026-01-21T10:18:26.3653537Z   show-progress: true
+2026-01-21T10:18:26.3653722Z   lfs: false
+2026-01-21T10:18:26.3653884Z   submodules: false
+2026-01-21T10:18:26.3654072Z   set-safe-directory: true
+2026-01-21T10:18:26.3654300Z ##[endgroup]
+2026-01-21T10:18:26.4744337Z Syncing repository: ds-products/pj-skyperfectv-llm-idol-manager
+2026-01-21T10:18:26.4746482Z ##[group]Getting Git version info
+2026-01-21T10:18:26.4747410Z Working directory is '/home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager'
+2026-01-21T10:18:26.4748656Z [command]/usr/bin/git version
+2026-01-21T10:18:26.4768846Z git version 2.52.0
+2026-01-21T10:18:26.4797118Z ##[endgroup]
+2026-01-21T10:18:26.4812894Z Temporarily overriding HOME='/home/runner/work/_temp/e8d5e2eb-e5eb-452b-8f3a-9a26da38465c' before making global git config changes
+2026-01-21T10:18:26.4815108Z Adding repository directory to the temporary git global config as a safe directory
+2026-01-21T10:18:26.4820826Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager
+2026-01-21T10:18:26.4863679Z Deleting the contents of '/home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager'
+2026-01-21T10:18:26.4868439Z ##[group]Initializing the repository
+2026-01-21T10:18:26.4873598Z [command]/usr/bin/git init /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager
+2026-01-21T10:18:26.4961641Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-01-21T10:18:26.4962582Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-01-21T10:18:26.4963398Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-01-21T10:18:26.4964021Z hint: call:
+2026-01-21T10:18:26.4964303Z hint:
+2026-01-21T10:18:26.4964709Z hint: 	git config --global init.defaultBranch <name>
+2026-01-21T10:18:26.4965202Z hint:
+2026-01-21T10:18:26.4965955Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-01-21T10:18:26.4967365Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-01-21T10:18:26.4967960Z hint:
+2026-01-21T10:18:26.4968246Z hint: 	git branch -m <name>
+2026-01-21T10:18:26.4968592Z hint:
+2026-01-21T10:18:26.4969126Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-01-21T10:18:26.4970429Z Initialized empty Git repository in /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager/.git/
+2026-01-21T10:18:26.4981871Z [command]/usr/bin/git remote add origin https://github.com/ds-products/pj-skyperfectv-llm-idol-manager
+2026-01-21T10:18:26.5056043Z ##[endgroup]
+2026-01-21T10:18:26.5057131Z ##[group]Disabling automatic garbage collection
+2026-01-21T10:18:26.5061037Z [command]/usr/bin/git config --local gc.auto 0
+2026-01-21T10:18:26.5091509Z ##[endgroup]
+2026-01-21T10:18:26.5092405Z ##[group]Setting up auth
+2026-01-21T10:18:26.5100411Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-01-21T10:18:26.5133028Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-01-21T10:18:26.5568516Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-01-21T10:18:26.5600099Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-01-21T10:18:26.5841434Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-01-21T10:18:26.5876377Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-01-21T10:18:26.6114740Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-01-21T10:18:26.6152202Z ##[endgroup]
+2026-01-21T10:18:26.6152993Z ##[group]Fetching the repository
+2026-01-21T10:18:26.6162835Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +5ca9f296611200bb8057f49c3dbf6341af79c98a:refs/remotes/pull/245/merge
+2026-01-21T10:18:27.0817277Z From https://github.com/ds-products/pj-skyperfectv-llm-idol-manager
+2026-01-21T10:18:27.0820489Z  * [new ref]         5ca9f296611200bb8057f49c3dbf6341af79c98a -> pull/245/merge
+2026-01-21T10:18:27.0851980Z ##[endgroup]
+2026-01-21T10:18:27.0852885Z ##[group]Determining the checkout info
+2026-01-21T10:18:27.0855985Z ##[endgroup]
+2026-01-21T10:18:27.0861719Z [command]/usr/bin/git sparse-checkout disable
+2026-01-21T10:18:27.0954207Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-01-21T10:18:27.0981544Z ##[group]Checking out the ref
+2026-01-21T10:18:27.0986487Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/245/merge
+2026-01-21T10:18:27.1138848Z Note: switching to 'refs/remotes/pull/245/merge'.
+2026-01-21T10:18:27.1139510Z 
+2026-01-21T10:18:27.1142081Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-01-21T10:18:27.1143212Z changes and commit them, and you can discard any commits you make in this
+2026-01-21T10:18:27.1144276Z state without impacting any branches by switching back to a branch.
+2026-01-21T10:18:27.1144863Z 
+2026-01-21T10:18:27.1145219Z If you want to create a new branch to retain commits you create, you may
+2026-01-21T10:18:27.1146238Z do so (now or later) by using -c with the switch command. Example:
+2026-01-21T10:18:27.1146690Z 
+2026-01-21T10:18:27.1146875Z   git switch -c <new-branch-name>
+2026-01-21T10:18:27.1147175Z 
+2026-01-21T10:18:27.1147337Z Or undo this operation with:
+2026-01-21T10:18:27.1147625Z 
+2026-01-21T10:18:27.1147758Z   git switch -
+2026-01-21T10:18:27.1147949Z 
+2026-01-21T10:18:27.1148296Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-01-21T10:18:27.1149307Z 
+2026-01-21T10:18:27.1149857Z HEAD is now at 5ca9f29 Merge dbda69623a5150a29d9664d37b964d7f79012f6d into 17a347be1de888c3f94b6f8ff0c2840c3a9b6015
+2026-01-21T10:18:27.1151513Z ##[endgroup]
+2026-01-21T10:18:27.1189983Z [command]/usr/bin/git log -1 --format=%H
+2026-01-21T10:18:27.1212621Z 5ca9f296611200bb8057f49c3dbf6341af79c98a
+2026-01-21T10:18:27.1384882Z ##[group]Run ruby/setup-ruby@v1
+2026-01-21T10:18:27.1385144Z with:
+2026-01-21T10:18:27.1385542Z   ruby-version: .ruby-version
+2026-01-21T10:18:27.1385763Z   bundler-cache: true
+2026-01-21T10:18:27.1386091Z   token: ***
+2026-01-21T10:18:27.1386268Z ##[endgroup]
+2026-01-21T10:18:27.2955823Z Using 3.4.2 as input from file .ruby-version
+2026-01-21T10:18:27.3126258Z ##[group]Modifying PATH
+2026-01-21T10:18:27.3127913Z Entries added to PATH to use selected Ruby:
+2026-01-21T10:18:27.3128865Z   /opt/hostedtoolcache/Ruby/3.4.2/x64/bin
+2026-01-21T10:18:27.3140680Z ##[endgroup]
+2026-01-21T10:18:27.3152070Z ##[group]Downloading Ruby
+2026-01-21T10:18:27.3155150Z https://github.com/ruby/ruby-builder/releases/download/ruby-3.4.2/ruby-3.4.2-ubuntu-24.04-x64.tar.gz
+2026-01-21T10:18:27.8990626Z Took   0.58 seconds
+2026-01-21T10:18:27.8992956Z ##[endgroup]
+2026-01-21T10:18:27.8994614Z ##[group]Extracting  Ruby
+2026-01-21T10:18:27.9033555Z [command]/usr/bin/tar -xz -C /opt/hostedtoolcache/Ruby/3.4.2 -f /home/runner/work/_temp/08a6182b-d50e-40be-9474-09809538746e
+2026-01-21T10:18:28.4532801Z Took   0.55 seconds
+2026-01-21T10:18:28.4538426Z ##[endgroup]
+2026-01-21T10:18:28.4539092Z ##[group]Print Ruby version
+2026-01-21T10:18:28.4554246Z [command]/opt/hostedtoolcache/Ruby/3.4.2/x64/bin/ruby --version
+2026-01-21T10:18:28.4628389Z ruby 3.4.2 (2025-02-15 revision d2930f8e7a) +PRISM [x86_64-linux]
+2026-01-21T10:18:28.4637763Z Took   0.01 seconds
+2026-01-21T10:18:28.4638824Z ##[endgroup]
+2026-01-21T10:18:28.4640063Z ##[group]Installing Bundler
+2026-01-21T10:18:28.4647016Z Using Bundler 2.6.2 from Gemfile.lock BUNDLED WITH 2.6.2
+2026-01-21T10:18:28.4651325Z [command]/opt/hostedtoolcache/Ruby/3.4.2/x64/bin/gem install bundler -v 2.6.2
+2026-01-21T10:18:28.8395228Z Successfully installed bundler-2.6.2
+2026-01-21T10:18:28.8396006Z 1 gem installed
+2026-01-21T10:18:28.8444760Z Took   0.38 seconds
+2026-01-21T10:18:28.8448624Z ##[endgroup]
+2026-01-21T10:18:28.8448969Z > bundle install
+2026-01-21T10:18:28.8451110Z Setting BUNDLER_VERSION=2.6.2 for "bundle config|lock" commands below to ensure Bundler 2.6.2 is used
+2026-01-21T10:18:28.8474613Z [command]/opt/hostedtoolcache/Ruby/3.4.2/x64/bin/bundle config set --local path /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager/vendor/bundle
+2026-01-21T10:18:28.9677317Z [command]/opt/hostedtoolcache/Ruby/3.4.2/x64/bin/bundle config set --local deployment true
+2026-01-21T10:18:29.0840111Z ##[group]Print lockfile
+2026-01-21T10:18:29.0857667Z [command]/usr/bin/cat Gemfile.lock
+2026-01-21T10:18:29.0888259Z GIT
+2026-01-21T10:18:29.0888926Z   remote: https://github.com/Chuwrite/annotate_models.git
+2026-01-21T10:18:29.0894947Z   revision: 1887c06c4376ab4b389c37082ce30a63f1e5ba24
+2026-01-21T10:18:29.0896096Z   branch: rails-8
+2026-01-21T10:18:29.0896883Z   specs:
+2026-01-21T10:18:29.0897483Z     annotate (3.2.0)
+2026-01-21T10:18:29.0898055Z       activerecord (>= 3.2, < 9.0)
+2026-01-21T10:18:29.0898699Z       rake (>= 10.4, < 14.0)
+2026-01-21T10:18:29.0899160Z 
+2026-01-21T10:18:29.0899419Z GIT
+2026-01-21T10:18:29.0900545Z   remote: https://github.com/slim-template/html2slim.git
+2026-01-21T10:18:29.0901682Z   revision: e92e6bb80570dce0c413a6ff01b858754845df24
+2026-01-21T10:18:29.0903012Z   specs:
+2026-01-21T10:18:29.0903597Z     html2slim (0.2.0)
+2026-01-21T10:18:29.0904227Z       nokogiri
+2026-01-21T10:18:29.0904649Z 
+2026-01-21T10:18:29.0904880Z GEM
+2026-01-21T10:18:29.0905616Z   remote: https://rubygems.org/
+2026-01-21T10:18:29.0906390Z   specs:
+2026-01-21T10:18:29.0910093Z     actioncable (8.0.2)
+2026-01-21T10:18:29.0910478Z       actionpack (= 8.0.2)
+2026-01-21T10:18:29.0910833Z       activesupport (= 8.0.2)
+2026-01-21T10:18:29.0911478Z       nio4r (~> 2.0)
+2026-01-21T10:18:29.0911821Z       websocket-driver (>= 0.6.1)
+2026-01-21T10:18:29.0912194Z       zeitwerk (~> 2.6)
+2026-01-21T10:18:29.0912531Z     actionmailbox (8.0.2)
+2026-01-21T10:18:29.0912867Z       actionpack (= 8.0.2)
+2026-01-21T10:18:29.0913198Z       activejob (= 8.0.2)
+2026-01-21T10:18:29.0913833Z       activerecord (= 8.0.2)
+2026-01-21T10:18:29.0914221Z       activestorage (= 8.0.2)
+2026-01-21T10:18:29.0914588Z       activesupport (= 8.0.2)
+2026-01-21T10:18:29.0914951Z       mail (>= 2.8.0)
+2026-01-21T10:18:29.0915495Z     actionmailer (8.0.2)
+2026-01-21T10:18:29.0915854Z       actionpack (= 8.0.2)
+2026-01-21T10:18:29.0916219Z       actionview (= 8.0.2)
+2026-01-21T10:18:29.0916566Z       activejob (= 8.0.2)
+2026-01-21T10:18:29.0916922Z       activesupport (= 8.0.2)
+2026-01-21T10:18:29.0917288Z       mail (>= 2.8.0)
+2026-01-21T10:18:29.0917624Z       rails-dom-testing (~> 2.2)
+2026-01-21T10:18:29.0918052Z     actionpack (8.0.2)
+2026-01-21T10:18:29.0918393Z       actionview (= 8.0.2)
+2026-01-21T10:18:29.0918776Z       activesupport (= 8.0.2)
+2026-01-21T10:18:29.0919138Z       nokogiri (>= 1.8.5)
+2026-01-21T10:18:29.0919483Z       rack (>= 2.2.4)
+2026-01-21T10:18:29.0919821Z       rack-session (>= 1.0.1)
+2026-01-21T10:18:29.0920189Z       rack-test (>= 0.6.3)
+2026-01-21T10:18:29.0920570Z       rails-dom-testing (~> 2.2)
+2026-01-21T10:18:29.0920974Z       rails-html-sanitizer (~> 1.6)
+2026-01-21T10:18:29.0921379Z       useragent (~> 0.16)
+2026-01-21T10:18:29.0921728Z     actiontext (8.0.2)
+2026-01-21T10:18:29.0922062Z       actionpack (= 8.0.2)
+2026-01-21T10:18:29.0922431Z       activerecord (= 8.0.2)
+2026-01-21T10:18:29.0922810Z       activestorage (= 8.0.2)
+2026-01-21T10:18:29.0923171Z       activesupport (= 8.0.2)
+2026-01-21T10:18:29.0923544Z       globalid (>= 0.6.0)
+2026-01-21T10:18:29.0923857Z       nokogiri (>= 1.8.5)
+2026-01-21T10:18:29.0924190Z     actionview (8.0.2)
+2026-01-21T10:18:29.0924583Z       activesupport (= 8.0.2)
+2026-01-21T10:18:29.0924953Z       builder (~> 3.1)
+2026-01-21T10:18:29.0925606Z       erubi (~> 1.11)
+2026-01-21T10:18:29.0925986Z       rails-dom-testing (~> 2.2)
+2026-01-21T10:18:29.0926398Z       rails-html-sanitizer (~> 1.6)
+2026-01-21T10:18:29.0926816Z     activejob (8.0.2)
+2026-01-21T10:18:29.0927169Z       activesupport (= 8.0.2)
+2026-01-21T10:18:29.0927637Z       globalid (>= 0.3.6)
+2026-01-21T10:18:29.0928041Z     activemodel (8.0.2)
+2026-01-21T10:18:29.0928413Z       activesupport (= 8.0.2)
+2026-01-21T10:18:29.0928788Z     activerecord (8.0.2)
+2026-01-21T10:18:29.0929145Z       activemodel (= 8.0.2)
+2026-01-21T10:18:29.0929511Z       activesupport (= 8.0.2)
+2026-01-21T10:18:29.0929878Z       timeout (>= 0.4.0)
+2026-01-21T10:18:29.0930227Z     activestorage (8.0.2)
+2026-01-21T10:18:29.0930579Z       actionpack (= 8.0.2)
+2026-01-21T10:18:29.0930942Z       activejob (= 8.0.2)
+2026-01-21T10:18:29.0931296Z       activerecord (= 8.0.2)
+2026-01-21T10:18:29.0931670Z       activesupport (= 8.0.2)
+2026-01-21T10:18:29.0932041Z       marcel (~> 1.0)
+2026-01-21T10:18:29.0932391Z     activesupport (8.0.2)
+2026-01-21T10:18:29.0932738Z       base64
+2026-01-21T10:18:29.0933157Z       benchmark (>= 0.3)
+2026-01-21T10:18:29.0933491Z       bigdecimal
+2026-01-21T10:18:29.0933813Z       concurrent-ruby (~> 1.0, >= 1.3.1)
+2026-01-21T10:18:29.0934242Z       connection_pool (>= 2.2.5)
+2026-01-21T10:18:29.0934639Z       drb
+2026-01-21T10:18:29.0934915Z       i18n (>= 1.6, < 2)
+2026-01-21T10:18:29.0935226Z       logger (>= 1.4.2)
+2026-01-21T10:18:29.0938280Z       minitest (>= 5.1)
+2026-01-21T10:18:29.0938652Z       securerandom (>= 0.3)
+2026-01-21T10:18:29.0938997Z       tzinfo (~> 2.0, >= 2.0.5)
+2026-01-21T10:18:29.0939362Z       uri (>= 0.13.1)
+2026-01-21T10:18:29.0939685Z     addressable (2.8.7)
+2026-01-21T10:18:29.0940045Z       public_suffix (>= 2.0.2, < 7.0)
+2026-01-21T10:18:29.0940445Z     ast (2.4.3)
+2026-01-21T10:18:29.0941033Z     aws-eventstream (1.3.2)
+2026-01-21T10:18:29.0941406Z     aws-partitions (1.1065.0)
+2026-01-21T10:18:29.0941907Z     aws-sdk-core (3.220.1)
+2026-01-21T10:18:29.0942555Z       aws-eventstream (~> 1, >= 1.3.0)
+2026-01-21T10:18:29.0942964Z       aws-partitions (~> 1, >= 1.992.0)
+2026-01-21T10:18:29.0943380Z       aws-sigv4 (~> 1.9)
+2026-01-21T10:18:29.0943720Z       base64
+2026-01-21T10:18:29.0944027Z       jmespath (~> 1, >= 1.6.1)
+2026-01-21T10:18:29.0944729Z     aws-sdk-kms (1.99.0)
+2026-01-21T10:18:29.0945134Z       aws-sdk-core (~> 3, >= 3.216.0)
+2026-01-21T10:18:29.0945846Z       aws-sigv4 (~> 1.5)
+2026-01-21T10:18:29.0946166Z     aws-sdk-s3 (1.182.0)
+2026-01-21T10:18:29.0946489Z       aws-sdk-core (~> 3, >= 3.216.0)
+2026-01-21T10:18:29.0946900Z       aws-sdk-kms (~> 1)
+2026-01-21T10:18:29.0947257Z       aws-sigv4 (~> 1.5)
+2026-01-21T10:18:29.0947600Z     aws-sdk-ses (1.82.0)
+2026-01-21T10:18:29.0947962Z       aws-sdk-core (~> 3, >= 3.216.0)
+2026-01-21T10:18:29.0948355Z       aws-sigv4 (~> 1.5)
+2026-01-21T10:18:29.0948707Z     aws-sigv4 (1.11.0)
+2026-01-21T10:18:29.0949323Z       aws-eventstream (~> 1, >= 1.0.2)
+2026-01-21T10:18:29.0949694Z     base64 (0.2.0)
+2026-01-21T10:18:29.0949997Z     bcrypt (3.1.20)
+2026-01-21T10:18:29.0950315Z     bcrypt_pbkdf (1.1.1)
+2026-01-21T10:18:29.0950665Z     benchmark (0.4.0)
+2026-01-21T10:18:29.0951006Z     bigdecimal (3.1.9)
+2026-01-21T10:18:29.0951337Z     bindex (0.8.1)
+2026-01-21T10:18:29.0951659Z     bootsnap (1.18.4)
+2026-01-21T10:18:29.0952005Z       msgpack (~> 1.2)
+2026-01-21T10:18:29.0952377Z     bootstrap5-kaminari-views (0.0.1)
+2026-01-21T10:18:29.0952820Z       kaminari (>= 0.13)
+2026-01-21T10:18:29.0953160Z       rails (>= 3.1)
+2026-01-21T10:18:29.0953480Z     brakeman (7.1.1)
+2026-01-21T10:18:29.0953793Z       racc
+2026-01-21T10:18:29.0954081Z     builder (3.3.0)
+2026-01-21T10:18:29.0954403Z     bullet (8.0.1)
+2026-01-21T10:18:29.0954720Z       activesupport (>= 3.0.0)
+2026-01-21T10:18:29.0955112Z       uniform_notifier (~> 1.11)
+2026-01-21T10:18:29.0955679Z     capybara (3.40.0)
+2026-01-21T10:18:29.0956019Z       addressable
+2026-01-21T10:18:29.0956325Z       matrix
+2026-01-21T10:18:29.0956626Z       mini_mime (>= 0.1.3)
+2026-01-21T10:18:29.0956986Z       nokogiri (~> 1.11)
+2026-01-21T10:18:29.0957312Z       rack (>= 1.6.0)
+2026-01-21T10:18:29.0957638Z       rack-test (>= 0.6.3)
+2026-01-21T10:18:29.0958005Z       regexp_parser (>= 1.5, < 3.0)
+2026-01-21T10:18:29.0958393Z       xpath (~> 3.2)
+2026-01-21T10:18:29.0958734Z     childprocess (5.1.0)
+2026-01-21T10:18:29.0959066Z       logger (~> 1.5)
+2026-01-21T10:18:29.0959404Z     concurrent-ruby (1.3.5)
+2026-01-21T10:18:29.0959791Z     connection_pool (2.5.0)
+2026-01-21T10:18:29.0960142Z     crass (1.0.6)
+2026-01-21T10:18:29.0960471Z     cssbundling-rails (1.4.3)
+2026-01-21T10:18:29.0960830Z       railties (>= 6.0.0)
+2026-01-21T10:18:29.0961180Z     csv (3.3.3)
+2026-01-21T10:18:29.0961472Z     date (3.4.1)
+2026-01-21T10:18:29.0961773Z     debug (1.10.0)
+2026-01-21T10:18:29.0962072Z       irb (~> 1.10)
+2026-01-21T10:18:29.0962372Z       reline (>= 0.3.8)
+2026-01-21T10:18:29.0962711Z     devise (4.9.4)
+2026-01-21T10:18:29.0963018Z       bcrypt (~> 3.0)
+2026-01-21T10:18:29.0963354Z       orm_adapter (~> 0.1)
+2026-01-21T10:18:29.0963716Z       railties (>= 4.1.0)
+2026-01-21T10:18:29.0964060Z       responders
+2026-01-21T10:18:29.0964364Z       warden (~> 1.2.3)
+2026-01-21T10:18:29.0964707Z     devise_invitable (2.0.10)
+2026-01-21T10:18:29.0965078Z       actionmailer (>= 5.0)
+2026-01-21T10:18:29.0965744Z       devise (>= 4.6)
+2026-01-21T10:18:29.0966082Z     diff-lcs (1.6.0)
+2026-01-21T10:18:29.0966406Z     docile (1.4.1)
+2026-01-21T10:18:29.0966696Z     dotenv (3.1.7)
+2026-01-21T10:18:29.0966973Z     drb (2.2.1)
+2026-01-21T10:18:29.0967248Z     ed25519 (1.3.0)
+2026-01-21T10:18:29.0967527Z     erubi (1.13.1)
+2026-01-21T10:18:29.0967810Z     et-orbi (1.2.11)
+2026-01-21T10:18:29.0968101Z       tzinfo
+2026-01-21T10:18:29.0968385Z     factory_bot (6.5.1)
+2026-01-21T10:18:29.0968733Z       activesupport (>= 6.1.0)
+2026-01-21T10:18:29.0969103Z     factory_bot_rails (6.4.4)
+2026-01-21T10:18:29.0969466Z       factory_bot (~> 6.5)
+2026-01-21T10:18:29.0970070Z       railties (>= 5.0.0)
+2026-01-21T10:18:29.0970398Z     faker (3.5.1)
+2026-01-21T10:18:29.0970703Z       i18n (>= 1.8.11, < 2)
+2026-01-21T10:18:29.0971032Z     faraday (2.12.2)
+2026-01-21T10:18:29.0971361Z       faraday-net_http (>= 2.0, < 3.5)
+2026-01-21T10:18:29.0971737Z       json
+2026-01-21T10:18:29.0971987Z       logger
+2026-01-21T10:18:29.0972436Z     faraday-net_http (3.4.0)
+2026-01-21T10:18:29.0972789Z       net-http (>= 0.5.0)
+2026-01-21T10:18:29.0973112Z     fugit (1.11.1)
+2026-01-21T10:18:29.0973403Z       et-orbi (~> 1, >= 1.2.11)
+2026-01-21T10:18:29.0973737Z       raabro (~> 1.4)
+2026-01-21T10:18:29.0974038Z     globalid (1.2.1)
+2026-01-21T10:18:29.0974337Z       activesupport (>= 6.1)
+2026-01-21T10:18:29.0974672Z     good_job (4.9.3)
+2026-01-21T10:18:29.0974973Z       activejob (>= 6.1.0)
+2026-01-21T10:18:29.0975487Z       activerecord (>= 6.1.0)
+2026-01-21T10:18:29.0975852Z       concurrent-ruby (>= 1.3.1)
+2026-01-21T10:18:29.0976200Z       fugit (>= 1.11.0)
+2026-01-21T10:18:29.0976518Z       railties (>= 6.1.0)
+2026-01-21T10:18:29.0976846Z       thor (>= 1.0.0)
+2026-01-21T10:18:29.0977160Z     google-cloud-env (2.2.2)
+2026-01-21T10:18:29.0977489Z       base64 (~> 0.2)
+2026-01-21T10:18:29.0977788Z       faraday (>= 1.0, < 3.a)
+2026-01-21T10:18:29.0978144Z     google-logging-utils (0.1.0)
+2026-01-21T10:18:29.0978510Z     googleauth (1.14.0)
+2026-01-21T10:18:29.0978830Z       faraday (>= 1.0, < 3.a)
+2026-01-21T10:18:29.0979173Z       google-cloud-env (~> 2.2)
+2026-01-21T10:18:29.0979556Z       google-logging-utils (~> 0.1)
+2026-01-21T10:18:29.0979941Z       jwt (>= 1.4, < 3.0)
+2026-01-21T10:18:29.0980258Z       multi_json (~> 1.11)
+2026-01-21T10:18:29.0980586Z       os (>= 0.9, < 2.0)
+2026-01-21T10:18:29.0980900Z       signet (>= 0.16, < 2.a)
+2026-01-21T10:18:29.0981229Z     i18n (1.14.7)
+2026-01-21T10:18:29.0981534Z       concurrent-ruby (~> 1.0)
+2026-01-21T10:18:29.0981890Z     importmap-rails (2.1.0)
+2026-01-21T10:18:29.0982197Z       actionpack (>= 6.0.0)
+2026-01-21T10:18:29.0982469Z       activesupport (>= 6.0.0)
+2026-01-21T10:18:29.0982829Z       railties (>= 6.0.0)
+2026-01-21T10:18:29.0983084Z     io-console (0.8.0)
+2026-01-21T10:18:29.0983264Z     irb (1.15.1)
+2026-01-21T10:18:29.0983445Z       pp (>= 0.6.0)
+2026-01-21T10:18:29.0983620Z       rdoc (>= 4.0.0)
+2026-01-21T10:18:29.0983810Z       reline (>= 0.4.2)
+2026-01-21T10:18:29.0984000Z     jbuilder (2.13.0)
+2026-01-21T10:18:29.0984178Z       actionview (>= 5.0.0)
+2026-01-21T10:18:29.0984382Z       activesupport (>= 5.0.0)
+2026-01-21T10:18:29.0984584Z     jmespath (1.6.2)
+2026-01-21T10:18:29.0984753Z     json (2.10.2)
+2026-01-21T10:18:29.0984920Z     jwt (2.10.1)
+2026-01-21T10:18:29.0985075Z       base64
+2026-01-21T10:18:29.0985231Z     kamal (2.5.3)
+2026-01-21T10:18:29.0985629Z       activesupport (>= 7.0)
+2026-01-21T10:18:29.0985828Z       base64 (~> 0.2)
+2026-01-21T10:18:29.0986016Z       bcrypt_pbkdf (~> 1.0)
+2026-01-21T10:18:29.0986215Z       concurrent-ruby (~> 1.2)
+2026-01-21T10:18:29.0986412Z       dotenv (~> 3.1)
+2026-01-21T10:18:29.0986590Z       ed25519 (~> 1.2)
+2026-01-21T10:18:29.0986762Z       net-ssh (~> 7.3)
+2026-01-21T10:18:29.0986942Z       sshkit (>= 1.23.0, < 2.0)
+2026-01-21T10:18:29.0987134Z       thor (~> 1.3)
+2026-01-21T10:18:29.0987311Z       zeitwerk (>= 2.6.18, < 3.0)
+2026-01-21T10:18:29.0987522Z     kaminari (1.2.2)
+2026-01-21T10:18:29.0987735Z       activesupport (>= 4.1.0)
+2026-01-21T10:18:29.0987952Z       kaminari-actionview (= 1.2.2)
+2026-01-21T10:18:29.0988190Z       kaminari-activerecord (= 1.2.2)
+2026-01-21T10:18:29.0988427Z       kaminari-core (= 1.2.2)
+2026-01-21T10:18:29.0988639Z     kaminari-actionview (1.2.2)
+2026-01-21T10:18:29.0988838Z       actionview
+2026-01-21T10:18:29.0989014Z       kaminari-core (= 1.2.2)
+2026-01-21T10:18:29.0989225Z     kaminari-activerecord (1.2.2)
+2026-01-21T10:18:29.0989440Z       activerecord
+2026-01-21T10:18:29.0989618Z       kaminari-core (= 1.2.2)
+2026-01-21T10:18:29.0989815Z     kaminari-core (1.2.2)
+2026-01-21T10:18:29.0990032Z     language_server-protocol (3.17.0.4)
+2026-01-21T10:18:29.0990423Z     launchy (3.1.1)
+2026-01-21T10:18:29.0990599Z       addressable (~> 2.8)
+2026-01-21T10:18:29.0990800Z       childprocess (~> 5.0)
+2026-01-21T10:18:29.0990992Z       logger (~> 1.6)
+2026-01-21T10:18:29.0991182Z     letter_opener (1.10.0)
+2026-01-21T10:18:29.0991506Z       launchy (>= 2.2, < 4)
+2026-01-21T10:18:29.0991898Z     letter_opener_web (3.0.0)
+2026-01-21T10:18:29.0992203Z       actionmailer (>= 6.1)
+2026-01-21T10:18:29.0992570Z       letter_opener (~> 1.9)
+2026-01-21T10:18:29.0992829Z       railties (>= 6.1)
+2026-01-21T10:18:29.0993098Z       rexml
+2026-01-21T10:18:29.0993435Z     lint_roller (1.1.0)
+2026-01-21T10:18:29.0993672Z     logger (1.6.6)
+2026-01-21T10:18:29.0993930Z     loofah (2.24.0)
+2026-01-21T10:18:29.0994188Z       crass (~> 1.0.2)
+2026-01-21T10:18:29.1009008Z       nokogiri (>= 1.12.0)
+2026-01-21T10:18:29.1009380Z     mail (2.8.1)
+2026-01-21T10:18:29.1009985Z       mini_mime (>= 0.1.1)
+2026-01-21T10:18:29.1010374Z       net-imap
+2026-01-21T10:18:29.1010683Z       net-pop
+2026-01-21T10:18:29.1010967Z       net-smtp
+2026-01-21T10:18:29.1011246Z     marcel (1.0.4)
+2026-01-21T10:18:29.1011559Z     matrix (0.4.2)
+2026-01-21T10:18:29.1011855Z     mini_mime (1.1.5)
+2026-01-21T10:18:29.1012173Z     minitest (5.25.5)
+2026-01-21T10:18:29.1012501Z     msgpack (1.8.0)
+2026-01-21T10:18:29.1012820Z     multi_json (1.15.0)
+2026-01-21T10:18:29.1013156Z     net-http (0.6.0)
+2026-01-21T10:18:29.1013462Z       uri
+2026-01-21T10:18:29.1013726Z     net-imap (0.5.6)
+2026-01-21T10:18:29.1014034Z       date
+2026-01-21T10:18:29.1014311Z       net-protocol
+2026-01-21T10:18:29.1014630Z     net-pop (0.1.2)
+2026-01-21T10:18:29.1014934Z       net-protocol
+2026-01-21T10:18:29.1015245Z     net-protocol (0.2.2)
+2026-01-21T10:18:29.1015829Z       timeout
+2026-01-21T10:18:29.1016116Z     net-scp (4.1.0)
+2026-01-21T10:18:29.1016433Z       net-ssh (>= 2.6.5, < 8.0.0)
+2026-01-21T10:18:29.1016811Z     net-sftp (4.0.0)
+2026-01-21T10:18:29.1017132Z       net-ssh (>= 5.0.0, < 8.0.0)
+2026-01-21T10:18:29.1017514Z     net-smtp (0.5.1)
+2026-01-21T10:18:29.1017830Z       net-protocol
+2026-01-21T10:18:29.1018137Z     net-ssh (7.3.0)
+2026-01-21T10:18:29.1018451Z     nio4r (2.7.4)
+2026-01-21T10:18:29.1018785Z     nokogiri (1.18.6-aarch64-linux-gnu)
+2026-01-21T10:18:29.1019204Z       racc (~> 1.4)
+2026-01-21T10:18:29.1019546Z     nokogiri (1.18.6-aarch64-linux-musl)
+2026-01-21T10:18:29.1019964Z       racc (~> 1.4)
+2026-01-21T10:18:29.1020297Z     nokogiri (1.18.6-arm-linux-gnu)
+2026-01-21T10:18:29.1020683Z       racc (~> 1.4)
+2026-01-21T10:18:29.1021013Z     nokogiri (1.18.6-arm-linux-musl)
+2026-01-21T10:18:29.1021414Z       racc (~> 1.4)
+2026-01-21T10:18:29.1021904Z     nokogiri (1.18.6-arm64-darwin)
+2026-01-21T10:18:29.1022291Z       racc (~> 1.4)
+2026-01-21T10:18:29.1022615Z     nokogiri (1.18.6-x86_64-linux-gnu)
+2026-01-21T10:18:29.1023011Z       racc (~> 1.4)
+2026-01-21T10:18:29.1023335Z     nokogiri (1.18.6-x86_64-linux-musl)
+2026-01-21T10:18:29.1023736Z       racc (~> 1.4)
+2026-01-21T10:18:29.1024011Z     orm_adapter (0.5.0)
+2026-01-21T10:18:29.1024329Z     os (1.1.4)
+2026-01-21T10:18:29.1024523Z     ostruct (0.6.1)
+2026-01-21T10:18:29.1024715Z     parallel (1.26.3)
+2026-01-21T10:18:29.1024901Z     parser (3.3.8.0)
+2026-01-21T10:18:29.1025080Z       ast (~> 2.4.1)
+2026-01-21T10:18:29.1025249Z       racc
+2026-01-21T10:18:29.1025642Z     pg (1.5.9)
+2026-01-21T10:18:29.1025816Z     pp (0.6.2)
+2026-01-21T10:18:29.1025979Z       prettyprint
+2026-01-21T10:18:29.1026166Z     prettyprint (0.2.0)
+2026-01-21T10:18:29.1026357Z     prism (1.4.0)
+2026-01-21T10:18:29.1026534Z     propshaft (1.1.0)
+2026-01-21T10:18:29.1026727Z       actionpack (>= 7.0.0)
+2026-01-21T10:18:29.1026931Z       activesupport (>= 7.0.0)
+2026-01-21T10:18:29.1027139Z       rack
+2026-01-21T10:18:29.1027298Z       railties (>= 7.0.0)
+2026-01-21T10:18:29.1027495Z     psych (5.2.3)
+2026-01-21T10:18:29.1027663Z       date
+2026-01-21T10:18:29.1027813Z       stringio
+2026-01-21T10:18:29.1027986Z     public_suffix (6.0.1)
+2026-01-21T10:18:29.1028176Z     puma (6.6.0)
+2026-01-21T10:18:29.1028544Z       nio4r (~> 2.0)
+2026-01-21T10:18:29.1028723Z     raabro (1.4.0)
+2026-01-21T10:18:29.1028886Z     racc (1.8.1)
+2026-01-21T10:18:29.1029052Z     rack (3.1.12)
+2026-01-21T10:18:29.1029214Z     rack-session (2.1.0)
+2026-01-21T10:18:29.1029714Z       base64 (>= 0.1.0)
+2026-01-21T10:18:29.1030189Z       rack (>= 3.0.0)
+2026-01-21T10:18:29.1030494Z     rack-test (2.2.0)
+2026-01-21T10:18:29.1030792Z       rack (>= 1.3)
+2026-01-21T10:18:29.1031072Z     rackup (2.2.1)
+2026-01-21T10:18:29.1031359Z       rack (>= 3)
+2026-01-21T10:18:29.1031639Z     rails (8.0.2)
+2026-01-21T10:18:29.1031930Z       actioncable (= 8.0.2)
+2026-01-21T10:18:29.1032281Z       actionmailbox (= 8.0.2)
+2026-01-21T10:18:29.1032635Z       actionmailer (= 8.0.2)
+2026-01-21T10:18:29.1032986Z       actionpack (= 8.0.2)
+2026-01-21T10:18:29.1033326Z       actiontext (= 8.0.2)
+2026-01-21T10:18:29.1033654Z       actionview (= 8.0.2)
+2026-01-21T10:18:29.1033987Z       activejob (= 8.0.2)
+2026-01-21T10:18:29.1034318Z       activemodel (= 8.0.2)
+2026-01-21T10:18:29.1034664Z       activerecord (= 8.0.2)
+2026-01-21T10:18:29.1035015Z       activestorage (= 8.0.2)
+2026-01-21T10:18:29.1035556Z       activesupport (= 8.0.2)
+2026-01-21T10:18:29.1035905Z       bundler (>= 1.15.0)
+2026-01-21T10:18:29.1036217Z       railties (= 8.0.2)
+2026-01-21T10:18:29.1036581Z     rails-controller-testing (1.0.5)
+2026-01-21T10:18:29.1036990Z       actionpack (>= 5.0.1.rc1)
+2026-01-21T10:18:29.1037341Z       actionview (>= 5.0.1.rc1)
+2026-01-21T10:18:29.1037703Z       activesupport (>= 5.0.1.rc1)
+2026-01-21T10:18:29.1038094Z     rails-dom-testing (2.2.0)
+2026-01-21T10:18:29.1038469Z       activesupport (>= 5.0.0)
+2026-01-21T10:18:29.1038819Z       minitest
+2026-01-21T10:18:29.1039103Z       nokogiri (>= 1.6)
+2026-01-21T10:18:29.1039446Z     rails-html-sanitizer (1.6.2)
+2026-01-21T10:18:29.1039805Z       loofah (~> 2.21)
+2026-01-21T10:18:29.1040388Z       nokogiri (>= 1.15.7, != 1.16.7, != 1.16.6, != 1.16.5, != 1.16.4, != 1.16.3, != 1.16.2, != 1.16.1, != 1.16.0.rc1, != 1.16.0)
+2026-01-21T10:18:29.1041052Z     railties (8.0.2)
+2026-01-21T10:18:29.1041359Z       actionpack (= 8.0.2)
+2026-01-21T10:18:29.1041719Z       activesupport (= 8.0.2)
+2026-01-21T10:18:29.1042067Z       irb (~> 1.13)
+2026-01-21T10:18:29.1042373Z       rackup (>= 1.0.0)
+2026-01-21T10:18:29.1042587Z       rake (>= 12.2)
+2026-01-21T10:18:29.1042759Z       thor (~> 1.0, >= 1.2.2)
+2026-01-21T10:18:29.1042957Z       zeitwerk (~> 2.6)
+2026-01-21T10:18:29.1043141Z     rainbow (3.1.1)
+2026-01-21T10:18:29.1043306Z     rake (13.2.1)
+2026-01-21T10:18:29.1043476Z     ransack (4.3.0)
+2026-01-21T10:18:29.1043646Z       activerecord (>= 6.1.5)
+2026-01-21T10:18:29.1043854Z       activesupport (>= 6.1.5)
+2026-01-21T10:18:29.1044054Z       i18n
+2026-01-21T10:18:29.1044207Z     rdoc (6.13.0)
+2026-01-21T10:18:29.1044379Z       psych (>= 4.0.0)
+2026-01-21T10:18:29.1044564Z     regexp_parser (2.10.0)
+2026-01-21T10:18:29.1044764Z     reline (0.6.0)
+2026-01-21T10:18:29.1044944Z       io-console (~> 0.5)
+2026-01-21T10:18:29.1045137Z     responders (3.1.1)
+2026-01-21T10:18:29.1045528Z       actionpack (>= 5.2)
+2026-01-21T10:18:29.1045723Z       railties (>= 5.2)
+2026-01-21T10:18:29.1045917Z     rexml (3.4.1)
+2026-01-21T10:18:29.1046092Z     rolify (6.0.1)
+2026-01-21T10:18:29.1046258Z     roo (2.10.1)
+2026-01-21T10:18:29.1046436Z       nokogiri (~> 1)
+2026-01-21T10:18:29.1046624Z       rubyzip (>= 1.3.0, < 3.0.0)
+2026-01-21T10:18:29.1046842Z     rspec-core (3.13.3)
+2026-01-21T10:18:29.1047048Z       rspec-support (~> 3.13.0)
+2026-01-21T10:18:29.1047271Z     rspec-expectations (3.13.3)
+2026-01-21T10:18:29.1047492Z       diff-lcs (>= 1.2.0, < 2.0)
+2026-01-21T10:18:29.1047708Z       rspec-support (~> 3.13.0)
+2026-01-21T10:18:29.1047919Z     rspec-mocks (3.13.2)
+2026-01-21T10:18:29.1048118Z       diff-lcs (>= 1.2.0, < 2.0)
+2026-01-21T10:18:29.1048326Z       rspec-support (~> 3.13.0)
+2026-01-21T10:18:29.1048533Z     rspec-rails (7.1.1)
+2026-01-21T10:18:29.1048721Z       actionpack (>= 7.0)
+2026-01-21T10:18:29.1049086Z       activesupport (>= 7.0)
+2026-01-21T10:18:29.1049294Z       railties (>= 7.0)
+2026-01-21T10:18:29.1049481Z       rspec-core (~> 3.13)
+2026-01-21T10:18:29.1049696Z       rspec-expectations (~> 3.13)
+2026-01-21T10:18:29.1049921Z       rspec-mocks (~> 3.13)
+2026-01-21T10:18:29.1050129Z       rspec-support (~> 3.13)
+2026-01-21T10:18:29.1050440Z     rspec-support (3.13.2)
+2026-01-21T10:18:29.1050640Z     rubocop (1.74.0)
+2026-01-21T10:18:29.1050825Z       json (~> 2.3)
+2026-01-21T10:18:29.1051028Z       language_server-protocol (~> 3.17.0.2)
+2026-01-21T10:18:29.1051288Z       lint_roller (~> 1.1.0)
+2026-01-21T10:18:29.1051498Z       parallel (~> 1.10)
+2026-01-21T10:18:29.1051692Z       parser (>= 3.3.0.2)
+2026-01-21T10:18:29.1051885Z       rainbow (>= 2.2.2, < 4.0)
+2026-01-21T10:18:29.1052094Z       regexp_parser (>= 2.9.3, < 3.0)
+2026-01-21T10:18:29.1052334Z       rubocop-ast (>= 1.38.0, < 2.0)
+2026-01-21T10:18:29.1052566Z       ruby-progressbar (~> 1.7)
+2026-01-21T10:18:29.1052794Z       unicode-display_width (>= 2.4.0, < 4.0)
+2026-01-21T10:18:29.1053042Z     rubocop-ast (1.44.1)
+2026-01-21T10:18:29.1053236Z       parser (>= 3.3.7.2)
+2026-01-21T10:18:29.1053418Z       prism (~> 1.4)
+2026-01-21T10:18:29.1053611Z     rubocop-factory_bot (2.27.1)
+2026-01-21T10:18:29.1053823Z       lint_roller (~> 1.1)
+2026-01-21T10:18:29.1054029Z       rubocop (~> 1.72, >= 1.72.1)
+2026-01-21T10:18:29.1054257Z     rubocop-performance (1.24.0)
+2026-01-21T10:18:29.1054468Z       lint_roller (~> 1.1)
+2026-01-21T10:18:29.1054668Z       rubocop (>= 1.72.1, < 2.0)
+2026-01-21T10:18:29.1054870Z       rubocop-ast (>= 1.38.0, < 2.0)
+2026-01-21T10:18:29.1055094Z     rubocop-rails (2.30.3)
+2026-01-21T10:18:29.1055508Z       activesupport (>= 4.2.0)
+2026-01-21T10:18:29.1055760Z       lint_roller (~> 1.1)
+2026-01-21T10:18:29.1055949Z       rack (>= 1.1)
+2026-01-21T10:18:29.1056123Z       rubocop (>= 1.72.1, < 2.0)
+2026-01-21T10:18:29.1056336Z       rubocop-ast (>= 1.38.0, < 2.0)
+2026-01-21T10:18:29.1056570Z     rubocop-rails-omakase (1.1.0)
+2026-01-21T10:18:29.1056791Z       rubocop (>= 1.72)
+2026-01-21T10:18:29.1056996Z       rubocop-performance (>= 1.24)
+2026-01-21T10:18:29.1057221Z       rubocop-rails (>= 2.30)
+2026-01-21T10:18:29.1057434Z     rubocop-rake (0.7.1)
+2026-01-21T10:18:29.1057633Z       lint_roller (~> 1.1)
+2026-01-21T10:18:29.1057824Z       rubocop (>= 1.72.1)
+2026-01-21T10:18:29.1058025Z     rubocop-rspec (3.5.0)
+2026-01-21T10:18:29.1058217Z       lint_roller (~> 1.1)
+2026-01-21T10:18:29.1058416Z       rubocop (~> 1.72, >= 1.72.1)
+2026-01-21T10:18:29.1058634Z     rubocop-slim (0.2.8)
+2026-01-21T10:18:29.1058823Z       rubocop (~> 1.45)
+2026-01-21T10:18:29.1059010Z       slimi (~> 0.7)
+2026-01-21T10:18:29.1059195Z     ruby-progressbar (1.13.0)
+2026-01-21T10:18:29.1059426Z     rubyzip (2.4.1)
+2026-01-21T10:18:29.1059610Z     securerandom (0.4.1)
+2026-01-21T10:18:29.1059807Z     selenium-webdriver (4.30.1)
+2026-01-21T10:18:29.1060018Z       base64 (~> 0.2)
+2026-01-21T10:18:29.1060199Z       logger (~> 1.4)
+2026-01-21T10:18:29.1060381Z       rexml (~> 3.2, >= 3.2.5)
+2026-01-21T10:18:29.1060591Z       rubyzip (>= 1.2.2, < 3.0)
+2026-01-21T10:18:29.1060788Z       websocket (~> 1.0)
+2026-01-21T10:18:29.1060978Z     signet (0.19.0)
+2026-01-21T10:18:29.1061157Z       addressable (~> 2.8)
+2026-01-21T10:18:29.1061351Z       faraday (>= 0.17.5, < 3.a)
+2026-01-21T10:18:29.1061560Z       jwt (>= 1.5, < 3.0)
+2026-01-21T10:18:29.1061744Z       multi_json (~> 1.10)
+2026-01-21T10:18:29.1061938Z     simple_form (5.3.1)
+2026-01-21T10:18:29.1062128Z       actionpack (>= 5.2)
+2026-01-21T10:18:29.1062316Z       activemodel (>= 5.2)
+2026-01-21T10:18:29.1062508Z     simplecov (0.22.0)
+2026-01-21T10:18:29.1062686Z       docile (~> 1.1)
+2026-01-21T10:18:29.1062873Z       simplecov-html (~> 0.11)
+2026-01-21T10:18:29.1063094Z       simplecov_json_formatter (~> 0.1)
+2026-01-21T10:18:29.1063328Z     simplecov-html (0.13.1)
+2026-01-21T10:18:29.1063543Z     simplecov_json_formatter (0.1.4)
+2026-01-21T10:18:29.1063762Z     slim (5.2.1)
+2026-01-21T10:18:29.1063938Z       temple (~> 0.10.0)
+2026-01-21T10:18:29.1064250Z       tilt (>= 2.1.0)
+2026-01-21T10:18:29.1064422Z     slimi (0.7.5)
+2026-01-21T10:18:29.1064593Z       temple
+2026-01-21T10:18:29.1064747Z       thor
+2026-01-21T10:18:29.1064902Z       tilt
+2026-01-21T10:18:29.1065061Z     solid_cable (3.0.7)
+2026-01-21T10:18:29.1065522Z       actioncable (>= 7.2)
+2026-01-21T10:18:29.1065829Z       activejob (>= 7.2)
+2026-01-21T10:18:29.1066021Z       activerecord (>= 7.2)
+2026-01-21T10:18:29.1066223Z       railties (>= 7.2)
+2026-01-21T10:18:29.1066409Z     solid_cache (1.0.7)
+2026-01-21T10:18:29.1066588Z       activejob (>= 7.2)
+2026-01-21T10:18:29.1066782Z       activerecord (>= 7.2)
+2026-01-21T10:18:29.1066974Z       railties (>= 7.2)
+2026-01-21T10:18:29.1067155Z     solid_queue (1.1.4)
+2026-01-21T10:18:29.1067338Z       activejob (>= 7.1)
+2026-01-21T10:18:29.1067526Z       activerecord (>= 7.1)
+2026-01-21T10:18:29.1067731Z       concurrent-ruby (>= 1.3.1)
+2026-01-21T10:18:29.1067940Z       fugit (~> 1.11.0)
+2026-01-21T10:18:29.1068129Z       railties (>= 7.1)
+2026-01-21T10:18:29.1068311Z       thor (~> 1.3.1)
+2026-01-21T10:18:29.1068481Z     sshkit (1.24.0)
+2026-01-21T10:18:29.1068654Z       base64
+2026-01-21T10:18:29.1068810Z       logger
+2026-01-21T10:18:29.1068975Z       net-scp (>= 1.1.2)
+2026-01-21T10:18:29.1069165Z       net-sftp (>= 2.1.2)
+2026-01-21T10:18:29.1069364Z       net-ssh (>= 2.8.0)
+2026-01-21T10:18:29.1069536Z       ostruct
+2026-01-21T10:18:29.1069708Z     stimulus-rails (1.3.4)
+2026-01-21T10:18:29.1069900Z       railties (>= 6.0.0)
+2026-01-21T10:18:29.1070095Z     stringio (3.1.6)
+2026-01-21T10:18:29.1070275Z     temple (0.10.3)
+2026-01-21T10:18:29.1070442Z     thor (1.3.2)
+2026-01-21T10:18:29.1070613Z     thruster (0.1.12)
+2026-01-21T10:18:29.1070799Z     thruster (0.1.12-aarch64-linux)
+2026-01-21T10:18:29.1071034Z     thruster (0.1.12-arm64-darwin)
+2026-01-21T10:18:29.1071257Z     thruster (0.1.12-x86_64-linux)
+2026-01-21T10:18:29.1071460Z     tilt (2.6.0)
+2026-01-21T10:18:29.1071630Z     timeout (0.4.3)
+2026-01-21T10:18:29.1071812Z     turbo-rails (2.0.13)
+2026-01-21T10:18:29.1072005Z       actionpack (>= 7.1.0)
+2026-01-21T10:18:29.1072215Z       railties (>= 7.1.0)
+2026-01-21T10:18:29.1072405Z     tzinfo (2.0.6)
+2026-01-21T10:18:29.1072598Z       concurrent-ruby (~> 1.0)
+2026-01-21T10:18:29.1072822Z     unicode-display_width (3.1.4)
+2026-01-21T10:18:29.1073053Z       unicode-emoji (~> 4.0, >= 4.0.4)
+2026-01-21T10:18:29.1073287Z     unicode-emoji (4.0.4)
+2026-01-21T10:18:29.1073484Z     uniform_notifier (1.16.0)
+2026-01-21T10:18:29.1073690Z     uri (1.0.3)
+2026-01-21T10:18:29.1073863Z     useragent (0.16.11)
+2026-01-21T10:18:29.1074045Z     warden (1.2.9)
+2026-01-21T10:18:29.1074220Z       rack (>= 2.0.9)
+2026-01-21T10:18:29.1074399Z     web-console (4.2.1)
+2026-01-21T10:18:29.1074589Z       actionview (>= 6.0.0)
+2026-01-21T10:18:29.1074793Z       activemodel (>= 6.0.0)
+2026-01-21T10:18:29.1074993Z       bindex (>= 0.4.0)
+2026-01-21T10:18:29.1075183Z       railties (>= 6.0.0)
+2026-01-21T10:18:29.1075560Z     websocket (1.2.11)
+2026-01-21T10:18:29.1075765Z     websocket-driver (0.7.7)
+2026-01-21T10:18:29.1075971Z       base64
+2026-01-21T10:18:29.1076148Z       websocket-extensions (>= 0.1.0)
+2026-01-21T10:18:29.1076391Z     websocket-extensions (0.1.5)
+2026-01-21T10:18:29.1076598Z     xpath (3.2.0)
+2026-01-21T10:18:29.1076781Z       nokogiri (~> 1.8)
+2026-01-21T10:18:29.1076969Z     zeitwerk (2.7.2)
+2026-01-21T10:18:29.1077082Z 
+2026-01-21T10:18:29.1077153Z PLATFORMS
+2026-01-21T10:18:29.1077318Z   aarch64-linux
+2026-01-21T10:18:29.1077489Z   aarch64-linux-gnu
+2026-01-21T10:18:29.1077671Z   aarch64-linux-musl
+2026-01-21T10:18:29.1077850Z   arm-linux-gnu
+2026-01-21T10:18:29.1078011Z   arm-linux-musl
+2026-01-21T10:18:29.1078184Z   arm64-darwin-23
+2026-01-21T10:18:29.1078348Z   arm64-darwin-24
+2026-01-21T10:18:29.1078514Z   arm64-darwin-25
+2026-01-21T10:18:29.1078678Z   x86_64-linux
+2026-01-21T10:18:29.1078842Z   x86_64-linux-gnu
+2026-01-21T10:18:29.1079013Z   x86_64-linux-musl
+2026-01-21T10:18:29.1079119Z 
+2026-01-21T10:18:29.1079321Z DEPENDENCIES
+2026-01-21T10:18:29.1079485Z   annotate!
+2026-01-21T10:18:29.1079645Z   aws-sdk-s3
+2026-01-21T10:18:29.1079800Z   aws-sdk-ses
+2026-01-21T10:18:29.1079964Z   bootsnap
+2026-01-21T10:18:29.1080134Z   bootstrap5-kaminari-views
+2026-01-21T10:18:29.1080345Z   brakeman
+2026-01-21T10:18:29.1080498Z   bullet
+2026-01-21T10:18:29.1080746Z   capybara
+2026-01-21T10:18:29.1080909Z   cssbundling-rails
+2026-01-21T10:18:29.1081079Z   csv
+2026-01-21T10:18:29.1081231Z   debug
+2026-01-21T10:18:29.1081379Z   devise
+2026-01-21T10:18:29.1081531Z   devise_invitable
+2026-01-21T10:18:29.1081710Z   factory_bot_rails
+2026-01-21T10:18:29.1081876Z   faker
+2026-01-21T10:18:29.1082023Z   good_job
+2026-01-21T10:18:29.1082180Z   googleauth
+2026-01-21T10:18:29.1082336Z   html2slim!
+2026-01-21T10:18:29.1082501Z   importmap-rails
+2026-01-21T10:18:29.1082667Z   jbuilder
+2026-01-21T10:18:29.1082821Z   kamal
+2026-01-21T10:18:29.1082968Z   kaminari
+2026-01-21T10:18:29.1083124Z   letter_opener_web
+2026-01-21T10:18:29.1083304Z   pg (~> 1.1)
+2026-01-21T10:18:29.1083466Z   propshaft
+2026-01-21T10:18:29.1083627Z   puma (>= 5.0)
+2026-01-21T10:18:29.1083798Z   rails (~> 8.0.2)
+2026-01-21T10:18:29.1083979Z   rails-controller-testing
+2026-01-21T10:18:29.1084180Z   ransack
+2026-01-21T10:18:29.1084325Z   rolify
+2026-01-21T10:18:29.1084470Z   roo
+2026-01-21T10:18:29.1084616Z   rspec-rails
+2026-01-21T10:18:29.1084773Z   rubocop
+2026-01-21T10:18:29.1084926Z   rubocop-factory_bot
+2026-01-21T10:18:29.1085114Z   rubocop-performance
+2026-01-21T10:18:29.1085403Z   rubocop-rails
+2026-01-21T10:18:29.1085578Z   rubocop-rails-omakase
+2026-01-21T10:18:29.1085771Z   rubocop-rake
+2026-01-21T10:18:29.1085938Z   rubocop-rspec
+2026-01-21T10:18:29.1086098Z   rubocop-slim
+2026-01-21T10:18:29.1086267Z   selenium-webdriver
+2026-01-21T10:18:29.1086442Z   simple_form
+2026-01-21T10:18:29.1086601Z   simplecov
+2026-01-21T10:18:29.1086752Z   slim
+2026-01-21T10:18:29.1086897Z   solid_cable
+2026-01-21T10:18:29.1087056Z   solid_cache
+2026-01-21T10:18:29.1087213Z   solid_queue
+2026-01-21T10:18:29.1087374Z   stimulus-rails
+2026-01-21T10:18:29.1087540Z   thruster
+2026-01-21T10:18:29.1087725Z   turbo-rails
+2026-01-21T10:18:29.1087882Z   tzinfo-data
+2026-01-21T10:18:29.1088033Z   web-console
+2026-01-21T10:18:29.1088131Z 
+2026-01-21T10:18:29.1088198Z BUNDLED WITH
+2026-01-21T10:18:29.1088354Z    2.6.2
+2026-01-21T10:18:29.1088773Z ##[endgroup]
+2026-01-21T10:18:29.1089847Z Cache key: setup-ruby-bundler-cache-v6-ubuntu-24.04-x64-ruby-3.4.2-wd-/home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager-with--without--only--Gemfile.lock-23158416ca02e043bf43fb3ce4f4f53514e9fbc63e0f5ffeae12cafd72fd8c2c
+2026-01-21T10:18:29.3501074Z Cache hit for: setup-ruby-bundler-cache-v6-ubuntu-24.04-x64-ruby-3.4.2-wd-/home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager-with--without--only--Gemfile.lock-23158416ca02e043bf43fb3ce4f4f53514e9fbc63e0f5ffeae12cafd72fd8c2c
+2026-01-21T10:18:30.6644790Z Received 0 of 88403049 (0.0%), 0.0 MBs/sec
+2026-01-21T10:18:31.5379463Z Received 88403049 of 88403049 (100.0%), 45.0 MBs/sec
+2026-01-21T10:18:31.5382827Z Cache Size: ~84 MB (88403049 B)
+2026-01-21T10:18:31.5422106Z [command]/usr/bin/tar -xf /home/runner/work/_temp/747d2330-a58d-416c-8d84-0ed7b2d01814/cache.tzst -P -C /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager --use-compress-program unzstd
+2026-01-21T10:18:32.4103899Z Cache restored successfully
+2026-01-21T10:18:32.4281318Z Found cache for key: setup-ruby-bundler-cache-v6-ubuntu-24.04-x64-ruby-3.4.2-wd-/home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager-with--without--only--Gemfile.lock-23158416ca02e043bf43fb3ce4f4f53514e9fbc63e0f5ffeae12cafd72fd8c2c
+2026-01-21T10:18:32.4299092Z [command]/opt/hostedtoolcache/Ruby/3.4.2/x64/bin/bundle install --jobs 2
+2026-01-21T10:18:32.7923704Z Bundle complete! 52 Gemfile dependencies, 184 gems now installed.
+2026-01-21T10:18:32.7924457Z Bundled gems are installed into `./vendor/bundle`
+2026-01-21T10:18:32.7928500Z 2 installed gems you directly depend on are looking for funding.
+2026-01-21T10:18:32.7930180Z   Run `bundle fund` for details
+2026-01-21T10:18:32.8059271Z Took   3.96 seconds
+2026-01-21T10:18:32.8193756Z ##[group]Run bin/rails db:create
+2026-01-21T10:18:32.8194049Z [36;1mbin/rails db:create[0m
+2026-01-21T10:18:32.8194277Z [36;1mbin/rails db:migrate[0m
+2026-01-21T10:18:32.8194490Z [36;1m  [0m
+2026-01-21T10:18:32.8227868Z shell: /usr/bin/bash -e {0}
+2026-01-21T10:18:32.8228124Z env:
+2026-01-21T10:18:32.8228300Z   RAILS_ENV: test
+2026-01-21T10:18:32.8228924Z   DATABASE_URL: ***localhost:5432
+2026-01-21T10:18:32.8229255Z   RAILS_MASTER_KEY: ***
+2026-01-21T10:18:32.8229470Z ##[endgroup]
+2026-01-21T10:18:38.3273924Z Created database 'pj_skyperfectv_llm_idol_manager_test'
+2026-01-21T10:18:40.9664459Z ##[group]Run rm -rf coverage
+2026-01-21T10:18:40.9664954Z [36;1mrm -rf coverage[0m
+2026-01-21T10:18:40.9665614Z [36;1mbin/bundle exec rspec[0m
+2026-01-21T10:18:40.9711271Z shell: /usr/bin/bash -e {0}
+2026-01-21T10:18:40.9711726Z env:
+2026-01-21T10:18:40.9712027Z   RAILS_ENV: test
+2026-01-21T10:18:40.9712867Z   DATABASE_URL: ***localhost:5432
+2026-01-21T10:18:40.9713439Z   RAILS_MASTER_KEY: ***
+2026-01-21T10:18:40.9713808Z ##[endgroup]
+2026-01-21T10:18:44.2031452Z /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager/vendor/bundle/ruby/3.4.0/gems/activerecord-8.0.2/lib/active_record/associations.rb:1877: warning: already initialized constant User::HABTM_Roles
+2026-01-21T10:18:44.2034266Z /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager/vendor/bundle/ruby/3.4.0/gems/activerecord-8.0.2/lib/active_record/associations.rb:1877: warning: previous definition of HABTM_Roles was here
+2026-01-21T10:18:48.5562526Z ......................................*.......wget を使用して HTML を取得します...
+2026-01-21T10:18:48.9130016Z wgetでHTML取得成功（61065 bytes）
+2026-01-21T10:18:48.9172167Z グループ名一覧（17件）:
+2026-01-21T10:18:48.9172977Z ・AKB48
+2026-01-21T10:18:48.9173671Z ・SKE48
+2026-01-21T10:18:48.9174354Z ・NMB48
+2026-01-21T10:18:48.9174648Z ・HKT48
+2026-01-21T10:18:48.9174918Z ・NGT48
+2026-01-21T10:18:48.9175194Z ・STU48
+2026-01-21T10:18:48.9175673Z ・乃木坂46
+2026-01-21T10:18:48.9175957Z ・櫻坂46
+2026-01-21T10:18:48.9176234Z ・日向坂46
+2026-01-21T10:18:48.9176541Z ・僕が見たかった青空
+2026-01-21T10:18:48.9176829Z ・JKT48
+2026-01-21T10:18:48.9177107Z ・BNK48
+2026-01-21T10:18:48.9177385Z ・MNL48
+2026-01-21T10:18:48.9177648Z ・TSH48
+2026-01-21T10:18:48.9177927Z ・TPE48
+2026-01-21T10:18:48.9178219Z ・CGM48
+2026-01-21T10:18:48.9178485Z ・KLP48
+2026-01-21T10:18:48.9296585Z .wget を使用して HTML を取得します...
+2026-01-21T10:18:49.3406503Z wgetでHTML取得成功（61065 bytes）
+2026-01-21T10:18:49.3442443Z グループ名一覧（17件）:
+2026-01-21T10:18:49.3443292Z ・AKB48
+2026-01-21T10:18:49.3443936Z ・SKE48
+2026-01-21T10:18:49.3444662Z ・NMB48
+2026-01-21T10:18:49.3445871Z ・HKT48
+2026-01-21T10:18:49.3446413Z ・NGT48
+2026-01-21T10:18:49.3446946Z ・STU48
+2026-01-21T10:18:49.3447409Z ・乃木坂46
+2026-01-21T10:18:49.3453723Z ・櫻坂46
+2026-01-21T10:18:49.3454044Z ・日向坂46
+2026-01-21T10:18:49.3454402Z ・僕が見たかった青空
+2026-01-21T10:18:49.3454693Z ・JKT48
+2026-01-21T10:18:49.3454983Z ・BNK48
+2026-01-21T10:18:49.3455256Z ・MNL48
+2026-01-21T10:18:49.3455723Z ・TSH48
+2026-01-21T10:18:49.3455998Z ・TPE48
+2026-01-21T10:18:49.3456277Z ・CGM48
+2026-01-21T10:18:49.3456793Z ・KLP48
+2026-01-21T10:18:49.3643020Z .wget を使用して HTML を取得します...
+2026-01-21T10:18:49.7672157Z wgetでHTML取得成功（61065 bytes）
+2026-01-21T10:18:49.7708972Z グループ名一覧（17件）:
+2026-01-21T10:18:49.7709778Z ・AKB48
+2026-01-21T10:18:49.7710439Z ・SKE48
+2026-01-21T10:18:49.7710985Z ・NMB48
+2026-01-21T10:18:49.7712859Z ・HKT48
+2026-01-21T10:18:49.7713375Z ・NGT48
+2026-01-21T10:18:49.7713842Z ・STU48
+2026-01-21T10:18:49.7714300Z ・乃木坂46
+2026-01-21T10:18:49.7715088Z ・櫻坂46
+2026-01-21T10:18:49.7716070Z ・日向坂46
+2026-01-21T10:18:49.7716845Z ・僕が見たかった青空
+2026-01-21T10:18:49.7717657Z ・JKT48
+2026-01-21T10:18:49.7718190Z ・BNK48
+2026-01-21T10:18:49.7718746Z ・MNL48
+2026-01-21T10:18:49.7719261Z ・TSH48
+2026-01-21T10:18:49.7726247Z ・TPE48
+2026-01-21T10:18:49.7726817Z ・CGM48
+2026-01-21T10:18:49.7727806Z ・KLP48
+2026-01-21T10:18:49.7915802Z .wget を使用して HTML を取得します...
+2026-01-21T10:18:50.1922022Z wgetでHTML取得成功（61065 bytes）
+2026-01-21T10:18:50.1954518Z グループ名一覧（17件）:
+2026-01-21T10:18:50.1955180Z ・AKB48
+2026-01-21T10:18:50.1956061Z ・SKE48
+2026-01-21T10:18:50.1958739Z ・NMB48
+2026-01-21T10:18:50.1959030Z ・HKT48
+2026-01-21T10:18:50.1959308Z ・NGT48
+2026-01-21T10:18:50.1959584Z ・STU48
+2026-01-21T10:18:50.1959862Z ・乃木坂46
+2026-01-21T10:18:50.1960145Z ・櫻坂46
+2026-01-21T10:18:50.1960413Z ・日向坂46
+2026-01-21T10:18:50.1960700Z ・僕が見たかった青空
+2026-01-21T10:18:50.1960976Z ・JKT48
+2026-01-21T10:18:50.1961238Z ・BNK48
+2026-01-21T10:18:50.1961496Z ・MNL48
+2026-01-21T10:18:50.1961751Z ・TSH48
+2026-01-21T10:18:50.1962011Z ・TPE48
+2026-01-21T10:18:50.1962279Z ・CGM48
+2026-01-21T10:18:50.1963037Z ・KLP48
+2026-01-21T10:18:54.5084747Z ...............FFFFFF...FFF...FFF..................FFF...FFF......FFFF............
+2026-01-21T10:18:54.5088705Z 
+2026-01-21T10:18:54.5096266Z Pending: (Failures listed here are expected and do not affect your suite's status)
+2026-01-21T10:18:54.5098007Z 
+2026-01-21T10:18:54.5099035Z   1) ScraperErrorMailer add some examples to (or delete) /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager/spec/mailers/scraper_error_mailer_spec.rb
+2026-01-21T10:18:54.5100346Z      # Not yet implemented
+2026-01-21T10:18:54.5100762Z      # ./spec/mailers/scraper_error_mailer_spec.rb:4
+2026-01-21T10:18:54.5974498Z 
+2026-01-21T10:18:54.5976103Z Failures:
+2026-01-21T10:18:54.5977419Z 
+2026-01-21T10:18:54.5981222Z   1) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 認証API GET /users/sign_in Access-Control-Allow-Originヘッダーが付与されない
+2026-01-21T10:18:54.5991498Z      Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.5993059Z 
+2026-01-21T10:18:54.5994398Z      ActionView::Template::Error:
+2026-01-21T10:18:54.5995067Z        The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.5996317Z      Shared Example Group: "CORSヘッダーが付与されない" called from ./spec/requests/cors_spec.rb:29
+2026-01-21T10:18:54.5997470Z      # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.5998533Z      # ./spec/requests/cors_spec.rb:26:in 'block (5 levels) in <top (required)>'
+2026-01-21T10:18:54.5999217Z      # ------------------
+2026-01-21T10:18:54.5999631Z      # --- Caused by: ---
+2026-01-21T10:18:54.6000075Z      # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6000665Z      #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6001717Z      #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6002689Z 
+2026-01-21T10:18:54.6003630Z   2) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 認証API GET /users/sign_in Access-Control-Allow-Credentialsヘッダーが付与されない
+2026-01-21T10:18:54.6006617Z      Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6007207Z 
+2026-01-21T10:18:54.6007372Z      ActionView::Template::Error:
+2026-01-21T10:18:54.6007910Z        The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6008900Z      Shared Example Group: "CORSヘッダーが付与されない" called from ./spec/requests/cors_spec.rb:29
+2026-01-21T10:18:54.6010016Z      # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6011075Z      # ./spec/requests/cors_spec.rb:26:in 'block (5 levels) in <top (required)>'
+2026-01-21T10:18:54.6011697Z      # ------------------
+2026-01-21T10:18:54.6012048Z      # --- Caused by: ---
+2026-01-21T10:18:54.6012425Z      # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6012954Z      #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6013928Z      #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6015011Z 
+2026-01-21T10:18:54.6016024Z   3) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 認証API GET /users/sign_in Access-Control-Allow-Methodsヘッダーが付与されない
+2026-01-21T10:18:54.6017072Z      Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6017605Z 
+2026-01-21T10:18:54.6017775Z      ActionView::Template::Error:
+2026-01-21T10:18:54.6018295Z        The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6019183Z      Shared Example Group: "CORSヘッダーが付与されない" called from ./spec/requests/cors_spec.rb:29
+2026-01-21T10:18:54.6020190Z      # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6021435Z      # ./spec/requests/cors_spec.rb:26:in 'block (5 levels) in <top (required)>'
+2026-01-21T10:18:54.6022063Z      # ------------------
+2026-01-21T10:18:54.6022396Z      # --- Caused by: ---
+2026-01-21T10:18:54.6022766Z      # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6023303Z      #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6024249Z      #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6025027Z 
+2026-01-21T10:18:54.6025885Z   4) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 認証API POST /users/sign_in Access-Control-Allow-Originヘッダーが付与されない
+2026-01-21T10:18:54.6026865Z      Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6027374Z 
+2026-01-21T10:18:54.6027521Z      ActionView::Template::Error:
+2026-01-21T10:18:54.6028026Z        The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6028908Z      Shared Example Group: "CORSヘッダーが付与されない" called from ./spec/requests/cors_spec.rb:39
+2026-01-21T10:18:54.6029950Z      # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6030968Z      # ./spec/requests/cors_spec.rb:34:in 'block (5 levels) in <top (required)>'
+2026-01-21T10:18:54.6031543Z      # ------------------
+2026-01-21T10:18:54.6031885Z      # --- Caused by: ---
+2026-01-21T10:18:54.6032237Z      # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6032780Z      #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6033713Z      #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6034447Z 
+2026-01-21T10:18:54.6035146Z   5) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 認証API POST /users/sign_in Access-Control-Allow-Credentialsヘッダーが付与されない
+2026-01-21T10:18:54.6036403Z      Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6036913Z 
+2026-01-21T10:18:54.6037067Z      ActionView::Template::Error:
+2026-01-21T10:18:54.6037552Z        The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6038432Z      Shared Example Group: "CORSヘッダーが付与されない" called from ./spec/requests/cors_spec.rb:39
+2026-01-21T10:18:54.6039465Z      # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6040444Z      # ./spec/requests/cors_spec.rb:34:in 'block (5 levels) in <top (required)>'
+2026-01-21T10:18:54.6041005Z      # ------------------
+2026-01-21T10:18:54.6041330Z      # --- Caused by: ---
+2026-01-21T10:18:54.6041684Z      # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6042206Z      #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6043144Z      #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6043846Z 
+2026-01-21T10:18:54.6044494Z   6) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 認証API POST /users/sign_in Access-Control-Allow-Methodsヘッダーが付与されない
+2026-01-21T10:18:54.6105195Z      Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6106301Z 
+2026-01-21T10:18:54.6106557Z      ActionView::Template::Error:
+2026-01-21T10:18:54.6107135Z        The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6108331Z      Shared Example Group: "CORSヘッダーが付与されない" called from ./spec/requests/cors_spec.rb:39
+2026-01-21T10:18:54.6109532Z      # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6110639Z      # ./spec/requests/cors_spec.rb:34:in 'block (5 levels) in <top (required)>'
+2026-01-21T10:18:54.6111388Z      # ------------------
+2026-01-21T10:18:54.6111911Z      # --- Caused by: ---
+2026-01-21T10:18:54.6112578Z      # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6113241Z      #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6114304Z      #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6115099Z 
+2026-01-21T10:18:54.6115998Z   7) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 認証API GET /users/password/new Access-Control-Allow-Originヘッダーが付与されない
+2026-01-21T10:18:54.6117227Z      Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6117769Z 
+2026-01-21T10:18:54.6117996Z      ActionView::Template::Error:
+2026-01-21T10:18:54.6118553Z        The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6119584Z      Shared Example Group: "CORSヘッダーが付与されない" called from ./spec/requests/cors_spec.rb:56
+2026-01-21T10:18:54.6120696Z      # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6121821Z      # ./spec/requests/cors_spec.rb:53:in 'block (5 levels) in <top (required)>'
+2026-01-21T10:18:54.6122604Z      # ------------------
+2026-01-21T10:18:54.6123010Z      # --- Caused by: ---
+2026-01-21T10:18:54.6188670Z      # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6189224Z      #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6190172Z      #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6190887Z 
+2026-01-21T10:18:54.6191682Z   8) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 認証API GET /users/password/new Access-Control-Allow-Credentialsヘッダーが付与されない
+2026-01-21T10:18:54.6192711Z      Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6193209Z 
+2026-01-21T10:18:54.6193356Z      ActionView::Template::Error:
+2026-01-21T10:18:54.6193824Z        The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6194684Z      Shared Example Group: "CORSヘッダーが付与されない" called from ./spec/requests/cors_spec.rb:56
+2026-01-21T10:18:54.6195956Z      # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6197178Z      # ./spec/requests/cors_spec.rb:53:in 'block (5 levels) in <top (required)>'
+2026-01-21T10:18:54.6197733Z      # ------------------
+2026-01-21T10:18:54.6198051Z      # --- Caused by: ---
+2026-01-21T10:18:54.6198398Z      # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6198899Z      #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6199781Z      #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6200458Z 
+2026-01-21T10:18:54.6201121Z   9) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 認証API GET /users/password/new Access-Control-Allow-Methodsヘッダーが付与されない
+2026-01-21T10:18:54.6202266Z      Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6202744Z 
+2026-01-21T10:18:54.6202879Z      ActionView::Template::Error:
+2026-01-21T10:18:54.6203330Z        The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6204189Z      Shared Example Group: "CORSヘッダーが付与されない" called from ./spec/requests/cors_spec.rb:56
+2026-01-21T10:18:54.6205229Z      # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6206389Z      # ./spec/requests/cors_spec.rb:53:in 'block (5 levels) in <top (required)>'
+2026-01-21T10:18:54.6206951Z      # ------------------
+2026-01-21T10:18:54.6207270Z      # --- Caused by: ---
+2026-01-21T10:18:54.6207615Z      # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6208116Z      #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6209058Z      #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6209752Z 
+2026-01-21T10:18:54.6210403Z   10) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 ユーザー管理API GET /users（管理者） Access-Control-Allow-Originヘッダーが付与されない
+2026-01-21T10:18:54.6211362Z       Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6211868Z 
+2026-01-21T10:18:54.6212005Z       ActionView::Template::Error:
+2026-01-21T10:18:54.6212487Z         The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6213348Z       Shared Example Group: "CORSヘッダーが付与されない" called from ./spec/requests/cors_spec.rb:77
+2026-01-21T10:18:54.6214370Z       # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6215524Z       # ./spec/requests/cors_spec.rb:74:in 'block (5 levels) in <top (required)>'
+2026-01-21T10:18:54.6216088Z       # ------------------
+2026-01-21T10:18:54.6216429Z       # --- Caused by: ---
+2026-01-21T10:18:54.6216788Z       # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6217305Z       #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6218252Z       #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6218968Z 
+2026-01-21T10:18:54.6219591Z   11) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 ユーザー管理API GET /users（管理者） Access-Control-Allow-Credentialsヘッダーが付与されない
+2026-01-21T10:18:54.6220504Z       Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6220990Z 
+2026-01-21T10:18:54.6221124Z       ActionView::Template::Error:
+2026-01-21T10:18:54.6221600Z         The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6222393Z       Shared Example Group: "CORSヘッダーが付与されない" called from ./spec/requests/cors_spec.rb:77
+2026-01-21T10:18:54.6223393Z       # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6224379Z       # ./spec/requests/cors_spec.rb:74:in 'block (5 levels) in <top (required)>'
+2026-01-21T10:18:54.6225006Z       # ------------------
+2026-01-21T10:18:54.6225685Z       # --- Caused by: ---
+2026-01-21T10:18:54.6226031Z       # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6226505Z       #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6227393Z       #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6228084Z 
+2026-01-21T10:18:54.6228707Z   12) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 ユーザー管理API GET /users（管理者） Access-Control-Allow-Methodsヘッダーが付与されない
+2026-01-21T10:18:54.6229669Z       Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6230175Z 
+2026-01-21T10:18:54.6230317Z       ActionView::Template::Error:
+2026-01-21T10:18:54.6230983Z         The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6231799Z       Shared Example Group: "CORSヘッダーが付与されない" called from ./spec/requests/cors_spec.rb:77
+2026-01-21T10:18:54.6232699Z       # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6233564Z       # ./spec/requests/cors_spec.rb:74:in 'block (5 levels) in <top (required)>'
+2026-01-21T10:18:54.6234089Z       # ------------------
+2026-01-21T10:18:54.6234375Z       # --- Caused by: ---
+2026-01-21T10:18:54.6234695Z       # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6235144Z       #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6236095Z       #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6236697Z 
+2026-01-21T10:18:54.6237306Z   13) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 アイドルチェックAPI GET /idol_check_jobs（認証済み） Access-Control-Allow-Originヘッダーが付与されない
+2026-01-21T10:18:54.6238154Z       Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6238579Z 
+2026-01-21T10:18:54.6238714Z       ActionView::Template::Error:
+2026-01-21T10:18:54.6239184Z         The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6240003Z       Shared Example Group: "CORSヘッダーが付与されない" called from ./spec/requests/cors_spec.rb:148
+2026-01-21T10:18:54.6240976Z       # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6241889Z       # ./spec/requests/cors_spec.rb:145:in 'block (5 levels) in <top (required)>'
+2026-01-21T10:18:54.6242426Z       # ------------------
+2026-01-21T10:18:54.6242782Z       # --- Caused by: ---
+2026-01-21T10:18:54.6243119Z       # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6243604Z       #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6244494Z       #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6245146Z 
+2026-01-21T10:18:54.6246017Z   14) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 アイドルチェックAPI GET /idol_check_jobs（認証済み） Access-Control-Allow-Credentialsヘッダーが付与されない
+2026-01-21T10:18:54.6247070Z       Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6247549Z 
+2026-01-21T10:18:54.6247685Z       ActionView::Template::Error:
+2026-01-21T10:18:54.6248157Z         The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6248969Z       Shared Example Group: "CORSヘッダーが付与されない" called from ./spec/requests/cors_spec.rb:148
+2026-01-21T10:18:54.6249943Z       # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6251042Z       # ./spec/requests/cors_spec.rb:145:in 'block (5 levels) in <top (required)>'
+2026-01-21T10:18:54.6251589Z       # ------------------
+2026-01-21T10:18:54.6251897Z       # --- Caused by: ---
+2026-01-21T10:18:54.6252233Z       # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6252714Z       #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6253740Z       #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6254396Z 
+2026-01-21T10:18:54.6255057Z   15) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 アイドルチェックAPI GET /idol_check_jobs（認証済み） Access-Control-Allow-Methodsヘッダーが付与されない
+2026-01-21T10:18:54.6267921Z       Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6268418Z 
+2026-01-21T10:18:54.6268566Z       ActionView::Template::Error:
+2026-01-21T10:18:54.6269088Z         The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6270015Z       Shared Example Group: "CORSヘッダーが付与されない" called from ./spec/requests/cors_spec.rb:148
+2026-01-21T10:18:54.6271130Z       # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6271980Z       # ./spec/requests/cors_spec.rb:145:in 'block (5 levels) in <top (required)>'
+2026-01-21T10:18:54.6272489Z       # ------------------
+2026-01-21T10:18:54.6272818Z       # --- Caused by: ---
+2026-01-21T10:18:54.6273197Z       # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6273717Z       #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6274669Z       #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6275570Z 
+2026-01-21T10:18:54.6276317Z   16) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 アイドルチェックAPI GET /idol_check_jobs/:id（認証済み） Access-Control-Allow-Originヘッダーが付与されない
+2026-01-21T10:18:54.6277368Z       Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6277885Z 
+2026-01-21T10:18:54.6278029Z       ActionView::Template::Error:
+2026-01-21T10:18:54.6278530Z         The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6279418Z       Shared Example Group: "CORSヘッダーが付与されない" called from ./spec/requests/cors_spec.rb:170
+2026-01-21T10:18:54.6280473Z       # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6281476Z       # ./spec/requests/cors_spec.rb:167:in 'block (5 levels) in <top (required)>'
+2026-01-21T10:18:54.6282064Z       # ------------------
+2026-01-21T10:18:54.6282394Z       # --- Caused by: ---
+2026-01-21T10:18:54.6282763Z       # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6283270Z       #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6284225Z       #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6284944Z 
+2026-01-21T10:18:54.6285858Z   17) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 アイドルチェックAPI GET /idol_check_jobs/:id（認証済み） Access-Control-Allow-Credentialsヘッダーが付与されない
+2026-01-21T10:18:54.6287134Z       Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6287645Z 
+2026-01-21T10:18:54.6287795Z       ActionView::Template::Error:
+2026-01-21T10:18:54.6288297Z         The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6289166Z       Shared Example Group: "CORSヘッダーが付与されない" called from ./spec/requests/cors_spec.rb:170
+2026-01-21T10:18:54.6290222Z       # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6291244Z       # ./spec/requests/cors_spec.rb:167:in 'block (5 levels) in <top (required)>'
+2026-01-21T10:18:54.6291825Z       # ------------------
+2026-01-21T10:18:54.6292141Z       # --- Caused by: ---
+2026-01-21T10:18:54.6292676Z       # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6293192Z       #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6294135Z       #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6294858Z 
+2026-01-21T10:18:54.6295826Z   18) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 アイドルチェックAPI GET /idol_check_jobs/:id（認証済み） Access-Control-Allow-Methodsヘッダーが付与されない
+2026-01-21T10:18:54.6296860Z       Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6297378Z 
+2026-01-21T10:18:54.6297524Z       ActionView::Template::Error:
+2026-01-21T10:18:54.6298025Z         The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6298903Z       Shared Example Group: "CORSヘッダーが付与されない" called from ./spec/requests/cors_spec.rb:170
+2026-01-21T10:18:54.6299962Z       # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6300968Z       # ./spec/requests/cors_spec.rb:167:in 'block (5 levels) in <top (required)>'
+2026-01-21T10:18:54.6301558Z       # ------------------
+2026-01-21T10:18:54.6301906Z       # --- Caused by: ---
+2026-01-21T10:18:54.6302270Z       # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6302775Z       #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6303720Z       #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6304434Z 
+2026-01-21T10:18:54.6305584Z   19) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 複数の悪意あるOriginからのリクエスト Origin: https://malicious-site.com https://malicious-site.comからのリクエストにCORSヘッダーが付与されない
+2026-01-21T10:18:54.6306806Z       Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6307324Z 
+2026-01-21T10:18:54.6307487Z       ActionView::Template::Error:
+2026-01-21T10:18:54.6307981Z         The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6308933Z       # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6309972Z       # ./spec/requests/cors_spec.rb:210:in 'block (6 levels) in <top (required)>'
+2026-01-21T10:18:54.6310572Z       # ------------------
+2026-01-21T10:18:54.6310904Z       # --- Caused by: ---
+2026-01-21T10:18:54.6311264Z       # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6311787Z       #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6312741Z       #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6313464Z 
+2026-01-21T10:18:54.6314447Z   20) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 複数の悪意あるOriginからのリクエスト Origin: https://attacker.example.com https://attacker.example.comからのリクエストにCORSヘッダーが付与されない
+2026-01-21T10:18:54.6315823Z       Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6316333Z 
+2026-01-21T10:18:54.6316474Z       ActionView::Template::Error:
+2026-01-21T10:18:54.6317150Z         The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6318089Z       # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6319115Z       # ./spec/requests/cors_spec.rb:210:in 'block (6 levels) in <top (required)>'
+2026-01-21T10:18:54.6319702Z       # ------------------
+2026-01-21T10:18:54.6320024Z       # --- Caused by: ---
+2026-01-21T10:18:54.6320380Z       # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6320897Z       #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6321839Z       #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6322710Z 
+2026-01-21T10:18:54.6323580Z   21) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 複数の悪意あるOriginからのリクエスト Origin: http://localhost:8080 http://localhost:8080からのリクエストにCORSヘッダーが付与されない
+2026-01-21T10:18:54.6324790Z       Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6325456Z 
+2026-01-21T10:18:54.6325602Z       ActionView::Template::Error:
+2026-01-21T10:18:54.6326099Z         The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6327052Z       # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6328076Z       # ./spec/requests/cors_spec.rb:210:in 'block (6 levels) in <top (required)>'
+2026-01-21T10:18:54.6328670Z       # ------------------
+2026-01-21T10:18:54.6328997Z       # --- Caused by: ---
+2026-01-21T10:18:54.6329358Z       # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6329888Z       #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6330840Z       #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6331572Z 
+2026-01-21T10:18:54.6332819Z   22) CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 複数の悪意あるOriginからのリクエスト Origin: https://fake-hantei.contents-rdb.com.evil.com https://fake-hantei.contents-rdb.com.evil.comからのリクエストにCORSヘッダーが付与されない
+2026-01-21T10:18:54.6334305Z       Failure/Error: = stylesheet_link_tag 'application', "data-turbo-track": 'reload'
+2026-01-21T10:18:54.6334821Z 
+2026-01-21T10:18:54.6334966Z       ActionView::Template::Error:
+2026-01-21T10:18:54.6335602Z         The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6336539Z       # ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6337562Z       # ./spec/requests/cors_spec.rb:210:in 'block (6 levels) in <top (required)>'
+2026-01-21T10:18:54.6338165Z       # ------------------
+2026-01-21T10:18:54.6338490Z       # --- Caused by: ---
+2026-01-21T10:18:54.6338847Z       # Propshaft::MissingAssetError:
+2026-01-21T10:18:54.6339355Z       #   The asset 'application.css' was not found in the load path.
+2026-01-21T10:18:54.6340526Z       #   ./app/views/layouts/application.html.slim:20:in '_app_views_layouts_application_html_slim__2175431467570849749_20928'
+2026-01-21T10:18:54.6342653Z 
+2026-01-21T10:18:54.6342902Z Finished in 6.85 seconds (files took 6.43 seconds to load)
+2026-01-21T10:18:54.6343429Z 131 examples, 22 failures, 1 pending
+2026-01-21T10:18:54.6343709Z 
+2026-01-21T10:18:54.6343833Z Failed examples:
+2026-01-21T10:18:54.6344015Z 
+2026-01-21T10:18:54.6344947Z rspec ./spec/requests/cors_spec.rb[1:1:1:1:1] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 認証API GET /users/sign_in Access-Control-Allow-Originヘッダーが付与されない
+2026-01-21T10:18:54.6347042Z rspec ./spec/requests/cors_spec.rb[1:1:1:1:2] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 認証API GET /users/sign_in Access-Control-Allow-Credentialsヘッダーが付与されない
+2026-01-21T10:18:54.6348780Z rspec ./spec/requests/cors_spec.rb[1:1:1:1:3] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 認証API GET /users/sign_in Access-Control-Allow-Methodsヘッダーが付与されない
+2026-01-21T10:18:54.6350506Z rspec ./spec/requests/cors_spec.rb[1:1:1:2:1] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 認証API POST /users/sign_in Access-Control-Allow-Originヘッダーが付与されない
+2026-01-21T10:18:54.6352235Z rspec ./spec/requests/cors_spec.rb[1:1:1:2:2] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 認証API POST /users/sign_in Access-Control-Allow-Credentialsヘッダーが付与されない
+2026-01-21T10:18:54.6353972Z rspec ./spec/requests/cors_spec.rb[1:1:1:2:3] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 認証API POST /users/sign_in Access-Control-Allow-Methodsヘッダーが付与されない
+2026-01-21T10:18:54.6355829Z rspec ./spec/requests/cors_spec.rb[1:1:1:4:1] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 認証API GET /users/password/new Access-Control-Allow-Originヘッダーが付与されない
+2026-01-21T10:18:54.6357653Z rspec ./spec/requests/cors_spec.rb[1:1:1:4:2] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 認証API GET /users/password/new Access-Control-Allow-Credentialsヘッダーが付与されない
+2026-01-21T10:18:54.6359396Z rspec ./spec/requests/cors_spec.rb[1:1:1:4:3] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 認証API GET /users/password/new Access-Control-Allow-Methodsヘッダーが付与されない
+2026-01-21T10:18:54.6361138Z rspec ./spec/requests/cors_spec.rb[1:1:2:1:1] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 ユーザー管理API GET /users（管理者） Access-Control-Allow-Originヘッダーが付与されない
+2026-01-21T10:18:54.6362858Z rspec ./spec/requests/cors_spec.rb[1:1:2:1:2] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 ユーザー管理API GET /users（管理者） Access-Control-Allow-Credentialsヘッダーが付与されない
+2026-01-21T10:18:54.6364578Z rspec ./spec/requests/cors_spec.rb[1:1:2:1:3] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 ユーザー管理API GET /users（管理者） Access-Control-Allow-Methodsヘッダーが付与されない
+2026-01-21T10:18:54.6366520Z rspec ./spec/requests/cors_spec.rb[1:1:3:1:1] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 アイドルチェックAPI GET /idol_check_jobs（認証済み） Access-Control-Allow-Originヘッダーが付与されない
+2026-01-21T10:18:54.6368379Z rspec ./spec/requests/cors_spec.rb[1:1:3:1:2] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 アイドルチェックAPI GET /idol_check_jobs（認証済み） Access-Control-Allow-Credentialsヘッダーが付与されない
+2026-01-21T10:18:54.6370452Z rspec ./spec/requests/cors_spec.rb[1:1:3:1:3] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 アイドルチェックAPI GET /idol_check_jobs（認証済み） Access-Control-Allow-Methodsヘッダーが付与されない
+2026-01-21T10:18:54.6372231Z rspec ./spec/requests/cors_spec.rb[1:1:3:3:1] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 アイドルチェックAPI GET /idol_check_jobs/:id（認証済み） Access-Control-Allow-Originヘッダーが付与されない
+2026-01-21T10:18:54.6374036Z rspec ./spec/requests/cors_spec.rb[1:1:3:3:2] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 アイドルチェックAPI GET /idol_check_jobs/:id（認証済み） Access-Control-Allow-Credentialsヘッダーが付与されない
+2026-01-21T10:18:54.6376182Z rspec ./spec/requests/cors_spec.rb[1:1:3:3:3] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 アイドルチェックAPI GET /idol_check_jobs/:id（認証済み） Access-Control-Allow-Methodsヘッダーが付与されない
+2026-01-21T10:18:54.6378162Z rspec ./spec/requests/cors_spec.rb[1:1:5:1:1] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 複数の悪意あるOriginからのリクエスト Origin: https://malicious-site.com https://malicious-site.comからのリクエストにCORSヘッダーが付与されない
+2026-01-21T10:18:54.6380358Z rspec ./spec/requests/cors_spec.rb[1:1:5:2:1] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 複数の悪意あるOriginからのリクエスト Origin: https://attacker.example.com https://attacker.example.comからのリクエストにCORSヘッダーが付与されない
+2026-01-21T10:18:54.6382422Z rspec ./spec/requests/cors_spec.rb[1:1:5:3:1] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 複数の悪意あるOriginからのリクエスト Origin: http://localhost:8080 http://localhost:8080からのリクエストにCORSヘッダーが付与されない
+2026-01-21T10:18:54.6384796Z rspec ./spec/requests/cors_spec.rb[1:1:5:4:1] # CORS 異なるOriginからのリクエストにCORSヘッダーが付与されないことを確認 複数の悪意あるOriginからのリクエスト Origin: https://fake-hantei.contents-rdb.com.evil.com https://fake-hantei.contents-rdb.com.evil.comからのリクエストにCORSヘッダーが付与されない
+2026-01-21T10:18:54.6386238Z 
+2026-01-21T10:18:54.7365026Z Stopped processing SimpleCov as a previous error not related to SimpleCov has been detected
+2026-01-21T10:18:54.7366624Z Coverage report generated for RSpec to /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager/coverage.
+2026-01-21T10:18:54.7368929Z Line Coverage: 68.15% (353 / 518)
+2026-01-21T10:18:54.7960903Z ##[error]Process completed with exit code 1.
+2026-01-21T10:18:54.8051703Z ##[group]Run actions/upload-artifact@v4
+2026-01-21T10:18:54.8051980Z with:
+2026-01-21T10:18:54.8052154Z   name: screenshots
+2026-01-21T10:18:54.8052590Z   path: /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager/tmp/screenshots
+2026-01-21T10:18:54.8053092Z   if-no-files-found: ignore
+2026-01-21T10:18:54.8053317Z   compression-level: 6
+2026-01-21T10:18:54.8053521Z   overwrite: false
+2026-01-21T10:18:54.8053723Z   include-hidden-files: false
+2026-01-21T10:18:54.8053947Z ##[endgroup]
+2026-01-21T10:18:55.0536655Z No files were found with the provided path: /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager/tmp/screenshots. No artifacts will be uploaded.
+2026-01-21T10:18:55.0694869Z Post job cleanup.
+2026-01-21T10:18:55.1685252Z [command]/usr/bin/git version
+2026-01-21T10:18:55.1736077Z git version 2.52.0
+2026-01-21T10:18:55.1781488Z Temporarily overriding HOME='/home/runner/work/_temp/c3cfdd5c-d252-4eee-9bc2-c81bdbe89995' before making global git config changes
+2026-01-21T10:18:55.1783320Z Adding repository directory to the temporary git global config as a safe directory
+2026-01-21T10:18:55.1788068Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager
+2026-01-21T10:18:55.1823978Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-01-21T10:18:55.1859370Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-01-21T10:18:55.2099791Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-01-21T10:18:55.2123739Z http.https://github.com/.extraheader
+2026-01-21T10:18:55.2136627Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-01-21T10:18:55.2180058Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-01-21T10:18:55.2411095Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-01-21T10:18:55.2443580Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-01-21T10:18:55.2760345Z Print service container logs: 5f8771db08dc45c7b8f94afbfacdc3cf_postgres_514f5f
+2026-01-21T10:18:55.2765886Z ##[command]/usr/bin/docker logs --details e398163f8eb0493df9adf932792a17e1017bd05d0758a71fe15b683b9ba8a952
+2026-01-21T10:18:55.2901457Z  The files belonging to this database system will be owned by user "postgres".
+2026-01-21T10:18:55.2902418Z  initdb: warning: enabling "trust" authentication for local connections
+2026-01-21T10:18:55.2903529Z  initdb: hint: You can change this by editing pg_hba.conf or using the option -A, or --auth-local and --auth-host, the next time you run initdb.
+2026-01-21T10:18:55.2905065Z  2026-01-21 10:17:45.851 UTC [1] LOG:  starting PostgreSQL 18.1 (Debian 18.1-1.pgdg13+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-01-21T10:18:55.2906404Z  2026-01-21 10:17:45.852 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+2026-01-21T10:18:55.2907200Z  2026-01-21 10:17:45.852 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+2026-01-21T10:18:55.2908025Z  2026-01-21 10:17:45.853 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+2026-01-21T10:18:55.2908925Z  2026-01-21 10:17:45.856 UTC [70] LOG:  database system was shut down at 2026-01-21 10:17:45 UTC
+2026-01-21T10:18:55.2909736Z  2026-01-21 10:17:45.859 UTC [1] LOG:  database system is ready to accept connections
+2026-01-21T10:18:55.2910434Z  2026-01-21 10:17:54.876 UTC [81] FATAL:  role "root" does not exist
+2026-01-21T10:18:55.2911050Z  2026-01-21 10:18:04.970 UTC [88] FATAL:  role "root" does not exist
+2026-01-21T10:18:55.2911656Z  2026-01-21 10:18:15.053 UTC [96] FATAL:  role "root" does not exist
+2026-01-21T10:18:55.2912268Z  2026-01-21 10:18:25.126 UTC [105] FATAL:  role "root" does not exist
+2026-01-21T10:18:55.2912877Z  2026-01-21 10:18:35.219 UTC [112] FATAL:  role "root" does not exist
+2026-01-21T10:18:55.2913487Z  2026-01-21 10:18:45.335 UTC [121] FATAL:  role "root" does not exist
+2026-01-21T10:18:55.2914048Z  This user must also own the server process.
+2026-01-21T10:18:55.2914470Z  
+2026-01-21T10:18:55.2914900Z  The database cluster will be initialized with locale "en_US.utf8".
+2026-01-21T10:18:55.2915923Z  The default database encoding has accordingly been set to "UTF8".
+2026-01-21T10:18:55.2916594Z  The default text search configuration will be set to "english".
+2026-01-21T10:18:55.2917384Z  
+2026-01-21T10:18:55.2917665Z  Data page checksums are enabled.
+2026-01-21T10:18:55.2918045Z  
+2026-01-21T10:18:55.2918515Z  fixing permissions on existing directory /var/lib/postgresql/18/docker ... ok
+2026-01-21T10:18:55.2919143Z  creating subdirectories ... ok
+2026-01-21T10:18:55.2920002Z  selecting dynamic shared memory implementation ... posix
+2026-01-21T10:18:55.2920577Z  selecting default "max_connections" ... 100
+2026-01-21T10:18:55.2921055Z  selecting default "shared_buffers" ... 128MB
+2026-01-21T10:18:55.2921508Z  selecting default time zone ... Etc/UTC
+2026-01-21T10:18:55.2921937Z  creating configuration files ... ok
+2026-01-21T10:18:55.2922328Z  running bootstrap script ... ok
+2026-01-21T10:18:55.2922631Z  performing post-bootstrap initialization ... ok
+2026-01-21T10:18:55.2922933Z  syncing data to disk ... ok
+2026-01-21T10:18:55.2923148Z  
+2026-01-21T10:18:55.2923301Z  
+2026-01-21T10:18:55.2923515Z  Success. You can now start the database server using:
+2026-01-21T10:18:55.2923809Z  
+2026-01-21T10:18:55.2924042Z      pg_ctl -D /var/lib/postgresql/18/docker -l logfile start
+2026-01-21T10:18:55.2924334Z  
+2026-01-21T10:18:55.2924937Z  waiting for server to start....2026-01-21 10:17:45.613 UTC [50] LOG:  starting PostgreSQL 18.1 (Debian 18.1-1.pgdg13+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-01-21T10:18:55.2926012Z  2026-01-21 10:17:45.614 UTC [50] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+2026-01-21T10:18:55.2926553Z  2026-01-21 10:17:45.618 UTC [56] LOG:  database system was shut down at 2026-01-21 10:17:45 UTC
+2026-01-21T10:18:55.2927264Z  2026-01-21 10:17:45.621 UTC [50] LOG:  database system is ready to accept connections
+2026-01-21T10:18:55.2927631Z   done
+2026-01-21T10:18:55.2927800Z  server started
+2026-01-21T10:18:55.2927978Z  
+2026-01-21T10:18:55.2928265Z  /usr/local/bin/docker-entrypoint.sh: ignoring /docker-entrypoint-initdb.d/*
+2026-01-21T10:18:55.2928633Z  
+2026-01-21T10:18:55.2928915Z  2026-01-21 10:17:45.731 UTC [50] LOG:  received fast shutdown request
+2026-01-21T10:18:55.2929412Z  waiting for server to shut down....2026-01-21 10:17:45.732 UTC [50] LOG:  aborting any active transactions
+2026-01-21T10:18:55.2930074Z  2026-01-21 10:17:45.734 UTC [50] LOG:  background worker "logical replication launcher" (PID 59) exited with exit code 1
+2026-01-21T10:18:55.2930590Z  2026-01-21 10:17:45.735 UTC [54] LOG:  shutting down
+2026-01-21T10:18:55.2930954Z  2026-01-21 10:17:45.736 UTC [54] LOG:  checkpoint starting: shutdown immediate
+2026-01-21T10:18:55.2932043Z  2026-01-21 10:17:45.738 UTC [54] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.004 s; sync files=2, longest=0.001 s, average=0.001 s; distance=0 kB, estimate=0 kB; lsn=0/175F8E0, redo lsn=0/175F8E0
+2026-01-21T10:18:55.2933121Z  2026-01-21 10:17:45.747 UTC [50] LOG:  database system is shut down
+2026-01-21T10:18:55.2933432Z   done
+2026-01-21T10:18:55.2933597Z  server stopped
+2026-01-21T10:18:55.2933772Z  
+2026-01-21T10:18:55.2933995Z  PostgreSQL init process complete; ready for start up.
+2026-01-21T10:18:55.2934271Z  
+2026-01-21T10:18:55.2940162Z Stop and remove container: 5f8771db08dc45c7b8f94afbfacdc3cf_postgres_514f5f
+2026-01-21T10:18:55.2944558Z ##[command]/usr/bin/docker rm --force e398163f8eb0493df9adf932792a17e1017bd05d0758a71fe15b683b9ba8a952
+2026-01-21T10:18:57.3798191Z e398163f8eb0493df9adf932792a17e1017bd05d0758a71fe15b683b9ba8a952
+2026-01-21T10:18:57.3827583Z Remove container network: github_network_f18b2750295b41f0b89b6e281cae57d4
+2026-01-21T10:18:57.3831891Z ##[command]/usr/bin/docker network rm github_network_f18b2750295b41f0b89b6e281cae57d4
+2026-01-21T10:18:57.4655748Z github_network_f18b2750295b41f0b89b6e281cae57d4
+2026-01-21T10:18:57.4712307Z Cleaning up orphan processes

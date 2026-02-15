@@ -1,0 +1,718 @@
+﻿2026-01-21T05:07:24.5693517Z ##[group]Run rm -rf coverage
+2026-01-21T05:07:24.5694050Z [36;1mrm -rf coverage[0m
+2026-01-21T05:07:24.5694780Z [36;1mbin/bundle exec rspec[0m
+2026-01-21T05:07:24.5742225Z shell: /usr/bin/bash -e {0}
+2026-01-21T05:07:24.5742647Z env:
+2026-01-21T05:07:24.5742935Z   RAILS_ENV: test
+2026-01-21T05:07:24.5743604Z   DATABASE_URL: ***localhost:5432
+2026-01-21T05:07:24.5744153Z   RAILS_MASTER_KEY: ***
+2026-01-21T05:07:24.5745137Z ##[endgroup]
+2026-01-21T05:07:27.9182823Z /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager/vendor/bundle/ruby/3.4.0/gems/activerecord-8.0.2/lib/active_record/associations.rb:1877: warning: already initialized constant User::HABTM_Roles
+2026-01-21T05:07:27.9186750Z /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager/vendor/bundle/ruby/3.4.0/gems/activerecord-8.0.2/lib/active_record/associations.rb:1877: warning: previous definition of HABTM_Roles was here
+2026-01-21T05:07:31.4358329Z FFFFF.FFFFFFFFFFFFFFFFFFFFF.FFFFFFFFFFF*.......wget を使用して HTML を取得します...
+2026-01-21T05:07:32.4228134Z wgetでHTML取得成功（61065 bytes）
+2026-01-21T05:07:32.4283402Z グループ名一覧（17件）:
+2026-01-21T05:07:32.4285208Z ・AKB48
+2026-01-21T05:07:32.4286764Z ・SKE48
+2026-01-21T05:07:32.4287120Z ・NMB48
+2026-01-21T05:07:32.4287394Z ・HKT48
+2026-01-21T05:07:32.4287672Z ・NGT48
+2026-01-21T05:07:32.4287980Z ・STU48
+2026-01-21T05:07:32.4288289Z ・乃木坂46
+2026-01-21T05:07:32.4288562Z ・櫻坂46
+2026-01-21T05:07:32.4288833Z ・日向坂46
+2026-01-21T05:07:32.4289127Z ・僕が見たかった青空
+2026-01-21T05:07:32.4289415Z ・JKT48
+2026-01-21T05:07:32.4289695Z ・BNK48
+2026-01-21T05:07:32.4289964Z ・MNL48
+2026-01-21T05:07:32.4290244Z ・TSH48
+2026-01-21T05:07:32.4290537Z ・TPE48
+2026-01-21T05:07:32.4290813Z ・CGM48
+2026-01-21T05:07:32.4291078Z ・KLP48
+2026-01-21T05:07:32.4431400Z .wget を使用して HTML を取得します...
+2026-01-21T05:07:33.1688151Z wgetでHTML取得成功（61065 bytes）
+2026-01-21T05:07:33.1743507Z グループ名一覧（17件）:
+2026-01-21T05:07:33.1745122Z ・AKB48
+2026-01-21T05:07:33.1745432Z ・SKE48
+2026-01-21T05:07:33.1745737Z ・NMB48
+2026-01-21T05:07:33.1746070Z ・HKT48
+2026-01-21T05:07:33.1746354Z ・NGT48
+2026-01-21T05:07:33.1746637Z ・STU48
+2026-01-21T05:07:33.1746920Z ・乃木坂46
+2026-01-21T05:07:33.1747173Z ・櫻坂46
+2026-01-21T05:07:33.1747430Z ・日向坂46
+2026-01-21T05:07:33.1747737Z ・僕が見たかった青空
+2026-01-21T05:07:33.1748011Z ・JKT48
+2026-01-21T05:07:33.1748273Z ・BNK48
+2026-01-21T05:07:33.1748546Z ・MNL48
+2026-01-21T05:07:33.1748812Z ・TSH48
+2026-01-21T05:07:33.1749070Z ・TPE48
+2026-01-21T05:07:33.1749332Z ・CGM48
+2026-01-21T05:07:33.1749599Z ・KLP48
+2026-01-21T05:07:33.1958525Z .wget を使用して HTML を取得します...
+2026-01-21T05:07:33.8875631Z wgetでHTML取得成功（61065 bytes）
+2026-01-21T05:07:33.8914131Z グループ名一覧（17件）:
+2026-01-21T05:07:33.8915486Z ・AKB48
+2026-01-21T05:07:33.8917268Z ・SKE48
+2026-01-21T05:07:33.8918394Z ・NMB48
+2026-01-21T05:07:33.8918666Z ・HKT48
+2026-01-21T05:07:33.8918929Z ・NGT48
+2026-01-21T05:07:33.8919204Z ・STU48
+2026-01-21T05:07:33.8919499Z ・乃木坂46
+2026-01-21T05:07:33.8919810Z ・櫻坂46
+2026-01-21T05:07:33.8920120Z ・日向坂46
+2026-01-21T05:07:33.8920418Z ・僕が見たかった青空
+2026-01-21T05:07:33.8920757Z ・JKT48
+2026-01-21T05:07:33.8921037Z ・BNK48
+2026-01-21T05:07:33.8921321Z ・MNL48
+2026-01-21T05:07:33.8921596Z ・TSH48
+2026-01-21T05:07:33.8921884Z ・TPE48
+2026-01-21T05:07:33.8922156Z ・CGM48
+2026-01-21T05:07:33.8922823Z ・KLP48
+2026-01-21T05:07:33.9167780Z .wget を使用して HTML を取得します...
+2026-01-21T05:07:34.6792275Z wgetでHTML取得成功（61065 bytes）
+2026-01-21T05:07:34.6837838Z グループ名一覧（17件）:
+2026-01-21T05:07:34.6838746Z ・AKB48
+2026-01-21T05:07:34.6839483Z ・SKE48
+2026-01-21T05:07:34.6840006Z ・NMB48
+2026-01-21T05:07:34.6840673Z ・HKT48
+2026-01-21T05:07:34.6841102Z ・NGT48
+2026-01-21T05:07:34.6841735Z ・STU48
+2026-01-21T05:07:34.6842185Z ・乃木坂46
+2026-01-21T05:07:34.6842841Z ・櫻坂46
+2026-01-21T05:07:34.6843283Z ・日向坂46
+2026-01-21T05:07:34.6844033Z ・僕が見たかった青空
+2026-01-21T05:07:34.6844735Z ・JKT48
+2026-01-21T05:07:34.6845441Z ・BNK48
+2026-01-21T05:07:34.6845923Z ・MNL48
+2026-01-21T05:07:34.6846797Z ・TSH48
+2026-01-21T05:07:34.6847318Z ・TPE48
+2026-01-21T05:07:34.6847811Z ・CGM48
+2026-01-21T05:07:34.6848346Z ・KLP48
+2026-01-21T05:07:35.0282786Z ...FFFFFFFFFFFFFFF.FFFFFFF...FFFFFFFFFF.
+2026-01-21T05:07:35.0283647Z 
+2026-01-21T05:07:35.0284176Z Pending: (Failures listed here are expected and do not affect your suite's status)
+2026-01-21T05:07:35.0286280Z 
+2026-01-21T05:07:35.0287352Z   1) ScraperErrorMailer add some examples to (or delete) /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager/spec/mailers/scraper_error_mailer_spec.rb
+2026-01-21T05:07:35.0288707Z      # Not yet implemented
+2026-01-21T05:07:35.0289147Z      # ./spec/mailers/scraper_error_mailer_spec.rb:4
+2026-01-21T05:07:35.3285799Z 
+2026-01-21T05:07:35.3286618Z Failures:
+2026-01-21T05:07:35.3286977Z 
+2026-01-21T05:07:35.3287772Z   1) IdolCheckJobsController ログイン済みのの場合 GET #index ユーザー一覧を表示できる
+2026-01-21T05:07:35.3290983Z      Failure/Error: let(:user) { create(:user) }
+2026-01-21T05:07:35.3291366Z 
+2026-01-21T05:07:35.3291774Z      ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3292647Z        Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3293848Z      # ./spec/controllers/idol_check_jobs_controller_spec.rb:5:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3295285Z      # ./spec/controllers/idol_check_jobs_controller_spec.rb:8:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3295979Z 
+2026-01-21T05:07:35.3296728Z   2) IdolCheckJobsController ログイン済みのの場合 #create 正常なファイルがアップロードされた場合 新しいidol_check_jobを作成し、処理ジョブをエンキューする
+2026-01-21T05:07:35.3297577Z      Failure/Error: let(:user) { create(:user) }
+2026-01-21T05:07:35.3297944Z 
+2026-01-21T05:07:35.3298188Z      ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3299033Z        Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3300117Z      # ./spec/controllers/idol_check_jobs_controller_spec.rb:19:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3301212Z      # ./spec/controllers/idol_check_jobs_controller_spec.rb:8:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3301794Z 
+2026-01-21T05:07:35.3302290Z   3) IdolCheckJobsController ログイン済みのの場合 #create ファイルサイズが10MBを超える場合 バリデーションエラーになること
+2026-01-21T05:07:35.3303002Z      Failure/Error: let(:user) { create(:user) }
+2026-01-21T05:07:35.3303349Z 
+2026-01-21T05:07:35.3303571Z      ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3304362Z        Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3343987Z      # ./spec/controllers/idol_check_jobs_controller_spec.rb:19:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3345520Z      # ./spec/controllers/idol_check_jobs_controller_spec.rb:8:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3346188Z 
+2026-01-21T05:07:35.3346698Z   4) IdolCheckJobsController ログイン済みのの場合 #create エラーが発生した場合 エラーメッセージを表示する
+2026-01-21T05:07:35.3347351Z      Failure/Error: let(:user) { create(:user) }
+2026-01-21T05:07:35.3347677Z 
+2026-01-21T05:07:35.3347942Z      ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3348736Z        Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3350247Z      # ./spec/controllers/idol_check_jobs_controller_spec.rb:19:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3351420Z      # ./spec/controllers/idol_check_jobs_controller_spec.rb:8:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3352045Z 
+2026-01-21T05:07:35.3352517Z   5) IdolCheckJobsController ログイン済みのの場合 #create エラーが発生した場合 turbo_streamを返す
+2026-01-21T05:07:35.3353166Z      Failure/Error: let(:user) { create(:user) }
+2026-01-21T05:07:35.3353499Z 
+2026-01-21T05:07:35.3353738Z      ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3354896Z        Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3355969Z      # ./spec/controllers/idol_check_jobs_controller_spec.rb:19:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3357332Z      # ./spec/controllers/idol_check_jobs_controller_spec.rb:8:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3357946Z 
+2026-01-21T05:07:35.3358403Z   6) Users::RegistrationsController GET #edit レスポンスにturbo_streamを含む
+2026-01-21T05:07:35.3359157Z      Failure/Error: let(:user) { create(:user, password: 'password123') }
+2026-01-21T05:07:35.3359609Z 
+2026-01-21T05:07:35.3359816Z      ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3360600Z        Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3361753Z      # ./spec/controllers/users/registrations_controller_spec.rb:4:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3362932Z      # ./spec/controllers/users/registrations_controller_spec.rb:8:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3363604Z 
+2026-01-21T05:07:35.3364058Z   7) Users::RegistrationsController PATCH #update 更新が成功した場合 ユーザー情報を更新する
+2026-01-21T05:07:35.3365831Z      Failure/Error: let(:user) { create(:user, password: 'password123') }
+2026-01-21T05:07:35.3366337Z 
+2026-01-21T05:07:35.3366560Z      ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3367379Z        Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3368492Z      # ./spec/controllers/users/registrations_controller_spec.rb:4:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3369705Z      # ./spec/controllers/users/registrations_controller_spec.rb:8:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3370395Z 
+2026-01-21T05:07:35.3370903Z   8) Users::RegistrationsController PATCH #update 更新が成功した場合 成功のフラッシュメッセージを設定する
+2026-01-21T05:07:35.3371737Z      Failure/Error: let(:user) { create(:user, password: 'password123') }
+2026-01-21T05:07:35.3372194Z 
+2026-01-21T05:07:35.3372413Z      ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3373181Z        Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3374289Z      # ./spec/controllers/users/registrations_controller_spec.rb:4:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3385969Z      # ./spec/controllers/users/registrations_controller_spec.rb:8:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3386689Z 
+2026-01-21T05:07:35.3387216Z   9) Users::RegistrationsController PATCH #update 更新が成功した場合 ステータスコード303を返す
+2026-01-21T05:07:35.3388010Z      Failure/Error: let(:user) { create(:user, password: 'password123') }
+2026-01-21T05:07:35.3388502Z 
+2026-01-21T05:07:35.3388729Z      ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3389522Z        Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3390664Z      # ./spec/controllers/users/registrations_controller_spec.rb:4:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3391909Z      # ./spec/controllers/users/registrations_controller_spec.rb:8:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3392586Z 
+2026-01-21T05:07:35.3393099Z   10) Users::RegistrationsController PATCH #update 更新が成功した場合 turbo_streamレスポンスを返す
+2026-01-21T05:07:35.3394187Z       Failure/Error: let(:user) { create(:user, password: 'password123') }
+2026-01-21T05:07:35.3409625Z 
+2026-01-21T05:07:35.3409930Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3410749Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3411819Z       # ./spec/controllers/users/registrations_controller_spec.rb:4:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3412973Z       # ./spec/controllers/users/registrations_controller_spec.rb:8:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3413623Z 
+2026-01-21T05:07:35.3414100Z   11) Users::RegistrationsController PATCH #update 更新が失敗した場合 ユーザー情報を更新しない
+2026-01-21T05:07:35.3415181Z       Failure/Error: let(:user) { create(:user, password: 'password123') }
+2026-01-21T05:07:35.3415900Z 
+2026-01-21T05:07:35.3416111Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3416881Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3417979Z       # ./spec/controllers/users/registrations_controller_spec.rb:4:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3419115Z       # ./spec/controllers/users/registrations_controller_spec.rb:8:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3419811Z 
+2026-01-21T05:07:35.3420276Z   12) Users::RegistrationsController PATCH #update 更新が失敗した場合 ステータスコード422を返す
+2026-01-21T05:07:35.3421066Z       Failure/Error: let(:user) { create(:user, password: 'password123') }
+2026-01-21T05:07:35.3421519Z 
+2026-01-21T05:07:35.3421725Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3422472Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3423558Z       # ./spec/controllers/users/registrations_controller_spec.rb:4:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3424883Z       # ./spec/controllers/users/registrations_controller_spec.rb:8:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3425537Z 
+2026-01-21T05:07:35.3426100Z   13) Users::RegistrationsController PATCH #update 更新が失敗した場合 turbo_streamレスポンスでモーダルを再表示する
+2026-01-21T05:07:35.3426949Z       Failure/Error: let(:user) { create(:user, password: 'password123') }
+2026-01-21T05:07:35.3427402Z 
+2026-01-21T05:07:35.3427616Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3428379Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3429489Z       # ./spec/controllers/users/registrations_controller_spec.rb:4:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3430634Z       # ./spec/controllers/users/registrations_controller_spec.rb:8:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3431278Z 
+2026-01-21T05:07:35.3431718Z   14) UsersController admin ロールを持つユーザーの場合 GET #index 「ユーザー名」が部分一致するユーザーを取得できる
+2026-01-21T05:07:35.3432587Z       Failure/Error: let!(:admin_user) { create(:user, :admin) }
+2026-01-21T05:07:35.3432964Z 
+2026-01-21T05:07:35.3433167Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3433885Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3435990Z       # ./spec/controllers/users_controller_spec.rb:5:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3436618Z 
+2026-01-21T05:07:35.3437103Z   15) UsersController admin ロールを持つユーザーの場合 GET #index 「メールアドレス」が部分一致するユーザーを取得できる
+2026-01-21T05:07:35.3437818Z       Failure/Error: let!(:admin_user) { create(:user, :admin) }
+2026-01-21T05:07:35.3438212Z 
+2026-01-21T05:07:35.3438426Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3439189Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3440382Z       # ./spec/controllers/users_controller_spec.rb:5:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3440962Z 
+2026-01-21T05:07:35.3441396Z   16) UsersController admin ロールを持つユーザーの場合 GET #index 「所属」が完全一致するユーザーを取得できる
+2026-01-21T05:07:35.3442055Z       Failure/Error: let!(:admin_user) { create(:user, :admin) }
+2026-01-21T05:07:35.3442442Z 
+2026-01-21T05:07:35.3442649Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3443401Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3444361Z       # ./spec/controllers/users_controller_spec.rb:5:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3445158Z 
+2026-01-21T05:07:35.3445655Z   17) UsersController admin ロールを持つユーザーの場合 GET #index 「管理者」を選択した場合、管理者権限を持つユーザーのみが取得できる
+2026-01-21T05:07:35.3446382Z       Failure/Error: let!(:admin_user) { create(:user, :admin) }
+2026-01-21T05:07:35.3463329Z 
+2026-01-21T05:07:35.3463578Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3464360Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3465530Z       # ./spec/controllers/users_controller_spec.rb:5:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3466107Z 
+2026-01-21T05:07:35.3466681Z   18) UsersController admin ロールを持つユーザーの場合 GET #index 「一般ユーザー」を選択した場合、一般ユーザー権限を持つユーザーのみが取得できる
+2026-01-21T05:07:35.3467442Z       Failure/Error: let!(:admin_user) { create(:user, :admin) }
+2026-01-21T05:07:35.3467835Z 
+2026-01-21T05:07:35.3468044Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3468800Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3469771Z       # ./spec/controllers/users_controller_spec.rb:5:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3470357Z 
+2026-01-21T05:07:35.3470803Z   19) UsersController admin ロールを持つユーザーの場合 GET #index 「すべて」を選択した場合、すべてのユーザーが取得できる
+2026-01-21T05:07:35.3471497Z       Failure/Error: let!(:admin_user) { create(:user, :admin) }
+2026-01-21T05:07:35.3471897Z 
+2026-01-21T05:07:35.3472094Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3472906Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3473892Z       # ./spec/controllers/users_controller_spec.rb:5:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3474736Z 
+2026-01-21T05:07:35.3475230Z   20) UsersController admin ロールを持つユーザーの場合 GET #index 何も検索条件に入れない場合、すべてのユーザーが取得できる
+2026-01-21T05:07:35.3475963Z       Failure/Error: let!(:admin_user) { create(:user, :admin) }
+2026-01-21T05:07:35.3476363Z 
+2026-01-21T05:07:35.3476565Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3477317Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3478288Z       # ./spec/controllers/users_controller_spec.rb:5:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3478853Z 
+2026-01-21T05:07:35.3479452Z   21) UsersController admin ロールを持つユーザーの場合 GET #edit ユーザー編集モーダルを表示できる
+2026-01-21T05:07:35.3480092Z       Failure/Error: let!(:admin_user) { create(:user, :admin) }
+2026-01-21T05:07:35.3480486Z 
+2026-01-21T05:07:35.3480695Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3481455Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3482437Z       # ./spec/controllers/users_controller_spec.rb:5:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3483012Z 
+2026-01-21T05:07:35.3483746Z   22) UsersController admin ロールを持つユーザーの場合 PATCH #update ユーザー情報を変更する、かつ管理者権限を付与する場合 ユーザー情報の変更、かつ管理者権限を付与してturboストリームでレスポンスを返す
+2026-01-21T05:07:35.3484795Z       Failure/Error: let!(:admin_user) { create(:user, :admin) }
+2026-01-21T05:07:35.3485357Z 
+2026-01-21T05:07:35.3489393Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3490249Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3491288Z       # ./spec/controllers/users_controller_spec.rb:5:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3491860Z 
+2026-01-21T05:07:35.3492630Z   23) UsersController admin ロールを持つユーザーの場合 PATCH #update ユーザー情報を変更する、かつ管理者権限を削除する場合 ユーザー情報の変更、かつ管理者権限を削除してturboストリームでレスポンスを返す
+2026-01-21T05:07:35.3493535Z       Failure/Error: let!(:admin_user) { create(:user, :admin) }
+2026-01-21T05:07:35.3493932Z 
+2026-01-21T05:07:35.3494145Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3495215Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3496208Z       # ./spec/controllers/users_controller_spec.rb:5:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3496776Z 
+2026-01-21T05:07:35.3497358Z   24) UsersController admin ロールを持つユーザーの場合 DELETE #destroy 正常に削除できる場合 ユーザーを削除してturboストリームでレスポンスを返す
+2026-01-21T05:07:35.3498158Z       Failure/Error: let!(:admin_user) { create(:user, :admin) }
+2026-01-21T05:07:35.3498579Z 
+2026-01-21T05:07:35.3498786Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3499553Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3500552Z       # ./spec/controllers/users_controller_spec.rb:5:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3501115Z 
+2026-01-21T05:07:35.3501636Z   25) UsersController admin ロールを持つユーザーの場合 DELETE #destroy 削除に失敗する場合 エラーメッセージを含むturboストリームを返す
+2026-01-21T05:07:35.3502412Z       Failure/Error: let!(:admin_user) { create(:user, :admin) }
+2026-01-21T05:07:35.3502800Z 
+2026-01-21T05:07:35.3503012Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3503792Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3504965Z       # ./spec/controllers/users_controller_spec.rb:5:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3505760Z 
+2026-01-21T05:07:35.3506275Z   26) UsersController admin ロールを持つユーザーの場合 POST #reset_password パスワードリセットの案内メールを送信することができる
+2026-01-21T05:07:35.3507034Z       Failure/Error: let!(:admin_user) { create(:user, :admin) }
+2026-01-21T05:07:35.3507426Z 
+2026-01-21T05:07:35.3507634Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3508407Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3509404Z       # ./spec/controllers/users_controller_spec.rb:5:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3509978Z 
+2026-01-21T05:07:35.3510305Z   27) UsersController 未ログインの場合 GET #edit ログインページにリダイレクトされる
+2026-01-21T05:07:35.3510858Z       Failure/Error: let!(:user) { create(:user) }
+2026-01-21T05:07:35.3511191Z 
+2026-01-21T05:07:35.3511572Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3512361Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3513401Z       # ./spec/controllers/users_controller_spec.rb:165:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3514000Z 
+2026-01-21T05:07:35.3514350Z   28) UsersController 未ログインの場合 PATCH #update ログインページにリダイレクトされる
+2026-01-21T05:07:35.3515062Z       Failure/Error: let!(:user) { create(:user) }
+2026-01-21T05:07:35.3515385Z 
+2026-01-21T05:07:35.3515587Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3516365Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3517368Z       # ./spec/controllers/users_controller_spec.rb:174:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3517956Z 
+2026-01-21T05:07:35.3518327Z   29) UsersController 未ログインの場合 DELETE #destroy ログインページにリダイレクトされる
+2026-01-21T05:07:35.3518915Z       Failure/Error: let!(:user) { create(:user) }
+2026-01-21T05:07:35.3519237Z 
+2026-01-21T05:07:35.3519439Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3520230Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3521157Z       # ./spec/controllers/users_controller_spec.rb:183:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3521741Z 
+2026-01-21T05:07:35.3522100Z   30) UsersController 一般ユーザー（非admin）の場合 GET #index アクセスが拒否される
+2026-01-21T05:07:35.3523096Z       Failure/Error: let!(:regular_user) { create(:user, nickname: 'regularUser', email: 'regular@example.com', affiliation: 'regular') }
+2026-01-21T05:07:35.3523906Z 
+2026-01-21T05:07:35.3524109Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3525025Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3526033Z       # ./spec/controllers/users_controller_spec.rb:197:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3526641Z 
+2026-01-21T05:07:35.3527069Z   31) UsersController 一般ユーザー（非admin）の場合 GET #index 検索パラメータを指定してもアクセスが拒否される
+2026-01-21T05:07:35.3528200Z       Failure/Error: let!(:regular_user) { create(:user, nickname: 'regularUser', email: 'regular@example.com', affiliation: 'regular') }
+2026-01-21T05:07:35.3529030Z 
+2026-01-21T05:07:35.3529234Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3530035Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3531048Z       # ./spec/controllers/users_controller_spec.rb:197:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3531655Z 
+2026-01-21T05:07:35.3532098Z   32) UsersController 一般ユーザー（非admin）の場合 GET #edit 他のユーザーの編集画面へのアクセス アクセスが拒否される
+2026-01-21T05:07:35.3539077Z       Failure/Error: let!(:regular_user) { create(:user, nickname: 'regularUser', email: 'regular@example.com', affiliation: 'regular') }
+2026-01-21T05:07:35.3539926Z 
+2026-01-21T05:07:35.3540161Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3540979Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3542208Z       # ./spec/controllers/users_controller_spec.rb:197:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3542836Z 
+2026-01-21T05:07:35.3543333Z   33) UsersController 一般ユーザー（非admin）の場合 GET #edit 自分自身の編集画面へのアクセス アクセスが拒否される
+2026-01-21T05:07:35.3544633Z       Failure/Error: let!(:regular_user) { create(:user, nickname: 'regularUser', email: 'regular@example.com', affiliation: 'regular') }
+2026-01-21T05:07:35.3545450Z 
+2026-01-21T05:07:35.3545668Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3546442Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3547479Z       # ./spec/controllers/users_controller_spec.rb:197:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3548252Z 
+2026-01-21T05:07:35.3548704Z   34) UsersController 一般ユーザー（非admin）の場合 PATCH #update 他のユーザーの更新 アクセスが拒否される
+2026-01-21T05:07:35.3549788Z       Failure/Error: let!(:regular_user) { create(:user, nickname: 'regularUser', email: 'regular@example.com', affiliation: 'regular') }
+2026-01-21T05:07:35.3550491Z 
+2026-01-21T05:07:35.3550733Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3551472Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3552454Z       # ./spec/controllers/users_controller_spec.rb:197:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3553030Z 
+2026-01-21T05:07:35.3553537Z   35) UsersController 一般ユーザー（非admin）の場合 PATCH #update 自分自身の更新でadmin権限を付与しようとする場合 アクセスが拒否される
+2026-01-21T05:07:35.3559462Z       Failure/Error: let!(:regular_user) { create(:user, nickname: 'regularUser', email: 'regular@example.com', affiliation: 'regular') }
+2026-01-21T05:07:35.3560256Z 
+2026-01-21T05:07:35.3560483Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3561213Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3562259Z       # ./spec/controllers/users_controller_spec.rb:197:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3562887Z 
+2026-01-21T05:07:35.3563380Z   36) UsersController 一般ユーザー（非admin）の場合 DELETE #destroy 他のユーザーの削除 アクセスが拒否される
+2026-01-21T05:07:35.3564620Z       Failure/Error: let!(:regular_user) { create(:user, nickname: 'regularUser', email: 'regular@example.com', affiliation: 'regular') }
+2026-01-21T05:07:35.3565394Z 
+2026-01-21T05:07:35.3565605Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3566351Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3567310Z       # ./spec/controllers/users_controller_spec.rb:197:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3567884Z 
+2026-01-21T05:07:35.3568308Z   37) UsersController 一般ユーザー（非admin）の場合 DELETE #destroy 自分自身の削除 アクセスが拒否される
+2026-01-21T05:07:35.3569399Z       Failure/Error: let!(:regular_user) { create(:user, nickname: 'regularUser', email: 'regular@example.com', affiliation: 'regular') }
+2026-01-21T05:07:35.3570149Z 
+2026-01-21T05:07:35.3570366Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3571126Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3572165Z       # ./spec/controllers/users_controller_spec.rb:197:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3572722Z 
+2026-01-21T05:07:35.3573319Z   38) IdolCheckGroupResult コールバック #calculate_members_differential 更新時にadd_memberとremove_memberを計算する
+2026-01-21T05:07:35.3574254Z       Failure/Error: let(:idol_check_job) { create(:idol_check_job) }
+2026-01-21T05:07:35.3574836Z 
+2026-01-21T05:07:35.3575066Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3575885Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3576896Z       # ./spec/models/idol_check_group_result_spec.rb:33:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3577995Z       # ./spec/models/idol_check_group_result_spec.rb:37:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3578863Z       # ./spec/models/idol_check_group_result_spec.rb:45:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3579370Z 
+2026-01-21T05:07:35.3579894Z   39) IdolCheckGroupResult コールバック #calculate_members_differential fetched_membersがnilの場合は計算しない
+2026-01-21T05:07:35.3580695Z       Failure/Error: let(:idol_check_job) { create(:idol_check_job) }
+2026-01-21T05:07:35.3581129Z 
+2026-01-21T05:07:35.3581332Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3582025Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3583138Z       # ./spec/models/idol_check_group_result_spec.rb:33:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3584036Z       # ./spec/models/idol_check_group_result_spec.rb:37:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3585136Z       # ./spec/models/idol_check_group_result_spec.rb:58:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3585682Z 
+2026-01-21T05:07:35.3586238Z   40) IdolCheckGroupResult コールバック #calculate_members_differential requested_membersがnilの場合は計算しない
+2026-01-21T05:07:35.3587072Z       Failure/Error: let(:idol_check_job) { create(:idol_check_job) }
+2026-01-21T05:07:35.3587490Z 
+2026-01-21T05:07:35.3587692Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3588434Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3589397Z       # ./spec/models/idol_check_group_result_spec.rb:33:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3590352Z       # ./spec/models/idol_check_group_result_spec.rb:37:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3591312Z       # ./spec/models/idol_check_group_result_spec.rb:64:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3591891Z 
+2026-01-21T05:07:35.3592358Z   41) IdolCheckGroupResult execute! processing状態の新しいIdolCheckGroupResultを作成する
+2026-01-21T05:07:35.3593118Z       Failure/Error: let(:idol_check_job) { create(:idol_check_job) }
+2026-01-21T05:07:35.3593537Z 
+2026-01-21T05:07:35.3593752Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3594655Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3595634Z       # ./spec/models/idol_check_group_result_spec.rb:72:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3596586Z       # ./spec/models/idol_check_group_result_spec.rb:84:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3597154Z 
+2026-01-21T05:07:35.3597515Z   42) IdolCheckGroupResult execute! 作成されたオブジェクトに対してexecuteを呼び出す
+2026-01-21T05:07:35.3598185Z       Failure/Error: let(:idol_check_job) { create(:idol_check_job) }
+2026-01-21T05:07:35.3598606Z 
+2026-01-21T05:07:35.3598994Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3599733Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3600706Z       # ./spec/models/idol_check_group_result_spec.rb:72:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3601648Z       # ./spec/models/idol_check_group_result_spec.rb:97:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3602231Z 
+2026-01-21T05:07:35.3602526Z   43) IdolCheckGroupResult execute! データベースにレコードを保存する
+2026-01-21T05:07:35.3603129Z       Failure/Error: let(:idol_check_job) { create(:idol_check_job) }
+2026-01-21T05:07:35.3603559Z 
+2026-01-21T05:07:35.3603761Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3604576Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3605770Z       # ./spec/models/idol_check_group_result_spec.rb:72:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3606709Z       # ./spec/models/idol_check_group_result_spec.rb:115:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3607662Z       # ./spec/models/idol_check_group_result_spec.rb:116:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3608220Z 
+2026-01-21T05:07:35.3608722Z   44) IdolCheckGroupResult#execute 実行が成功した場合 fetched_membersを更新しステータスをcompletedに変更する
+2026-01-21T05:07:35.3609516Z       Failure/Error: let(:idol_check_job) { create(:idol_check_job) }
+2026-01-21T05:07:35.3609930Z 
+2026-01-21T05:07:35.3610148Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3610892Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3611831Z       # ./spec/models/idol_check_group_result_spec.rb:135:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3612756Z       # ./spec/models/idol_check_group_result_spec.rb:139:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3613685Z       # ./spec/models/idol_check_group_result_spec.rb:151:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3614178Z 
+2026-01-21T05:07:35.3614792Z   45) IdolCheckGroupResult#execute 実行が失敗した場合 ステータスをfailedに更新しエラーをログに記録する
+2026-01-21T05:07:35.3615536Z       Failure/Error: let(:idol_check_job) { create(:idol_check_job) }
+2026-01-21T05:07:35.3615978Z 
+2026-01-21T05:07:35.3616187Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3616985Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3618021Z       # ./spec/models/idol_check_group_result_spec.rb:135:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3619057Z       # ./spec/models/idol_check_group_result_spec.rb:139:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3620085Z       # ./spec/models/idol_check_group_result_spec.rb:165:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3620697Z 
+2026-01-21T05:07:35.3621059Z   46) IdolCheckGroupResult#has_diff? add_memberが存在する場合trueを返す
+2026-01-21T05:07:35.3621756Z       Failure/Error: let(:idol_check_job) { create(:idol_check_job) }
+2026-01-21T05:07:35.3622194Z 
+2026-01-21T05:07:35.3622410Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3623203Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3624237Z       # ./spec/models/idol_check_group_result_spec.rb:174:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3625417Z       # ./spec/models/idol_check_group_result_spec.rb:178:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3626451Z       # ./spec/models/idol_check_group_result_spec.rb:186:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3627046Z 
+2026-01-21T05:07:35.3627459Z   47) IdolCheckGroupResult#has_diff? remove_memberが存在する場合trueを返す
+2026-01-21T05:07:35.3628151Z       Failure/Error: let(:idol_check_job) { create(:idol_check_job) }
+2026-01-21T05:07:35.3628757Z 
+2026-01-21T05:07:35.3628972Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3629764Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3630801Z       # ./spec/models/idol_check_group_result_spec.rb:174:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3631839Z       # ./spec/models/idol_check_group_result_spec.rb:178:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3632857Z       # ./spec/models/idol_check_group_result_spec.rb:191:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3633454Z 
+2026-01-21T05:07:35.3633805Z   48) IdolCheckGroupResult#has_diff? グループ名が変更されている場合trueを返す
+2026-01-21T05:07:35.3634606Z       Failure/Error: let(:idol_check_job) { create(:idol_check_job) }
+2026-01-21T05:07:35.3635219Z 
+2026-01-21T05:07:35.3635432Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3636226Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3637294Z       # ./spec/models/idol_check_group_result_spec.rb:174:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3638313Z       # ./spec/models/idol_check_group_result_spec.rb:178:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3639326Z       # ./spec/models/idol_check_group_result_spec.rb:196:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3639932Z 
+2026-01-21T05:07:35.3640256Z   49) IdolCheckGroupResult#has_diff? 差分が存在しない場合falseを返す
+2026-01-21T05:07:35.3640893Z       Failure/Error: let(:idol_check_job) { create(:idol_check_job) }
+2026-01-21T05:07:35.3641330Z 
+2026-01-21T05:07:35.3641555Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3642404Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3643463Z       # ./spec/models/idol_check_group_result_spec.rb:174:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3644661Z       # ./spec/models/idol_check_group_result_spec.rb:178:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3645687Z       # ./spec/models/idol_check_group_result_spec.rb:201:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3646292Z 
+2026-01-21T05:07:35.3646672Z   50) IdolCheckJob バリデーション ファイルサイズ制限 10MB以下のファイルの場合 バリデーションが通ること
+2026-01-21T05:07:35.3647242Z       Failure/Error: let(:user) { create(:user) }
+2026-01-21T05:07:35.3647588Z 
+2026-01-21T05:07:35.3647796Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3648594Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3649579Z       # ./spec/models/idol_check_job_spec.rb:27:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3650494Z       # ./spec/models/idol_check_job_spec.rb:32:in 'block (5 levels) in <top (required)>'
+2026-01-21T05:07:35.3651086Z 
+2026-01-21T05:07:35.3651465Z   51) IdolCheckJob バリデーション ファイルサイズ制限 10MBを超えるファイルの場合 バリデーションエラーになること
+2026-01-21T05:07:35.3652077Z       Failure/Error: let(:user) { create(:user) }
+2026-01-21T05:07:35.3652422Z 
+2026-01-21T05:07:35.3652629Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3653436Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3654566Z       # ./spec/models/idol_check_job_spec.rb:27:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3655462Z       # ./spec/models/idol_check_job_spec.rb:43:in 'block (5 levels) in <top (required)>'
+2026-01-21T05:07:35.3656020Z 
+2026-01-21T05:07:35.3656447Z   52) IdolCheckJob バリデーション ファイルサイズ制限 ファイルが添付されていない場合 ファイル存在のバリデーションエラーになること
+2026-01-21T05:07:35.3657078Z       Failure/Error: let(:user) { create(:user) }
+2026-01-21T05:07:35.3657426Z 
+2026-01-21T05:07:35.3669189Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3670063Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3671308Z       # ./spec/models/idol_check_job_spec.rb:27:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3672224Z       # ./spec/models/idol_check_job_spec.rb:58:in 'block (5 levels) in <top (required)>'
+2026-01-21T05:07:35.3672770Z 
+2026-01-21T05:07:35.3673197Z   53) IdolCheckJob バリデーション ファイル拡張子制限 .xlsxファイルの場合 バリデーションが通ること
+2026-01-21T05:07:35.3673784Z       Failure/Error: let(:user) { create(:user) }
+2026-01-21T05:07:35.3674125Z 
+2026-01-21T05:07:35.3674353Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3675348Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3676333Z       # ./spec/models/idol_check_job_spec.rb:75:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3677391Z       # ./spec/models/idol_check_job_spec.rb:80:in 'block (5 levels) in <top (required)>'
+2026-01-21T05:07:35.3677931Z 
+2026-01-21T05:07:35.3678337Z   54) IdolCheckJob バリデーション ファイル拡張子制限 .xlsx以外のファイルの場合 バリデーションエラーになること
+2026-01-21T05:07:35.3678958Z       Failure/Error: let(:user) { create(:user) }
+2026-01-21T05:07:35.3679295Z 
+2026-01-21T05:07:35.3679506Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3680315Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3681301Z       # ./spec/models/idol_check_job_spec.rb:75:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3682207Z       # ./spec/models/idol_check_job_spec.rb:91:in 'block (5 levels) in <top (required)>'
+2026-01-21T05:07:35.3682745Z 
+2026-01-21T05:07:35.3683103Z   55) IdolCheckJob バリデーション ファイル拡張子制限 .txtファイルの場合 バリデーションエラーになること
+2026-01-21T05:07:35.3683665Z       Failure/Error: let(:user) { create(:user) }
+2026-01-21T05:07:35.3684003Z 
+2026-01-21T05:07:35.3684229Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3685179Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3686163Z       # ./spec/models/idol_check_job_spec.rb:75:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3687055Z       # ./spec/models/idol_check_job_spec.rb:106:in 'block (5 levels) in <top (required)>'
+2026-01-21T05:07:35.3687601Z 
+2026-01-21T05:07:35.3688032Z   56) IdolCheckJob バリデーション Content-Type制限 正しいContent-Typeの場合 バリデーションが通ること
+2026-01-21T05:07:35.3688671Z       Failure/Error: let(:user) { create(:user) }
+2026-01-21T05:07:35.3689007Z 
+2026-01-21T05:07:35.3689213Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3690000Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3690969Z       # ./spec/models/idol_check_job_spec.rb:121:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3691893Z       # ./spec/models/idol_check_job_spec.rb:126:in 'block (5 levels) in <top (required)>'
+2026-01-21T05:07:35.3692445Z 
+2026-01-21T05:07:35.3692894Z   57) IdolCheckJob バリデーション Content-Type制限 不正なContent-Typeの場合 バリデーションエラーになること
+2026-01-21T05:07:35.3693579Z       Failure/Error: let(:user) { create(:user) }
+2026-01-21T05:07:35.3693906Z 
+2026-01-21T05:07:35.3694114Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3695055Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3696032Z       # ./spec/models/idol_check_job_spec.rb:121:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3696942Z       # ./spec/models/idol_check_job_spec.rb:137:in 'block (5 levels) in <top (required)>'
+2026-01-21T05:07:35.3697495Z 
+2026-01-21T05:07:35.3697902Z   58) IdolCheckJob バリデーション マジックバイト検証 正しいマジックバイトのXLSXファイルの場合 バリデーションが通ること
+2026-01-21T05:07:35.3698519Z       Failure/Error: let(:user) { create(:user) }
+2026-01-21T05:07:35.3699027Z 
+2026-01-21T05:07:35.3699231Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3700031Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3701166Z       # ./spec/models/idol_check_job_spec.rb:152:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3702079Z       # ./spec/models/idol_check_job_spec.rb:157:in 'block (5 levels) in <top (required)>'
+2026-01-21T05:07:35.3702622Z 
+2026-01-21T05:07:35.3703028Z   59) IdolCheckJob バリデーション マジックバイト検証 不正なマジックバイトのファイルの場合 バリデーションエラーになること
+2026-01-21T05:07:35.3703626Z       Failure/Error: let(:user) { create(:user) }
+2026-01-21T05:07:35.3703965Z 
+2026-01-21T05:07:35.3704174Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3705124Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3706106Z       # ./spec/models/idol_check_job_spec.rb:152:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3707026Z       # ./spec/models/idol_check_job_spec.rb:168:in 'block (5 levels) in <top (required)>'
+2026-01-21T05:07:35.3707939Z 
+2026-01-21T05:07:35.3708205Z   60) IdolCheckJob ステータス デフォルトでpendingであること
+2026-01-21T05:07:35.3708785Z       Failure/Error: let(:idol_check_job) { create(:idol_check_job) }
+2026-01-21T05:07:35.3709241Z 
+2026-01-21T05:07:35.3709451Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3710221Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3711164Z       # ./spec/models/idol_check_job_spec.rb:202:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3712034Z       # ./spec/models/idol_check_job_spec.rb:205:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3712557Z 
+2026-01-21T05:07:35.3712801Z   61) IdolCheckJob ステータス processingに変更できること
+2026-01-21T05:07:35.3713357Z       Failure/Error: let(:idol_check_job) { create(:idol_check_job) }
+2026-01-21T05:07:35.3713791Z 
+2026-01-21T05:07:35.3713997Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3714905Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3715978Z       # ./spec/models/idol_check_job_spec.rb:202:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3716864Z       # ./spec/models/idol_check_job_spec.rb:209:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3717402Z 
+2026-01-21T05:07:35.3717649Z   62) IdolCheckJob ステータス completedに変更できること
+2026-01-21T05:07:35.3718806Z       Failure/Error: let(:idol_check_job) { create(:idol_check_job) }
+2026-01-21T05:07:35.3719426Z 
+2026-01-21T05:07:35.3719659Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3720452Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3721434Z       # ./spec/models/idol_check_job_spec.rb:202:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3722347Z       # ./spec/models/idol_check_job_spec.rb:214:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3722871Z 
+2026-01-21T05:07:35.3723121Z   63) IdolCheckJob ステータス failedに変更できること
+2026-01-21T05:07:35.3723882Z       Failure/Error: let(:idol_check_job) { create(:idol_check_job) }
+2026-01-21T05:07:35.3724313Z 
+2026-01-21T05:07:35.3724669Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3725459Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3726413Z       # ./spec/models/idol_check_job_spec.rb:202:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3727293Z       # ./spec/models/idol_check_job_spec.rb:219:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3727814Z 
+2026-01-21T05:07:35.3728469Z   64) Users::Invitations POST /users/invitation 管理者としてログインしている場合 有効なパラメータの場合 管理者権限が付与しない場合 新規ユーザーに管理者権限を付与しない
+2026-01-21T05:07:35.3729313Z       Failure/Error: let(:admin_user) { create(:user, :admin) }
+2026-01-21T05:07:35.3729920Z 
+2026-01-21T05:07:35.3730125Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3730896Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3732020Z       # ./spec/requests/users/invitations_spec.rb:4:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3732994Z       # ./spec/requests/users/invitations_spec.rb:10:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3733563Z 
+2026-01-21T05:07:35.3734202Z   65) Users::Invitations POST /users/invitation 管理者としてログインしている場合 有効なパラメータの場合 管理者権限が付与される場合 新規ユーザーに管理者権限を付与する
+2026-01-21T05:07:35.3735189Z       Failure/Error: let(:admin_user) { create(:user, :admin) }
+2026-01-21T05:07:35.3735558Z 
+2026-01-21T05:07:35.3735751Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3736494Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3737457Z       # ./spec/requests/users/invitations_spec.rb:4:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3738376Z       # ./spec/requests/users/invitations_spec.rb:10:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3738954Z 
+2026-01-21T05:07:35.3739460Z   66) Users::Invitations POST /users/invitation 管理者としてログインしている場合 無効なパラメータの場合 新規ユーザーを作成しない
+2026-01-21T05:07:35.3740210Z       Failure/Error: let(:admin_user) { create(:user, :admin) }
+2026-01-21T05:07:35.3740560Z 
+2026-01-21T05:07:35.3740747Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3741436Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3742370Z       # ./spec/requests/users/invitations_spec.rb:4:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3743356Z       # ./spec/requests/users/invitations_spec.rb:10:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3743887Z 
+2026-01-21T05:07:35.3744840Z   67) Users::Invitations POST /users/invitation 管理者としてログインしている場合 無効なパラメータの場合 エラーと共に新規作成フォームを再表示する
+2026-01-21T05:07:35.3745726Z       Failure/Error: let(:admin_user) { create(:user, :admin) }
+2026-01-21T05:07:35.3746161Z 
+2026-01-21T05:07:35.3746394Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3747207Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3748248Z       # ./spec/requests/users/invitations_spec.rb:4:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3749278Z       # ./spec/requests/users/invitations_spec.rb:10:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3749882Z 
+2026-01-21T05:07:35.3750682Z   68) Users::Invitations POST /users/invitation 管理者としてログインしている場合 所属情報が提供されていない場合 所属選択も所属入力も提供されていない場合はバリデーションに失敗する
+2026-01-21T05:07:35.3751598Z       Failure/Error: let(:admin_user) { create(:user, :admin) }
+2026-01-21T05:07:35.3752014Z 
+2026-01-21T05:07:35.3752232Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3753053Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3754322Z       # ./spec/requests/users/invitations_spec.rb:4:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3755507Z       # ./spec/requests/users/invitations_spec.rb:10:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3756104Z 
+2026-01-21T05:07:35.3756636Z   69) Users::Invitations POST /users/invitation 管理者権限のないユーザーとしてログインしている場合 アクセスが拒否される
+2026-01-21T05:07:35.3757379Z       Failure/Error: let(:regular_user) { create(:user) }
+2026-01-21T05:07:35.3757752Z 
+2026-01-21T05:07:35.3757964Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3758758Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3759782Z       # ./spec/requests/users/invitations_spec.rb:5:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3760963Z       # ./spec/requests/users/invitations_spec.rb:97:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3766228Z 
+2026-01-21T05:07:35.3766537Z Finished in 3.92 seconds (files took 6.28 seconds to load)
+2026-01-21T05:07:35.3767130Z 90 examples, 69 failures, 1 pending
+2026-01-21T05:07:35.3767422Z 
+2026-01-21T05:07:35.3767557Z Failed examples:
+2026-01-21T05:07:35.3767750Z 
+2026-01-21T05:07:35.3768629Z rspec ./spec/controllers/idol_check_jobs_controller_spec.rb:12 # IdolCheckJobsController ログイン済みのの場合 GET #index ユーザー一覧を表示できる
+2026-01-21T05:07:35.3770518Z rspec ./spec/controllers/idol_check_jobs_controller_spec.rb:27 # IdolCheckJobsController ログイン済みのの場合 #create 正常なファイルがアップロードされた場合 新しいidol_check_jobを作成し、処理ジョブをエンキューする
+2026-01-21T05:07:35.3772487Z rspec ./spec/controllers/idol_check_jobs_controller_spec.rb:44 # IdolCheckJobsController ログイン済みのの場合 #create ファイルサイズが10MBを超える場合 バリデーションエラーになること
+2026-01-21T05:07:35.3774260Z rspec ./spec/controllers/idol_check_jobs_controller_spec.rb:58 # IdolCheckJobsController ログイン済みのの場合 #create エラーが発生した場合 エラーメッセージを表示する
+2026-01-21T05:07:35.3776180Z rspec ./spec/controllers/idol_check_jobs_controller_spec.rb:69 # IdolCheckJobsController ログイン済みのの場合 #create エラーが発生した場合 turbo_streamを返す
+2026-01-21T05:07:35.3777940Z rspec ./spec/controllers/users/registrations_controller_spec.rb:12 # Users::RegistrationsController GET #edit レスポンスにturbo_streamを含む
+2026-01-21T05:07:35.3779686Z rspec ./spec/controllers/users/registrations_controller_spec.rb:31 # Users::RegistrationsController PATCH #update 更新が成功した場合 ユーザー情報を更新する
+2026-01-21T05:07:35.3781509Z rspec ./spec/controllers/users/registrations_controller_spec.rb:36 # Users::RegistrationsController PATCH #update 更新が成功した場合 成功のフラッシュメッセージを設定する
+2026-01-21T05:07:35.3783354Z rspec ./spec/controllers/users/registrations_controller_spec.rb:41 # Users::RegistrationsController PATCH #update 更新が成功した場合 ステータスコード303を返す
+2026-01-21T05:07:35.3785512Z rspec ./spec/controllers/users/registrations_controller_spec.rb:46 # Users::RegistrationsController PATCH #update 更新が成功した場合 turbo_streamレスポンスを返す
+2026-01-21T05:07:35.3787428Z rspec ./spec/controllers/users/registrations_controller_spec.rb:63 # Users::RegistrationsController PATCH #update 更新が失敗した場合 ユーザー情報を更新しない
+2026-01-21T05:07:35.3789478Z rspec ./spec/controllers/users/registrations_controller_spec.rb:69 # Users::RegistrationsController PATCH #update 更新が失敗した場合 ステータスコード422を返す
+2026-01-21T05:07:35.3791406Z rspec ./spec/controllers/users/registrations_controller_spec.rb:74 # Users::RegistrationsController PATCH #update 更新が失敗した場合 turbo_streamレスポンスでモーダルを再表示する
+2026-01-21T05:07:35.3793202Z rspec ./spec/controllers/users_controller_spec.rb:13 # UsersController admin ロールを持つユーザーの場合 GET #index 「ユーザー名」が部分一致するユーザーを取得できる
+2026-01-21T05:07:35.3794970Z rspec ./spec/controllers/users_controller_spec.rb:20 # UsersController admin ロールを持つユーザーの場合 GET #index 「メールアドレス」が部分一致するユーザーを取得できる
+2026-01-21T05:07:35.3796574Z rspec ./spec/controllers/users_controller_spec.rb:27 # UsersController admin ロールを持つユーザーの場合 GET #index 「所属」が完全一致するユーザーを取得できる
+2026-01-21T05:07:35.3798508Z rspec ./spec/controllers/users_controller_spec.rb:34 # UsersController admin ロールを持つユーザーの場合 GET #index 「管理者」を選択した場合、管理者権限を持つユーザーのみが取得できる
+2026-01-21T05:07:35.3800211Z rspec ./spec/controllers/users_controller_spec.rb:40 # UsersController admin ロールを持つユーザーの場合 GET #index 「一般ユーザー」を選択した場合、一般ユーザー権限を持つユーザーのみが取得できる
+2026-01-21T05:07:35.3801909Z rspec ./spec/controllers/users_controller_spec.rb:46 # UsersController admin ロールを持つユーザーの場合 GET #index 「すべて」を選択した場合、すべてのユーザーが取得できる
+2026-01-21T05:07:35.3803531Z rspec ./spec/controllers/users_controller_spec.rb:52 # UsersController admin ロールを持つユーザーの場合 GET #index 何も検索条件に入れない場合、すべてのユーザーが取得できる
+2026-01-21T05:07:35.3805361Z rspec ./spec/controllers/users_controller_spec.rb:62 # UsersController admin ロールを持つユーザーの場合 GET #edit ユーザー編集モーダルを表示できる
+2026-01-21T05:07:35.3807212Z rspec ./spec/controllers/users_controller_spec.rb:74 # UsersController admin ロールを持つユーザーの場合 PATCH #update ユーザー情報を変更する、かつ管理者権限を付与する場合 ユーザー情報の変更、かつ管理者権限を付与してturboストリームでレスポンスを返す
+2026-01-21T05:07:35.3809154Z rspec ./spec/controllers/users_controller_spec.rb:89 # UsersController admin ロールを持つユーザーの場合 PATCH #update ユーザー情報を変更する、かつ管理者権限を削除する場合 ユーザー情報の変更、かつ管理者権限を削除してturboストリームでレスポンスを返す
+2026-01-21T05:07:35.3811104Z rspec ./spec/controllers/users_controller_spec.rb:108 # UsersController admin ロールを持つユーザーの場合 DELETE #destroy 正常に削除できる場合 ユーザーを削除してturboストリームでレスポンスを返す
+2026-01-21T05:07:35.3813006Z rspec ./spec/controllers/users_controller_spec.rb:128 # UsersController admin ロールを持つユーザーの場合 DELETE #destroy 削除に失敗する場合 エラーメッセージを含むturboストリームを返す
+2026-01-21T05:07:35.3815031Z rspec ./spec/controllers/users_controller_spec.rb:143 # UsersController admin ロールを持つユーザーの場合 POST #reset_password パスワードリセットの案内メールを送信することができる
+2026-01-21T05:07:35.3816510Z rspec ./spec/controllers/users_controller_spec.rb:167 # UsersController 未ログインの場合 GET #edit ログインページにリダイレクトされる
+2026-01-21T05:07:35.3817803Z rspec ./spec/controllers/users_controller_spec.rb:176 # UsersController 未ログインの場合 PATCH #update ログインページにリダイレクトされる
+2026-01-21T05:07:35.3819122Z rspec ./spec/controllers/users_controller_spec.rb:185 # UsersController 未ログインの場合 DELETE #destroy ログインページにリダイレクトされる
+2026-01-21T05:07:35.3820492Z rspec ./spec/controllers/users_controller_spec.rb:204 # UsersController 一般ユーザー（非admin）の場合 GET #index アクセスが拒否される
+2026-01-21T05:07:35.3822150Z rspec ./spec/controllers/users_controller_spec.rb:209 # UsersController 一般ユーザー（非admin）の場合 GET #index 検索パラメータを指定してもアクセスが拒否される
+2026-01-21T05:07:35.3823664Z rspec ./spec/controllers/users_controller_spec.rb:219 # UsersController 一般ユーザー（非admin）の場合 GET #edit 他のユーザーの編集画面へのアクセス アクセスが拒否される
+2026-01-21T05:07:35.3825358Z rspec ./spec/controllers/users_controller_spec.rb:226 # UsersController 一般ユーザー（非admin）の場合 GET #edit 自分自身の編集画面へのアクセス アクセスが拒否される
+2026-01-21T05:07:35.3826834Z rspec ./spec/controllers/users_controller_spec.rb:237 # UsersController 一般ユーザー（非admin）の場合 PATCH #update 他のユーザーの更新 アクセスが拒否される
+2026-01-21T05:07:35.3828418Z rspec ./spec/controllers/users_controller_spec.rb:244 # UsersController 一般ユーザー（非admin）の場合 PATCH #update 自分自身の更新でadmin権限を付与しようとする場合 アクセスが拒否される
+2026-01-21T05:07:35.3830187Z rspec ./spec/controllers/users_controller_spec.rb:255 # UsersController 一般ユーザー（非admin）の場合 DELETE #destroy 他のユーザーの削除 アクセスが拒否される
+2026-01-21T05:07:35.3831682Z rspec ./spec/controllers/users_controller_spec.rb:265 # UsersController 一般ユーザー（非admin）の場合 DELETE #destroy 自分自身の削除 アクセスが拒否される
+2026-01-21T05:07:35.3833348Z rspec ./spec/models/idol_check_group_result_spec.rb:43 # IdolCheckGroupResult コールバック #calculate_members_differential 更新時にadd_memberとremove_memberを計算する
+2026-01-21T05:07:35.3835414Z rspec ./spec/models/idol_check_group_result_spec.rb:57 # IdolCheckGroupResult コールバック #calculate_members_differential fetched_membersがnilの場合は計算しない
+2026-01-21T05:07:35.3837196Z rspec ./spec/models/idol_check_group_result_spec.rb:63 # IdolCheckGroupResult コールバック #calculate_members_differential requested_membersがnilの場合は計算しない
+2026-01-21T05:07:35.3838874Z rspec ./spec/models/idol_check_group_result_spec.rb:83 # IdolCheckGroupResult execute! processing状態の新しいIdolCheckGroupResultを作成する
+2026-01-21T05:07:35.3840384Z rspec ./spec/models/idol_check_group_result_spec.rb:96 # IdolCheckGroupResult execute! 作成されたオブジェクトに対してexecuteを呼び出す
+2026-01-21T05:07:35.3841673Z rspec ./spec/models/idol_check_group_result_spec.rb:102 # IdolCheckGroupResult execute! データベースにレコードを保存する
+2026-01-21T05:07:35.3843174Z rspec ./spec/models/idol_check_group_result_spec.rb:150 # IdolCheckGroupResult#execute 実行が成功した場合 fetched_membersを更新しステータスをcompletedに変更する
+2026-01-21T05:07:35.3844929Z rspec ./spec/models/idol_check_group_result_spec.rb:164 # IdolCheckGroupResult#execute 実行が失敗した場合 ステータスをfailedに更新しエラーをログに記録する
+2026-01-21T05:07:35.3846358Z rspec ./spec/models/idol_check_group_result_spec.rb:185 # IdolCheckGroupResult#has_diff? add_memberが存在する場合trueを返す
+2026-01-21T05:07:35.3847719Z rspec ./spec/models/idol_check_group_result_spec.rb:190 # IdolCheckGroupResult#has_diff? remove_memberが存在する場合trueを返す
+2026-01-21T05:07:35.3849072Z rspec ./spec/models/idol_check_group_result_spec.rb:195 # IdolCheckGroupResult#has_diff? グループ名が変更されている場合trueを返す
+2026-01-21T05:07:35.3850397Z rspec ./spec/models/idol_check_group_result_spec.rb:200 # IdolCheckGroupResult#has_diff? 差分が存在しない場合falseを返す
+2026-01-21T05:07:35.3851705Z rspec ./spec/models/idol_check_job_spec.rb:31 # IdolCheckJob バリデーション ファイルサイズ制限 10MB以下のファイルの場合 バリデーションが通ること
+2026-01-21T05:07:35.3853284Z rspec ./spec/models/idol_check_job_spec.rb:42 # IdolCheckJob バリデーション ファイルサイズ制限 10MBを超えるファイルの場合 バリデーションエラーになること
+2026-01-21T05:07:35.3854700Z rspec ./spec/models/idol_check_job_spec.rb:57 # IdolCheckJob バリデーション ファイルサイズ制限 ファイルが添付されていない場合 ファイル存在のバリデーションエラーになること
+2026-01-21T05:07:35.3855957Z rspec ./spec/models/idol_check_job_spec.rb:79 # IdolCheckJob バリデーション ファイル拡張子制限 .xlsxファイルの場合 バリデーションが通ること
+2026-01-21T05:07:35.3857177Z rspec ./spec/models/idol_check_job_spec.rb:90 # IdolCheckJob バリデーション ファイル拡張子制限 .xlsx以外のファイルの場合 バリデーションエラーになること
+2026-01-21T05:07:35.3858397Z rspec ./spec/models/idol_check_job_spec.rb:105 # IdolCheckJob バリデーション ファイル拡張子制限 .txtファイルの場合 バリデーションエラーになること
+2026-01-21T05:07:35.3859693Z rspec ./spec/models/idol_check_job_spec.rb:125 # IdolCheckJob バリデーション Content-Type制限 正しいContent-Typeの場合 バリデーションが通ること
+2026-01-21T05:07:35.3861270Z rspec ./spec/models/idol_check_job_spec.rb:136 # IdolCheckJob バリデーション Content-Type制限 不正なContent-Typeの場合 バリデーションエラーになること
+2026-01-21T05:07:35.3862649Z rspec ./spec/models/idol_check_job_spec.rb:156 # IdolCheckJob バリデーション マジックバイト検証 正しいマジックバイトのXLSXファイルの場合 バリデーションが通ること
+2026-01-21T05:07:35.3863942Z rspec ./spec/models/idol_check_job_spec.rb:167 # IdolCheckJob バリデーション マジックバイト検証 不正なマジックバイトのファイルの場合 バリデーションエラーになること
+2026-01-21T05:07:35.3865220Z rspec ./spec/models/idol_check_job_spec.rb:204 # IdolCheckJob ステータス デフォルトでpendingであること
+2026-01-21T05:07:35.3866217Z rspec ./spec/models/idol_check_job_spec.rb:208 # IdolCheckJob ステータス processingに変更できること
+2026-01-21T05:07:35.3867203Z rspec ./spec/models/idol_check_job_spec.rb:213 # IdolCheckJob ステータス completedに変更できること
+2026-01-21T05:07:35.3868182Z rspec ./spec/models/idol_check_job_spec.rb:218 # IdolCheckJob ステータス failedに変更できること
+2026-01-21T05:07:35.3869652Z rspec ./spec/requests/users/invitations_spec.rb:15 # Users::Invitations POST /users/invitation 管理者としてログインしている場合 有効なパラメータの場合 管理者権限が付与しない場合 新規ユーザーに管理者権限を付与しない
+2026-01-21T05:07:35.3871512Z rspec ./spec/requests/users/invitations_spec.rb:34 # Users::Invitations POST /users/invitation 管理者としてログインしている場合 有効なパラメータの場合 管理者権限が付与される場合 新規ユーザーに管理者権限を付与する
+2026-01-21T05:07:35.3873244Z rspec ./spec/requests/users/invitations_spec.rb:50 # Users::Invitations POST /users/invitation 管理者としてログインしている場合 無効なパラメータの場合 新規ユーザーを作成しない
+2026-01-21T05:07:35.3875040Z rspec ./spec/requests/users/invitations_spec.rb:64 # Users::Invitations POST /users/invitation 管理者としてログインしている場合 無効なパラメータの場合 エラーと共に新規作成フォームを再表示する
+2026-01-21T05:07:35.3876858Z rspec ./spec/requests/users/invitations_spec.rb:79 # Users::Invitations POST /users/invitation 管理者としてログインしている場合 所属情報が提供されていない場合 所属選択も所属入力も提供されていない場合はバリデーションに失敗する
+2026-01-21T05:07:35.3878561Z rspec ./spec/requests/users/invitations_spec.rb:100 # Users::Invitations POST /users/invitation 管理者権限のないユーザーとしてログインしている場合 アクセスが拒否される
+2026-01-21T05:07:35.3879543Z 
+2026-01-21T05:07:35.4782919Z Stopped processing SimpleCov as a previous error not related to SimpleCov has been detected
+2026-01-21T05:07:35.4784180Z Coverage report generated for RSpec to /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager/coverage.
+2026-01-21T05:07:35.4787668Z Line Coverage: 49.01% (272 / 555)
+2026-01-21T05:07:35.5358181Z ##[error]Process completed with exit code 1.

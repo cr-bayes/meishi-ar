@@ -1,0 +1,21 @@
+﻿2026-01-21T10:17:30.1298026Z ##[group]Run bin/rubocop -f github
+2026-01-21T10:17:30.1298396Z [36;1mbin/rubocop -f github[0m
+2026-01-21T10:17:30.1336424Z shell: /usr/bin/bash -e {0}
+2026-01-21T10:17:30.1336687Z ##[endgroup]
+2026-01-21T10:17:31.3856983Z rubocop-rails extension supports plugin, specify `plugins: rubocop-rails` instead of `require: rubocop-rails` in /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager/.rubocop.yml.
+2026-01-21T10:17:31.3858904Z For more information, see https://docs.rubocop.org/rubocop/plugin_migration_guide.html.
+2026-01-21T10:17:31.7166116Z rubocop-rake extension supports plugin, specify `plugins: rubocop-rake` instead of `require: rubocop-rake` in /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager/.rubocop.yml.
+2026-01-21T10:17:31.7168186Z For more information, see https://docs.rubocop.org/rubocop/plugin_migration_guide.html.
+2026-01-21T10:17:31.7352847Z rubocop-rspec extension supports plugin, specify `plugins: rubocop-rspec` instead of `require: rubocop-rspec` in /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager/.rubocop.yml.
+2026-01-21T10:17:31.7355403Z For more information, see https://docs.rubocop.org/rubocop/plugin_migration_guide.html.
+2026-01-21T10:17:31.8498248Z rubocop-performance extension supports plugin, specify `plugins: rubocop-performance` instead of `require: rubocop-performance` in /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager/.rubocop.yml.
+2026-01-21T10:17:31.8501643Z For more information, see https://docs.rubocop.org/rubocop/plugin_migration_guide.html.
+2026-01-21T10:17:35.2705082Z 
+2026-01-21T10:17:35.2734023Z ##[error]Layout/SpaceInsideArrayLiteralBrackets: Use space inside array brackets.
+2026-01-21T10:17:35.2745691Z ##[error]Layout/SpaceInsideArrayLiteralBrackets: Use space inside array brackets.
+2026-01-21T10:17:35.2748392Z ##[error]Layout/SpaceInsideArrayLiteralBrackets: Use space inside array brackets.
+2026-01-21T10:17:35.2750841Z ##[error]Layout/SpaceInsideArrayLiteralBrackets: Use space inside array brackets.
+2026-01-21T10:17:35.2753524Z ##[error]Layout/SpaceInsideArrayLiteralBrackets: Use space inside array brackets.
+2026-01-21T10:17:35.2755941Z ##[error]Layout/SpaceInsideArrayLiteralBrackets: Use space inside array brackets.
+2026-01-21T10:17:35.2758208Z ##[error]Layout/TrailingEmptyLines: Trailing blank line missing.
+2026-01-21T10:17:35.2837091Z ##[error]Process completed with exit code 1.

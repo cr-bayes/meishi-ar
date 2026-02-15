@@ -1,0 +1,13 @@
+﻿2026-01-21T05:06:24.7127996Z ##[group]Run bin/rubocop -f github
+2026-01-21T05:06:24.7128382Z [36;1mbin/rubocop -f github[0m
+2026-01-21T05:06:24.7166898Z shell: /usr/bin/bash -e {0}
+2026-01-21T05:06:24.7167163Z ##[endgroup]
+2026-01-21T05:06:25.9497015Z rubocop-rails extension supports plugin, specify `plugins: rubocop-rails` instead of `require: rubocop-rails` in /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager/.rubocop.yml.
+2026-01-21T05:06:25.9499149Z For more information, see https://docs.rubocop.org/rubocop/plugin_migration_guide.html.
+2026-01-21T05:06:26.2856708Z rubocop-rake extension supports plugin, specify `plugins: rubocop-rake` instead of `require: rubocop-rake` in /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager/.rubocop.yml.
+2026-01-21T05:06:26.2859905Z For more information, see https://docs.rubocop.org/rubocop/plugin_migration_guide.html.
+2026-01-21T05:06:26.3026907Z rubocop-rspec extension supports plugin, specify `plugins: rubocop-rspec` instead of `require: rubocop-rspec` in /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager/.rubocop.yml.
+2026-01-21T05:06:26.3029486Z For more information, see https://docs.rubocop.org/rubocop/plugin_migration_guide.html.
+2026-01-21T05:06:26.4190172Z rubocop-performance extension supports plugin, specify `plugins: rubocop-performance` instead of `require: rubocop-performance` in /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager/.rubocop.yml.
+2026-01-21T05:06:26.4192743Z For more information, see https://docs.rubocop.org/rubocop/plugin_migration_guide.html.
+2026-01-21T05:06:29.4660620Z 

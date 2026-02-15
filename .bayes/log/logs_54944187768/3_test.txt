@@ -1,0 +1,2288 @@
+﻿2026-01-21T05:06:17.8174770Z Current runner version: '2.331.0'
+2026-01-21T05:06:17.8201008Z ##[group]Runner Image Provisioner
+2026-01-21T05:06:17.8202037Z Hosted Compute Agent
+2026-01-21T05:06:17.8202855Z Version: 20251211.462
+2026-01-21T05:06:17.8203991Z Commit: 6cbad8c2bb55d58165063d031ccabf57e2d2db61
+2026-01-21T05:06:17.8205537Z Build Date: 2025-12-11T16:28:49Z
+2026-01-21T05:06:17.8206648Z Worker ID: {9c772043-5e18-41b1-9a52-b791bbbb11e9}
+2026-01-21T05:06:17.8208022Z ##[endgroup]
+2026-01-21T05:06:17.8209035Z ##[group]Operating System
+2026-01-21T05:06:17.8210032Z Ubuntu
+2026-01-21T05:06:17.8211008Z 24.04.3
+2026-01-21T05:06:17.8211829Z LTS
+2026-01-21T05:06:17.8212682Z ##[endgroup]
+2026-01-21T05:06:17.8213823Z ##[group]Runner Image
+2026-01-21T05:06:17.8215104Z Image: ubuntu-24.04
+2026-01-21T05:06:17.8216079Z Version: 20260111.209.1
+2026-01-21T05:06:17.8218081Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20260111.209/images/ubuntu/Ubuntu2404-Readme.md
+2026-01-21T05:06:17.8220806Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20260111.209
+2026-01-21T05:06:17.8222792Z ##[endgroup]
+2026-01-21T05:06:17.8227645Z ##[group]GITHUB_TOKEN Permissions
+2026-01-21T05:06:17.8231154Z Actions: write
+2026-01-21T05:06:17.8232093Z ArtifactMetadata: write
+2026-01-21T05:06:17.8233113Z Attestations: write
+2026-01-21T05:06:17.8234139Z Checks: write
+2026-01-21T05:06:17.8235267Z Contents: write
+2026-01-21T05:06:17.8236172Z Deployments: write
+2026-01-21T05:06:17.8237263Z Discussions: write
+2026-01-21T05:06:17.8238330Z Issues: write
+2026-01-21T05:06:17.8239192Z Metadata: read
+2026-01-21T05:06:17.8240295Z Models: read
+2026-01-21T05:06:17.8241292Z Packages: write
+2026-01-21T05:06:17.8242207Z Pages: write
+2026-01-21T05:06:17.8243311Z PullRequests: write
+2026-01-21T05:06:17.8244849Z RepositoryProjects: write
+2026-01-21T05:06:17.8245893Z SecurityEvents: write
+2026-01-21T05:06:17.8247049Z Statuses: write
+2026-01-21T05:06:17.8248014Z ##[endgroup]
+2026-01-21T05:06:17.8250814Z Secret source: Actions
+2026-01-21T05:06:17.8252493Z Prepare workflow directory
+2026-01-21T05:06:17.8781264Z Prepare all required actions
+2026-01-21T05:06:17.8836020Z Getting action download info
+2026-01-21T05:06:18.3488964Z Download action repository 'actions/checkout@v4' (SHA:34e114876b0b11c390a56381ad16ebd13914f8d5)
+2026-01-21T05:06:18.4677101Z Download action repository 'ruby/setup-ruby@v1' (SHA:e69dcf3ded5967f30d7ef595704928d91cdae930)
+2026-01-21T05:06:18.9366176Z Download action repository 'joshmfrankel/simplecov-check-action@main' (SHA:0743d75f9c88262f651e1ec402bbd3d586f6e7ac)
+2026-01-21T05:06:19.3632120Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-01-21T05:06:19.5991250Z Complete job name: test
+2026-01-21T05:06:19.6469507Z ##[group]Build container for action use: '/home/runner/work/_actions/joshmfrankel/simplecov-check-action/main/Dockerfile'.
+2026-01-21T05:06:19.6482870Z ##[command]/usr/bin/docker build -t 647742:64429221145d4990b153ed776e709208 -f "/home/runner/work/_actions/joshmfrankel/simplecov-check-action/main/Dockerfile" "/home/runner/work/_actions/joshmfrankel/simplecov-check-action/main"
+2026-01-21T05:06:20.2133689Z #0 building with "default" instance using docker driver
+2026-01-21T05:06:20.2134959Z 
+2026-01-21T05:06:20.2135521Z #1 [internal] load build definition from Dockerfile
+2026-01-21T05:06:20.2136495Z #1 transferring dockerfile: 119B done
+2026-01-21T05:06:20.2137347Z #1 DONE 0.0s
+2026-01-21T05:06:20.2137692Z 
+2026-01-21T05:06:20.2138196Z #2 [auth] library/ruby:pull token for registry-1.docker.io
+2026-01-21T05:06:20.3626741Z #2 DONE 0.0s
+2026-01-21T05:06:20.3633032Z 
+2026-01-21T05:06:20.3633861Z #3 [internal] load metadata for docker.io/library/ruby:3.1.0-alpine
+2026-01-21T05:06:20.8006656Z #3 DONE 0.7s
+2026-01-21T05:06:20.9351047Z 
+2026-01-21T05:06:20.9353119Z #4 [internal] load .dockerignore
+2026-01-21T05:06:20.9354887Z #4 transferring context: 2B done
+2026-01-21T05:06:20.9356234Z #4 DONE 0.0s
+2026-01-21T05:06:20.9356827Z 
+2026-01-21T05:06:20.9357349Z #5 [internal] load build context
+2026-01-21T05:06:20.9359267Z #5 transferring context: 11.22kB done
+2026-01-21T05:06:20.9360620Z #5 DONE 0.0s
+2026-01-21T05:06:20.9361269Z 
+2026-01-21T05:06:20.9362854Z #6 [1/2] FROM docker.io/library/ruby:3.1.0-alpine@sha256:0602d61c893480f4cd05c1941459e371e2d30ff82203fd3dabaaf2358f301894
+2026-01-21T05:06:20.9365868Z #6 resolve docker.io/library/ruby:3.1.0-alpine@sha256:0602d61c893480f4cd05c1941459e371e2d30ff82203fd3dabaaf2358f301894 done
+2026-01-21T05:06:20.9368285Z #6 sha256:59bf1c3509f33515622619af21ed55bbe26d24913cedbca106468a5fb37a50c3 0B / 2.82MB 0.1s
+2026-01-21T05:06:20.9370457Z #6 sha256:ecfdfc99c764bed7ef3f6377b64d99601e47cc4087154ed69e70fa5b8cc8fa92 0B / 3.69MB 0.1s
+2026-01-21T05:06:20.9372699Z #6 sha256:dfcec1f1cb7c30b5406814a3edc744a6a23fb0c8c6f304e2a2ca9521daa1da01 0B / 223B 0.1s
+2026-01-21T05:06:20.9375330Z #6 sha256:0602d61c893480f4cd05c1941459e371e2d30ff82203fd3dabaaf2358f301894 1.65kB / 1.65kB done
+2026-01-21T05:06:20.9377972Z #6 sha256:e721ce0434fad05e191d2afd13007bb1a3b6a44e46c8e2472bbdc36c123eda4e 1.36kB / 1.36kB done
+2026-01-21T05:06:20.9380675Z #6 sha256:4d3623b2d344961bbca718e985b81bc5ddad455bb331748835318a965bf1dfa5 6.10kB / 6.10kB done
+2026-01-21T05:06:21.1362075Z #6 sha256:59bf1c3509f33515622619af21ed55bbe26d24913cedbca106468a5fb37a50c3 2.82MB / 2.82MB 0.3s
+2026-01-21T05:06:21.1379667Z #6 sha256:ecfdfc99c764bed7ef3f6377b64d99601e47cc4087154ed69e70fa5b8cc8fa92 3.69MB / 3.69MB 0.3s
+2026-01-21T05:06:21.1391701Z #6 sha256:dfcec1f1cb7c30b5406814a3edc744a6a23fb0c8c6f304e2a2ca9521daa1da01 223B / 223B 0.2s done
+2026-01-21T05:06:21.1410400Z #6 sha256:691c1f50e01403588d8b8f755f9ab1bf69de2c575a3ab75d99eecb114667a784 5.24MB / 30.55MB 0.3s
+2026-01-21T05:06:21.2431962Z #6 sha256:59bf1c3509f33515622619af21ed55bbe26d24913cedbca106468a5fb37a50c3 2.82MB / 2.82MB 0.3s done
+2026-01-21T05:06:21.2437266Z #6 sha256:ecfdfc99c764bed7ef3f6377b64d99601e47cc4087154ed69e70fa5b8cc8fa92 3.69MB / 3.69MB 0.3s done
+2026-01-21T05:06:21.2442028Z #6 sha256:691c1f50e01403588d8b8f755f9ab1bf69de2c575a3ab75d99eecb114667a784 18.87MB / 30.55MB 0.4s
+2026-01-21T05:06:21.2446574Z #6 extracting sha256:59bf1c3509f33515622619af21ed55bbe26d24913cedbca106468a5fb37a50c3 0.1s
+2026-01-21T05:06:21.2450918Z #6 sha256:08ed73db5271f34a96de6ddd3c590904e9d4f64f33c0212c5bf03e53cbf9d5e2 172B / 172B 0.4s done
+2026-01-21T05:06:21.3637791Z #6 sha256:691c1f50e01403588d8b8f755f9ab1bf69de2c575a3ab75d99eecb114667a784 30.55MB / 30.55MB 0.5s done
+2026-01-21T05:06:21.3642416Z #6 extracting sha256:59bf1c3509f33515622619af21ed55bbe26d24913cedbca106468a5fb37a50c3 0.2s done
+2026-01-21T05:06:21.3648250Z #6 extracting sha256:ecfdfc99c764bed7ef3f6377b64d99601e47cc4087154ed69e70fa5b8cc8fa92
+2026-01-21T05:06:21.9677708Z #6 extracting sha256:ecfdfc99c764bed7ef3f6377b64d99601e47cc4087154ed69e70fa5b8cc8fa92 0.5s done
+2026-01-21T05:06:23.5414108Z #6 extracting sha256:dfcec1f1cb7c30b5406814a3edc744a6a23fb0c8c6f304e2a2ca9521daa1da01
+2026-01-21T05:06:23.7000937Z #6 extracting sha256:dfcec1f1cb7c30b5406814a3edc744a6a23fb0c8c6f304e2a2ca9521daa1da01 done
+2026-01-21T05:06:23.7002311Z #6 extracting sha256:691c1f50e01403588d8b8f755f9ab1bf69de2c575a3ab75d99eecb114667a784 0.1s
+2026-01-21T05:06:24.5701403Z #6 extracting sha256:691c1f50e01403588d8b8f755f9ab1bf69de2c575a3ab75d99eecb114667a784 0.8s done
+2026-01-21T05:06:24.5828971Z #6 extracting sha256:08ed73db5271f34a96de6ddd3c590904e9d4f64f33c0212c5bf03e53cbf9d5e2
+2026-01-21T05:06:24.8014514Z #6 extracting sha256:08ed73db5271f34a96de6ddd3c590904e9d4f64f33c0212c5bf03e53cbf9d5e2 done
+2026-01-21T05:06:24.8019975Z #6 DONE 3.8s
+2026-01-21T05:06:24.8023885Z 
+2026-01-21T05:06:24.8042207Z #7 [2/2] COPY lib /action/lib
+2026-01-21T05:06:24.8043393Z #7 DONE 0.0s
+2026-01-21T05:06:24.8043719Z 
+2026-01-21T05:06:24.8043876Z #8 exporting to image
+2026-01-21T05:06:24.8044268Z #8 exporting layers
+2026-01-21T05:06:25.0050384Z #8 exporting layers 0.4s done
+2026-01-21T05:06:25.0272669Z #8 writing image sha256:b33fb548f3cb1a9d9040658e0d226fd4b2e337b6b836f90bcd9f2d3bf2a4d2be done
+2026-01-21T05:06:25.0273821Z #8 naming to docker.io/library/647742:64429221145d4990b153ed776e709208 done
+2026-01-21T05:06:25.0279067Z #8 DONE 0.4s
+2026-01-21T05:06:25.0338649Z ##[endgroup]
+2026-01-21T05:06:25.0400644Z ##[group]Checking docker version
+2026-01-21T05:06:25.0412641Z ##[command]/usr/bin/docker version --format '{{.Server.APIVersion}}'
+2026-01-21T05:06:25.0594096Z '1.48'
+2026-01-21T05:06:25.0614582Z Docker daemon API version: '1.48'
+2026-01-21T05:06:25.0615078Z ##[command]/usr/bin/docker version --format '{{.Client.APIVersion}}'
+2026-01-21T05:06:25.0781760Z '1.48'
+2026-01-21T05:06:25.0797140Z Docker client API version: '1.48'
+2026-01-21T05:06:25.0802564Z ##[endgroup]
+2026-01-21T05:06:25.0805480Z ##[group]Clean up resources from previous jobs
+2026-01-21T05:06:25.0810523Z ##[command]/usr/bin/docker ps --all --quiet --no-trunc --filter "label=647742"
+2026-01-21T05:06:25.0966669Z ##[command]/usr/bin/docker network prune --force --filter "label=647742"
+2026-01-21T05:06:25.1099313Z ##[endgroup]
+2026-01-21T05:06:25.1099601Z ##[group]Create local container network
+2026-01-21T05:06:25.1109177Z ##[command]/usr/bin/docker network create --label 647742 github_network_fbf6979263da4a31b1752bf21caab7ee
+2026-01-21T05:06:25.1706944Z 89b6bd941fa89bcd6acf09cd8fae50f253f8f48ed1539cfbf1182fd1884f4d54
+2026-01-21T05:06:25.1725691Z ##[endgroup]
+2026-01-21T05:06:25.1758279Z ##[group]Starting postgres service container
+2026-01-21T05:06:25.1803238Z ##[command]/usr/bin/docker pull postgres
+2026-01-21T05:06:25.1912456Z Using default tag: latest
+2026-01-21T05:06:25.8278043Z latest: Pulling from library/postgres
+2026-01-21T05:06:25.9945090Z 119d43eec815: Pulling fs layer
+2026-01-21T05:06:25.9945786Z e086e98b1962: Pulling fs layer
+2026-01-21T05:06:25.9946588Z d3b2038f0307: Pulling fs layer
+2026-01-21T05:06:25.9947146Z ade980a94d87: Pulling fs layer
+2026-01-21T05:06:25.9947856Z dcc21a450f56: Pulling fs layer
+2026-01-21T05:06:25.9948613Z 617e7a31540f: Pulling fs layer
+2026-01-21T05:06:25.9949379Z 7029853d8f47: Pulling fs layer
+2026-01-21T05:06:25.9950327Z 05c02d5e0a60: Pulling fs layer
+2026-01-21T05:06:25.9951033Z 2cb1625cf212: Pulling fs layer
+2026-01-21T05:06:25.9951912Z 97457a8dcb7d: Pulling fs layer
+2026-01-21T05:06:25.9952741Z b5e23963a3cd: Pulling fs layer
+2026-01-21T05:06:25.9953440Z c1bb9e333b95: Pulling fs layer
+2026-01-21T05:06:25.9954235Z fdfe2104fb23: Pulling fs layer
+2026-01-21T05:06:25.9955313Z 05c02d5e0a60: Waiting
+2026-01-21T05:06:25.9956150Z 2cb1625cf212: Waiting
+2026-01-21T05:06:25.9956923Z 97457a8dcb7d: Waiting
+2026-01-21T05:06:25.9957748Z b5e23963a3cd: Waiting
+2026-01-21T05:06:25.9958543Z c1bb9e333b95: Waiting
+2026-01-21T05:06:25.9959392Z fdfe2104fb23: Waiting
+2026-01-21T05:06:25.9960120Z dcc21a450f56: Waiting
+2026-01-21T05:06:25.9960933Z 617e7a31540f: Waiting
+2026-01-21T05:06:25.9961758Z 7029853d8f47: Waiting
+2026-01-21T05:06:25.9962579Z ade980a94d87: Waiting
+2026-01-21T05:06:26.1986084Z e086e98b1962: Verifying Checksum
+2026-01-21T05:06:26.1986654Z e086e98b1962: Download complete
+2026-01-21T05:06:26.2842603Z d3b2038f0307: Verifying Checksum
+2026-01-21T05:06:26.2844844Z d3b2038f0307: Download complete
+2026-01-21T05:06:26.3391326Z 119d43eec815: Verifying Checksum
+2026-01-21T05:06:26.3396088Z 119d43eec815: Download complete
+2026-01-21T05:06:26.4126389Z ade980a94d87: Verifying Checksum
+2026-01-21T05:06:26.4126905Z ade980a94d87: Download complete
+2026-01-21T05:06:26.5850631Z dcc21a450f56: Verifying Checksum
+2026-01-21T05:06:26.5865342Z dcc21a450f56: Download complete
+2026-01-21T05:06:26.5903222Z 617e7a31540f: Verifying Checksum
+2026-01-21T05:06:26.5903993Z 617e7a31540f: Download complete
+2026-01-21T05:06:26.6101943Z 7029853d8f47: Verifying Checksum
+2026-01-21T05:06:26.6102432Z 7029853d8f47: Download complete
+2026-01-21T05:06:26.7735213Z 05c02d5e0a60: Verifying Checksum
+2026-01-21T05:06:26.7736274Z 05c02d5e0a60: Download complete
+2026-01-21T05:06:26.7877183Z 97457a8dcb7d: Verifying Checksum
+2026-01-21T05:06:26.7880326Z 97457a8dcb7d: Download complete
+2026-01-21T05:06:26.9723933Z c1bb9e333b95: Verifying Checksum
+2026-01-21T05:06:26.9729954Z c1bb9e333b95: Download complete
+2026-01-21T05:06:26.9986029Z b5e23963a3cd: Verifying Checksum
+2026-01-21T05:06:26.9990210Z b5e23963a3cd: Download complete
+2026-01-21T05:06:27.1696193Z fdfe2104fb23: Verifying Checksum
+2026-01-21T05:06:27.1697580Z fdfe2104fb23: Download complete
+2026-01-21T05:06:27.4048544Z 2cb1625cf212: Verifying Checksum
+2026-01-21T05:06:27.4052488Z 2cb1625cf212: Download complete
+2026-01-21T05:06:27.5819710Z 119d43eec815: Pull complete
+2026-01-21T05:06:28.4177975Z e086e98b1962: Pull complete
+2026-01-21T05:06:28.6340298Z d3b2038f0307: Pull complete
+2026-01-21T05:06:28.6937989Z ade980a94d87: Pull complete
+2026-01-21T05:06:29.0384227Z dcc21a450f56: Pull complete
+2026-01-21T05:06:29.1353409Z 617e7a31540f: Pull complete
+2026-01-21T05:06:29.1447904Z 7029853d8f47: Pull complete
+2026-01-21T05:06:29.1578920Z 05c02d5e0a60: Pull complete
+2026-01-21T05:06:33.4177428Z 2cb1625cf212: Pull complete
+2026-01-21T05:06:33.4381990Z 97457a8dcb7d: Pull complete
+2026-01-21T05:06:33.4531135Z b5e23963a3cd: Pull complete
+2026-01-21T05:06:33.4672757Z c1bb9e333b95: Pull complete
+2026-01-21T05:06:33.4828740Z fdfe2104fb23: Pull complete
+2026-01-21T05:06:33.4873784Z Digest: sha256:5773fe724c49c42a7a9ca70202e11e1dff21fb7235b335a73f39297d200b73a2
+2026-01-21T05:06:33.4886296Z Status: Downloaded newer image for postgres:latest
+2026-01-21T05:06:33.4898530Z docker.io/library/postgres:latest
+2026-01-21T05:06:33.4962099Z ##[command]/usr/bin/docker create --name 3df93edfcad14b558ea5a5632a81b606_postgres_29367e --label 647742 --network github_network_fbf6979263da4a31b1752bf21caab7ee --network-alias postgres -p 5432:5432 --health-cmd="pg_isready" --health-interval=10s --health-timeout=5s --health-retries=3 -e "POSTGRES_USER=postgres" -e "POSTGRES_PASSWORD=postgres" -e GITHUB_ACTIONS=true -e CI=true postgres
+2026-01-21T05:06:33.5230377Z c475bff74d0441e009d77d57a593a262d55e5f8569b725dd778d539e6c3a7ec0
+2026-01-21T05:06:33.5255589Z ##[command]/usr/bin/docker start c475bff74d0441e009d77d57a593a262d55e5f8569b725dd778d539e6c3a7ec0
+2026-01-21T05:06:33.7348483Z c475bff74d0441e009d77d57a593a262d55e5f8569b725dd778d539e6c3a7ec0
+2026-01-21T05:06:33.7365940Z ##[command]/usr/bin/docker ps --all --filter id=c475bff74d0441e009d77d57a593a262d55e5f8569b725dd778d539e6c3a7ec0 --filter status=running --no-trunc --format "{{.ID}} {{.Status}}"
+2026-01-21T05:06:33.7561523Z c475bff74d0441e009d77d57a593a262d55e5f8569b725dd778d539e6c3a7ec0 Up Less than a second (health: starting)
+2026-01-21T05:06:33.7600834Z ##[command]/usr/bin/docker port c475bff74d0441e009d77d57a593a262d55e5f8569b725dd778d539e6c3a7ec0
+2026-01-21T05:06:33.7796377Z 5432/tcp -> 0.0.0.0:5432
+2026-01-21T05:06:33.7810519Z 5432/tcp -> [::]:5432
+2026-01-21T05:06:33.7858553Z ##[endgroup]
+2026-01-21T05:06:33.7871275Z ##[group]Waiting for all services to be ready
+2026-01-21T05:06:33.7890270Z ##[command]/usr/bin/docker inspect --format="{{if .Config.Healthcheck}}{{print .State.Health.Status}}{{end}}" c475bff74d0441e009d77d57a593a262d55e5f8569b725dd778d539e6c3a7ec0
+2026-01-21T05:06:33.8113540Z starting
+2026-01-21T05:06:33.8152827Z postgres service is starting, waiting 2 seconds before checking again.
+2026-01-21T05:06:35.8143134Z ##[command]/usr/bin/docker inspect --format="{{if .Config.Healthcheck}}{{print .State.Health.Status}}{{end}}" c475bff74d0441e009d77d57a593a262d55e5f8569b725dd778d539e6c3a7ec0
+2026-01-21T05:06:35.8297900Z starting
+2026-01-21T05:06:35.8312315Z postgres service is starting, waiting 4 seconds before checking again.
+2026-01-21T05:06:39.8408204Z ##[command]/usr/bin/docker inspect --format="{{if .Config.Healthcheck}}{{print .State.Health.Status}}{{end}}" c475bff74d0441e009d77d57a593a262d55e5f8569b725dd778d539e6c3a7ec0
+2026-01-21T05:06:39.8548276Z starting
+2026-01-21T05:06:39.8563963Z postgres service is starting, waiting 8 seconds before checking again.
+2026-01-21T05:06:47.8655916Z ##[command]/usr/bin/docker inspect --format="{{if .Config.Healthcheck}}{{print .State.Health.Status}}{{end}}" c475bff74d0441e009d77d57a593a262d55e5f8569b725dd778d539e6c3a7ec0
+2026-01-21T05:06:47.8790874Z healthy
+2026-01-21T05:06:47.8809757Z postgres service is healthy.
+2026-01-21T05:06:47.8810763Z ##[endgroup]
+2026-01-21T05:06:47.8981263Z ##[group]Run sudo apt-get update && sudo apt-get install --no-install-recommends -y build-essential git libpq-dev node-gyp pkg-config python-is-python3 google-chrome-stable
+2026-01-21T05:06:47.8982545Z [36;1msudo apt-get update && sudo apt-get install --no-install-recommends -y build-essential git libpq-dev node-gyp pkg-config python-is-python3 google-chrome-stable[0m
+2026-01-21T05:06:47.9019105Z shell: /usr/bin/bash -e {0}
+2026-01-21T05:06:47.9019624Z ##[endgroup]
+2026-01-21T05:06:48.0228857Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+2026-01-21T05:06:48.1209108Z Hit:2 http://azure.archive.ubuntu.com/ubuntu noble InRelease
+2026-01-21T05:06:48.1238550Z Get:6 https://packages.microsoft.com/repos/azure-cli noble InRelease [3564 B]
+2026-01-21T05:06:48.1246580Z Get:7 https://packages.microsoft.com/ubuntu/24.04/prod noble InRelease [3600 B]
+2026-01-21T05:06:48.1277326Z Get:3 http://azure.archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+2026-01-21T05:06:48.1495513Z Get:4 http://azure.archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+2026-01-21T05:06:48.1496715Z Get:5 http://azure.archive.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+2026-01-21T05:06:48.2862798Z Get:8 https://packages.microsoft.com/repos/azure-cli noble/main amd64 Packages [1948 B]
+2026-01-21T05:06:48.3510179Z Get:9 https://packages.microsoft.com/ubuntu/24.04/prod noble/main amd64 Packages [81.0 kB]
+2026-01-21T05:06:48.3567663Z Get:10 https://packages.microsoft.com/ubuntu/24.04/prod noble/main armhf Packages [11.4 kB]
+2026-01-21T05:06:48.3612607Z Get:11 https://packages.microsoft.com/ubuntu/24.04/prod noble/main arm64 Packages [62.5 kB]
+2026-01-21T05:06:48.4227452Z Get:12 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1697 kB]
+2026-01-21T05:06:48.4433922Z Get:13 http://azure.archive.ubuntu.com/ubuntu noble-updates/main Translation-en [314 kB]
+2026-01-21T05:06:48.4557998Z Get:14 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 Components [175 kB]
+2026-01-21T05:06:48.4611892Z Get:15 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 c-n-f Metadata [16.0 kB]
+2026-01-21T05:06:48.4617324Z Get:16 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [1519 kB]
+2026-01-21T05:06:48.4922316Z Get:17 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe Translation-en [310 kB]
+2026-01-21T05:06:48.4956163Z Get:18 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 Components [386 kB]
+2026-01-21T05:06:48.4970995Z Get:19 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 c-n-f Metadata [31.6 kB]
+2026-01-21T05:06:48.5027322Z Get:20 http://azure.archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2426 kB]
+2026-01-21T05:06:48.5272088Z Get:21 http://azure.archive.ubuntu.com/ubuntu noble-updates/restricted Translation-en [554 kB]
+2026-01-21T05:06:48.5843095Z Get:22 http://azure.archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Components [212 B]
+2026-01-21T05:06:48.5870372Z Get:23 http://azure.archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [30.4 kB]
+2026-01-21T05:06:48.5885721Z Get:24 http://azure.archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Components [940 B]
+2026-01-21T05:06:48.5931068Z Get:25 http://azure.archive.ubuntu.com/ubuntu noble-backports/main amd64 Components [7284 B]
+2026-01-21T05:06:48.5933544Z Get:26 http://azure.archive.ubuntu.com/ubuntu noble-backports/universe amd64 Components [10.5 kB]
+2026-01-21T05:06:48.5939334Z Get:27 http://azure.archive.ubuntu.com/ubuntu noble-backports/restricted amd64 Components [216 B]
+2026-01-21T05:06:48.5968580Z Get:28 http://azure.archive.ubuntu.com/ubuntu noble-backports/multiverse amd64 Components [212 B]
+2026-01-21T05:06:48.6303414Z Get:29 http://azure.archive.ubuntu.com/ubuntu noble-security/main amd64 Packages [1408 kB]
+2026-01-21T05:06:48.6423879Z Get:30 http://azure.archive.ubuntu.com/ubuntu noble-security/main Translation-en [229 kB]
+2026-01-21T05:06:48.6458856Z Get:31 http://azure.archive.ubuntu.com/ubuntu noble-security/main amd64 Components [21.5 kB]
+2026-01-21T05:06:48.6468373Z Get:32 http://azure.archive.ubuntu.com/ubuntu noble-security/main amd64 c-n-f Metadata [9772 B]
+2026-01-21T05:06:48.6477199Z Get:33 http://azure.archive.ubuntu.com/ubuntu noble-security/universe amd64 Packages [924 kB]
+2026-01-21T05:06:48.6543336Z Get:34 http://azure.archive.ubuntu.com/ubuntu noble-security/universe Translation-en [209 kB]
+2026-01-21T05:06:48.6575065Z Get:35 http://azure.archive.ubuntu.com/ubuntu noble-security/universe amd64 Components [74.2 kB]
+2026-01-21T05:06:48.7035310Z Get:36 http://azure.archive.ubuntu.com/ubuntu noble-security/universe amd64 c-n-f Metadata [19.7 kB]
+2026-01-21T05:06:48.7049178Z Get:37 http://azure.archive.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [2302 kB]
+2026-01-21T05:06:48.7202354Z Get:38 http://azure.archive.ubuntu.com/ubuntu noble-security/restricted Translation-en [527 kB]
+2026-01-21T05:06:48.7256588Z Get:39 http://azure.archive.ubuntu.com/ubuntu noble-security/restricted amd64 Components [208 B]
+2026-01-21T05:06:48.7272344Z Get:40 http://azure.archive.ubuntu.com/ubuntu noble-security/multiverse amd64 Components [208 B]
+2026-01-21T05:06:57.9879141Z Fetched 13.7 MB in 2s (7006 kB/s)
+2026-01-21T05:06:58.8357726Z Reading package lists...
+2026-01-21T05:06:58.8706975Z Reading package lists...
+2026-01-21T05:06:59.1041473Z Building dependency tree...
+2026-01-21T05:06:59.1047689Z Reading state information...
+2026-01-21T05:06:59.3063681Z git is already the newest version (1:2.52.0-0ppa1~ubuntu24.04.3).
+2026-01-21T05:06:59.3068504Z git set to manually installed.
+2026-01-21T05:06:59.3069799Z libpq-dev is already the newest version (18.1-1.pgdg24.04+2).
+2026-01-21T05:06:59.3071795Z pkg-config is already the newest version (1.8.1-2build1).
+2026-01-21T05:06:59.3072459Z python-is-python3 is already the newest version (3.11.4-1).
+2026-01-21T05:06:59.3073175Z google-chrome-stable is already the newest version (143.0.7499.192-1).
+2026-01-21T05:06:59.3073985Z The following additional packages will be installed:
+2026-01-21T05:06:59.3074968Z   gyp libjs-inherits libnode-dev libnode109 libuv1-dev node-abbrev node-acorn
+2026-01-21T05:06:59.3075828Z   node-agent-base node-ansi-regex node-ansi-styles node-aproba
+2026-01-21T05:06:59.3076640Z   node-are-we-there-yet node-balanced-match node-brace-expansion node-busboy
+2026-01-21T05:06:59.3077424Z   node-chownr node-cjs-module-lexer node-clone node-color-convert
+2026-01-21T05:06:59.3078144Z   node-color-name node-console-control-strings node-core-util-is
+2026-01-21T05:06:59.3078876Z   node-data-uri-to-buffer node-debug node-defaults node-delegates
+2026-01-21T05:06:59.3079557Z   node-encoding node-fancy-log node-fetch node-fs.realpath node-gauge
+2026-01-21T05:06:59.3080294Z   node-glob node-graceful-fs node-has-unicode node-https-proxy-agent
+2026-01-21T05:06:59.3081043Z   node-iconv-lite node-inflight node-inherits node-isarray node-isexe
+2026-01-21T05:06:59.3081824Z   node-jsonparse node-lru-cache node-minimatch node-minipass node-mkdirp
+2026-01-21T05:06:59.3082707Z   node-ms node-nopt node-npmlog node-once node-osenv node-process-nextick-args
+2026-01-21T05:06:59.3083513Z   node-readable-stream node-rimraf node-safe-buffer node-semver
+2026-01-21T05:06:59.3084308Z   node-set-blocking node-signal-exit node-slice-ansi node-string-decoder
+2026-01-21T05:06:59.3085389Z   node-string-width node-strip-ansi node-tar node-time-stamp node-undici
+2026-01-21T05:06:59.3086268Z   node-util-deprecate node-wcwidth.js node-which node-wide-align node-wrappy
+2026-01-21T05:06:59.3086998Z   node-xtend node-yallist nodejs
+2026-01-21T05:06:59.3105166Z Suggested packages:
+2026-01-21T05:06:59.3105891Z   npm
+2026-01-21T05:06:59.3106853Z Recommended packages:
+2026-01-21T05:06:59.3107442Z   nodejs-doc
+2026-01-21T05:06:59.3512639Z The following NEW packages will be installed:
+2026-01-21T05:06:59.3524898Z   build-essential gyp libjs-inherits libnode-dev libnode109 libuv1-dev
+2026-01-21T05:06:59.3527689Z   node-abbrev node-acorn node-agent-base node-ansi-regex node-ansi-styles
+2026-01-21T05:06:59.3531566Z   node-aproba node-are-we-there-yet node-balanced-match node-brace-expansion
+2026-01-21T05:06:59.3532413Z   node-busboy node-chownr node-cjs-module-lexer node-clone node-color-convert
+2026-01-21T05:06:59.3533204Z   node-color-name node-console-control-strings node-core-util-is
+2026-01-21T05:06:59.3533882Z   node-data-uri-to-buffer node-debug node-defaults node-delegates
+2026-01-21T05:06:59.3534742Z   node-encoding node-fancy-log node-fetch node-fs.realpath node-gauge
+2026-01-21T05:06:59.3535562Z   node-glob node-graceful-fs node-gyp node-has-unicode node-https-proxy-agent
+2026-01-21T05:06:59.3536403Z   node-iconv-lite node-inflight node-inherits node-isarray node-isexe
+2026-01-21T05:06:59.3537183Z   node-jsonparse node-lru-cache node-minimatch node-minipass node-mkdirp
+2026-01-21T05:06:59.3538010Z   node-ms node-nopt node-npmlog node-once node-osenv node-process-nextick-args
+2026-01-21T05:06:59.3538819Z   node-readable-stream node-rimraf node-safe-buffer node-semver
+2026-01-21T05:06:59.3539595Z   node-set-blocking node-signal-exit node-slice-ansi node-string-decoder
+2026-01-21T05:06:59.3540453Z   node-string-width node-strip-ansi node-tar node-time-stamp node-undici
+2026-01-21T05:06:59.3541352Z   node-util-deprecate node-wcwidth.js node-which node-wide-align node-wrappy
+2026-01-21T05:06:59.3542027Z   node-xtend node-yallist nodejs
+2026-01-21T05:06:59.3748367Z 0 upgraded, 74 newly installed, 0 to remove and 116 not upgraded.
+2026-01-21T05:06:59.3752965Z Need to get 14.9 MB of archives.
+2026-01-21T05:06:59.3753564Z After this operation, 72.0 MB of additional disk space will be used.
+2026-01-21T05:06:59.3755754Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+2026-01-21T05:06:59.6334961Z Get:2 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 build-essential amd64 12.10ubuntu1 [4928 B]
+2026-01-21T05:06:59.6644993Z Get:3 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 gyp all 0.1+20220404git9ecf45e-2 [238 kB]
+2026-01-21T05:06:59.6976144Z Get:4 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libuv1-dev amd64 1.48.0-1.1build1 [136 kB]
+2026-01-21T05:06:59.7280697Z Get:5 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-xtend all 4.0.2-3 [3902 B]
+2026-01-21T05:06:59.7569366Z Get:6 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 nodejs amd64 18.19.1+dfsg-6ubuntu5 [306 kB]
+2026-01-21T05:06:59.7889711Z Get:7 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-acorn all 8.8.1+ds+~cs25.17.7-2 [115 kB]
+2026-01-21T05:06:59.8196032Z Get:8 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-cjs-module-lexer all 1.2.3+dfsg-1 [32.1 kB]
+2026-01-21T05:06:59.8490028Z Get:9 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-busboy all 1.6.0+~cs2.6.0-2 [17.3 kB]
+2026-01-21T05:06:59.8782966Z Get:10 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-undici all 5.26.3+dfsg1+~cs23.10.12-2 [325 kB]
+2026-01-21T05:06:59.9098856Z Get:11 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libnode109 amd64 18.19.1+dfsg-6ubuntu5 [11.6 MB]
+2026-01-21T05:07:00.0489800Z Get:12 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libnode-dev amd64 18.19.1+dfsg-6ubuntu5 [501 kB]
+2026-01-21T05:07:00.0850430Z Get:13 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-ms all 2.1.3+~cs0.7.31-3 [5738 B]
+2026-01-21T05:07:00.1144872Z Get:14 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-debug all 4.3.4+~cs4.1.7-1 [17.7 kB]
+2026-01-21T05:07:00.1439075Z Get:15 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-agent-base all 7.1.0~0~2023071921-5 [9738 B]
+2026-01-21T05:07:00.1734961Z Get:16 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-ansi-regex all 5.0.1-1 [4984 B]
+2026-01-21T05:07:00.2028530Z Get:17 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-aproba all 2.0.0-3 [5698 B]
+2026-01-21T05:07:00.2330875Z Get:18 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-delegates all 1.0.0-3 [4280 B]
+2026-01-21T05:07:00.2623983Z Get:19 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libjs-inherits all 2.0.4-6 [3412 B]
+2026-01-21T05:07:00.3372459Z Get:20 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-inherits all 2.0.4-6 [3004 B]
+2026-01-21T05:07:00.3668071Z Get:21 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-core-util-is all 1.0.3-1 [4066 B]
+2026-01-21T05:07:00.3965939Z Get:22 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-safe-buffer all 5.2.1+~cs2.1.2-3 [15.8 kB]
+2026-01-21T05:07:00.4264223Z Get:23 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-string-decoder all 1.3.0-6 [7044 B]
+2026-01-21T05:07:00.4566352Z Get:24 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-process-nextick-args all 2.0.1-3 [3804 B]
+2026-01-21T05:07:00.4865531Z Get:25 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-util-deprecate all 1.0.2-3 [4202 B]
+2026-01-21T05:07:00.5165948Z Get:26 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-isarray all 2.0.5-4 [4024 B]
+2026-01-21T05:07:00.5462910Z Get:27 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-readable-stream all 3.6.0+~cs3.0.0-4build1 [32.4 kB]
+2026-01-21T05:07:00.5759548Z Get:28 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-are-we-there-yet all 3.0.1+~1.1.0-1 [9066 B]
+2026-01-21T05:07:00.6069370Z Get:29 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-chownr all 2.0.0-2 [4446 B]
+2026-01-21T05:07:00.6362264Z Get:30 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-clone all 2.1.2+~2.1.2-1 [9340 B]
+2026-01-21T05:07:00.6655274Z Get:31 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-color-name all 1.1.4+~1.1.1-2 [6076 B]
+2026-01-21T05:07:00.6948109Z Get:32 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-color-convert all 2.0.1+~cs2.0.0-2 [12.8 kB]
+2026-01-21T05:07:00.7239814Z Get:33 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-console-control-strings all 1.1.0-3 [5616 B]
+2026-01-21T05:07:00.7533846Z Get:34 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-data-uri-to-buffer all 5.0.1~0~2023071921-5 [6848 B]
+2026-01-21T05:07:00.8625953Z Get:35 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-defaults all 1.0.4+~1.0.3-1 [4394 B]
+2026-01-21T05:07:00.8920123Z Get:36 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-time-stamp all 2.2.0-2 [6012 B]
+2026-01-21T05:07:00.9211610Z Get:37 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-fancy-log all 1.3.3+~cs1.3.1-2 [8102 B]
+2026-01-21T05:07:00.9951552Z Get:38 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-fetch all 3.3.2+~cs11.4.11-1 [559 kB]
+2026-01-21T05:07:01.0363150Z Get:39 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-fs.realpath all 1.0.0-3 [6176 B]
+2026-01-21T05:07:01.0664955Z Get:40 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-has-unicode all 2.0.1-5 [3962 B]
+2026-01-21T05:07:01.0958790Z Get:41 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-signal-exit all 4.1.0-6 [14.1 kB]
+2026-01-21T05:07:01.1254837Z Get:42 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-ansi-styles all 6.2.1-2 [8768 B]
+2026-01-21T05:07:01.1551340Z Get:43 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-slice-ansi all 5.0.0+~cs9.0.0-5 [9044 B]
+2026-01-21T05:07:01.1856799Z Get:44 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-strip-ansi all 6.0.1-2 [4128 B]
+2026-01-21T05:07:01.2160203Z Get:45 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-wcwidth.js all 1.0.2-2 [7204 B]
+2026-01-21T05:07:01.2453817Z Get:46 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-string-width all 4.2.3+~cs13.2.3-1 [11.4 kB]
+2026-01-21T05:07:01.2792651Z Get:47 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-wide-align all 1.1.3-4 [4228 B]
+2026-01-21T05:07:01.3099946Z Get:48 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-gauge all 4.0.4-2 [16.1 kB]
+2026-01-21T05:07:01.3392276Z Get:49 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-https-proxy-agent all 7.0.1~0~2023071921-5 [11.3 kB]
+2026-01-21T05:07:01.3708713Z Get:50 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-iconv-lite all 0.6.3-3 [158 kB]
+2026-01-21T05:07:01.3999856Z Get:51 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-wrappy all 1.0.2-3 [3732 B]
+2026-01-21T05:07:01.4298121Z Get:52 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-once all 1.4.1-1 [4664 B]
+2026-01-21T05:07:01.4591498Z Get:53 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-inflight all 1.0.6-2 [3940 B]
+2026-01-21T05:07:01.4909287Z Get:54 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-isexe all 2.0.0+~2.0.1-5 [6078 B]
+2026-01-21T05:07:01.5237101Z Get:55 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-encoding all 0.1.13-2 [4366 B]
+2026-01-21T05:07:01.5990054Z Get:56 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-jsonparse all 1.3.1-10 [8060 B]
+2026-01-21T05:07:01.6288259Z Get:57 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-yallist all 4.0.0+~4.0.1-1 [8322 B]
+2026-01-21T05:07:01.6645187Z Get:58 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-minipass all 3.3.6+~cs9.4.19-1 [42.3 kB]
+2026-01-21T05:07:01.6995331Z Get:59 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-set-blocking all 2.0.0-2 [3766 B]
+2026-01-21T05:07:01.7290799Z Get:60 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-abbrev all 1.1.1+~1.1.2-1 [5784 B]
+2026-01-21T05:07:01.7583350Z Get:61 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-balanced-match all 2.0.0-1 [4910 B]
+2026-01-21T05:07:01.7876374Z Get:62 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-brace-expansion all 2.0.1+~1.1.0-1 [8072 B]
+2026-01-21T05:07:01.8175868Z Get:63 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-minimatch all 9.0.3-4build5 [51.1 kB]
+2026-01-21T05:07:01.8475270Z Get:64 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-glob all 8.1.0+~cs8.5.15-1 [137 kB]
+2026-01-21T05:07:01.8780611Z Get:65 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-graceful-fs all 4.2.10-1 [14.0 kB]
+2026-01-21T05:07:01.9076586Z Get:66 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-mkdirp all 1.0.4+~1.0.2-4 [11.3 kB]
+2026-01-21T05:07:01.9369841Z Get:67 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-nopt all 5.0.0-4 [10.9 kB]
+2026-01-21T05:07:01.9666497Z Get:68 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-npmlog all 7.0.1+~4.1.4-1 [9826 B]
+2026-01-21T05:07:01.9959659Z Get:69 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-osenv all 0.1.5+~0.1.1-1 [5972 B]
+2026-01-21T05:07:02.0256586Z Get:70 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-rimraf all 3.0.2-2 [10.4 kB]
+2026-01-21T05:07:02.0553567Z Get:71 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-lru-cache all 7.14.1-1 [23.9 kB]
+2026-01-21T05:07:02.0850006Z Get:72 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-semver all 7.5.4+~7.5.0-2 [44.3 kB]
+2026-01-21T05:07:02.1149024Z Get:73 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-tar all 6.1.13+~cs7.0.5-3 [51.1 kB]
+2026-01-21T05:07:02.1464792Z Get:74 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-which all 2.0.2+~cs1.3.2-3 [7154 B]
+2026-01-21T05:07:02.2195945Z Get:75 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 node-gyp all 9.3.0-3 [36.1 kB]
+2026-01-21T05:07:02.5535121Z Fetched 14.9 MB in 3s (5201 kB/s)
+2026-01-21T05:07:02.5772578Z Selecting previously unselected package build-essential.
+2026-01-21T05:07:02.6050115Z (Reading database ... 
+2026-01-21T05:07:02.6050524Z (Reading database ... 5%
+2026-01-21T05:07:02.6051026Z (Reading database ... 10%
+2026-01-21T05:07:02.6051431Z (Reading database ... 15%
+2026-01-21T05:07:02.6052407Z (Reading database ... 20%
+2026-01-21T05:07:02.6053283Z (Reading database ... 25%
+2026-01-21T05:07:02.6053778Z (Reading database ... 30%
+2026-01-21T05:07:02.6054130Z (Reading database ... 35%
+2026-01-21T05:07:02.6054632Z (Reading database ... 40%
+2026-01-21T05:07:02.6054988Z (Reading database ... 45%
+2026-01-21T05:07:02.6055333Z (Reading database ... 50%
+2026-01-21T05:07:02.6148385Z (Reading database ... 55%
+2026-01-21T05:07:02.7600284Z (Reading database ... 60%
+2026-01-21T05:07:02.8409171Z (Reading database ... 65%
+2026-01-21T05:07:02.9133821Z (Reading database ... 70%
+2026-01-21T05:07:03.0359767Z (Reading database ... 75%
+2026-01-21T05:07:03.2141600Z (Reading database ... 80%
+2026-01-21T05:07:03.3705570Z (Reading database ... 85%
+2026-01-21T05:07:03.5311806Z (Reading database ... 90%
+2026-01-21T05:07:03.6773384Z (Reading database ... 95%
+2026-01-21T05:07:03.6774302Z (Reading database ... 100%
+2026-01-21T05:07:03.6776840Z (Reading database ... 217536 files and directories currently installed.)
+2026-01-21T05:07:03.6821063Z Preparing to unpack .../00-build-essential_12.10ubuntu1_amd64.deb ...
+2026-01-21T05:07:03.6843811Z Unpacking build-essential (12.10ubuntu1) ...
+2026-01-21T05:07:03.7129988Z Selecting previously unselected package gyp.
+2026-01-21T05:07:03.7266587Z Preparing to unpack .../01-gyp_0.1+20220404git9ecf45e-2_all.deb ...
+2026-01-21T05:07:03.7277383Z Unpacking gyp (0.1+20220404git9ecf45e-2) ...
+2026-01-21T05:07:03.7685347Z Selecting previously unselected package libuv1-dev:amd64.
+2026-01-21T05:07:03.7823283Z Preparing to unpack .../02-libuv1-dev_1.48.0-1.1build1_amd64.deb ...
+2026-01-21T05:07:03.7833186Z Unpacking libuv1-dev:amd64 (1.48.0-1.1build1) ...
+2026-01-21T05:07:03.8133783Z Selecting previously unselected package node-xtend.
+2026-01-21T05:07:03.8270587Z Preparing to unpack .../03-node-xtend_4.0.2-3_all.deb ...
+2026-01-21T05:07:03.8288342Z Unpacking node-xtend (4.0.2-3) ...
+2026-01-21T05:07:03.8522307Z Selecting previously unselected package nodejs.
+2026-01-21T05:07:03.8687479Z Preparing to unpack .../04-nodejs_18.19.1+dfsg-6ubuntu5_amd64.deb ...
+2026-01-21T05:07:03.8698545Z Unpacking nodejs (18.19.1+dfsg-6ubuntu5) ...
+2026-01-21T05:07:03.9360091Z Selecting previously unselected package node-acorn.
+2026-01-21T05:07:03.9500086Z Preparing to unpack .../05-node-acorn_8.8.1+ds+~cs25.17.7-2_all.deb ...
+2026-01-21T05:07:03.9512470Z Unpacking node-acorn (8.8.1+ds+~cs25.17.7-2) ...
+2026-01-21T05:07:04.0150543Z Selecting previously unselected package node-cjs-module-lexer.
+2026-01-21T05:07:04.0355677Z Preparing to unpack .../06-node-cjs-module-lexer_1.2.3+dfsg-1_all.deb ...
+2026-01-21T05:07:04.0417397Z Unpacking node-cjs-module-lexer (1.2.3+dfsg-1) ...
+2026-01-21T05:07:04.0722393Z Selecting previously unselected package node-busboy.
+2026-01-21T05:07:04.0861247Z Preparing to unpack .../07-node-busboy_1.6.0+~cs2.6.0-2_all.deb ...
+2026-01-21T05:07:04.0872408Z Unpacking node-busboy (1.6.0+~cs2.6.0-2) ...
+2026-01-21T05:07:04.1122471Z Selecting previously unselected package node-undici.
+2026-01-21T05:07:04.1266023Z Preparing to unpack .../08-node-undici_5.26.3+dfsg1+~cs23.10.12-2_all.deb ...
+2026-01-21T05:07:04.1278304Z Unpacking node-undici (5.26.3+dfsg1+~cs23.10.12-2) ...
+2026-01-21T05:07:04.1881683Z Selecting previously unselected package libnode109:amd64.
+2026-01-21T05:07:04.2026975Z Preparing to unpack .../09-libnode109_18.19.1+dfsg-6ubuntu5_amd64.deb ...
+2026-01-21T05:07:04.2068641Z Unpacking libnode109:amd64 (18.19.1+dfsg-6ubuntu5) ...
+2026-01-21T05:07:04.4106201Z Selecting previously unselected package libnode-dev.
+2026-01-21T05:07:04.4244910Z Preparing to unpack .../10-libnode-dev_18.19.1+dfsg-6ubuntu5_amd64.deb ...
+2026-01-21T05:07:04.4252560Z Unpacking libnode-dev (18.19.1+dfsg-6ubuntu5) ...
+2026-01-21T05:07:04.5118874Z Selecting previously unselected package node-ms.
+2026-01-21T05:07:04.5256446Z Preparing to unpack .../11-node-ms_2.1.3+~cs0.7.31-3_all.deb ...
+2026-01-21T05:07:04.5266116Z Unpacking node-ms (2.1.3+~cs0.7.31-3) ...
+2026-01-21T05:07:04.5493795Z Selecting previously unselected package node-debug.
+2026-01-21T05:07:04.5630847Z Preparing to unpack .../12-node-debug_4.3.4+~cs4.1.7-1_all.deb ...
+2026-01-21T05:07:04.5641117Z Unpacking node-debug (4.3.4+~cs4.1.7-1) ...
+2026-01-21T05:07:04.5873626Z Selecting previously unselected package node-agent-base.
+2026-01-21T05:07:04.6010319Z Preparing to unpack .../13-node-agent-base_7.1.0~0~2023071921-5_all.deb ...
+2026-01-21T05:07:04.6021762Z Unpacking node-agent-base (7.1.0~0~2023071921-5) ...
+2026-01-21T05:07:04.6242346Z Selecting previously unselected package node-ansi-regex.
+2026-01-21T05:07:04.6378770Z Preparing to unpack .../14-node-ansi-regex_5.0.1-1_all.deb ...
+2026-01-21T05:07:04.6389625Z Unpacking node-ansi-regex (5.0.1-1) ...
+2026-01-21T05:07:04.6602002Z Selecting previously unselected package node-aproba.
+2026-01-21T05:07:04.6740065Z Preparing to unpack .../15-node-aproba_2.0.0-3_all.deb ...
+2026-01-21T05:07:04.6749200Z Unpacking node-aproba (2.0.0-3) ...
+2026-01-21T05:07:04.6960543Z Selecting previously unselected package node-delegates.
+2026-01-21T05:07:04.7098259Z Preparing to unpack .../16-node-delegates_1.0.0-3_all.deb ...
+2026-01-21T05:07:04.7108617Z Unpacking node-delegates (1.0.0-3) ...
+2026-01-21T05:07:04.7321283Z Selecting previously unselected package libjs-inherits.
+2026-01-21T05:07:04.7459218Z Preparing to unpack .../17-libjs-inherits_2.0.4-6_all.deb ...
+2026-01-21T05:07:04.7471459Z Unpacking libjs-inherits (2.0.4-6) ...
+2026-01-21T05:07:04.7732894Z Selecting previously unselected package node-inherits.
+2026-01-21T05:07:04.7870565Z Preparing to unpack .../18-node-inherits_2.0.4-6_all.deb ...
+2026-01-21T05:07:04.7882010Z Unpacking node-inherits (2.0.4-6) ...
+2026-01-21T05:07:04.8113403Z Selecting previously unselected package node-core-util-is.
+2026-01-21T05:07:04.8250884Z Preparing to unpack .../19-node-core-util-is_1.0.3-1_all.deb ...
+2026-01-21T05:07:04.8260061Z Unpacking node-core-util-is (1.0.3-1) ...
+2026-01-21T05:07:04.8478333Z Selecting previously unselected package node-safe-buffer.
+2026-01-21T05:07:04.8618442Z Preparing to unpack .../20-node-safe-buffer_5.2.1+~cs2.1.2-3_all.deb ...
+2026-01-21T05:07:04.8626577Z Unpacking node-safe-buffer (5.2.1+~cs2.1.2-3) ...
+2026-01-21T05:07:04.8890401Z Selecting previously unselected package node-string-decoder.
+2026-01-21T05:07:04.9027577Z Preparing to unpack .../21-node-string-decoder_1.3.0-6_all.deb ...
+2026-01-21T05:07:04.9035984Z Unpacking node-string-decoder (1.3.0-6) ...
+2026-01-21T05:07:04.9252999Z Selecting previously unselected package node-process-nextick-args.
+2026-01-21T05:07:04.9393232Z Preparing to unpack .../22-node-process-nextick-args_2.0.1-3_all.deb ...
+2026-01-21T05:07:04.9402900Z Unpacking node-process-nextick-args (2.0.1-3) ...
+2026-01-21T05:07:04.9621447Z Selecting previously unselected package node-util-deprecate.
+2026-01-21T05:07:04.9760044Z Preparing to unpack .../23-node-util-deprecate_1.0.2-3_all.deb ...
+2026-01-21T05:07:04.9769978Z Unpacking node-util-deprecate (1.0.2-3) ...
+2026-01-21T05:07:05.0026392Z Selecting previously unselected package node-isarray.
+2026-01-21T05:07:05.0167442Z Preparing to unpack .../24-node-isarray_2.0.5-4_all.deb ...
+2026-01-21T05:07:05.0179768Z Unpacking node-isarray (2.0.5-4) ...
+2026-01-21T05:07:05.0407205Z Selecting previously unselected package node-readable-stream.
+2026-01-21T05:07:05.0547165Z Preparing to unpack .../25-node-readable-stream_3.6.0+~cs3.0.0-4build1_all.deb ...
+2026-01-21T05:07:05.0555650Z Unpacking node-readable-stream (3.6.0+~cs3.0.0-4build1) ...
+2026-01-21T05:07:05.0830568Z Selecting previously unselected package node-are-we-there-yet.
+2026-01-21T05:07:05.0967186Z Preparing to unpack .../26-node-are-we-there-yet_3.0.1+~1.1.0-1_all.deb ...
+2026-01-21T05:07:05.1072029Z Unpacking node-are-we-there-yet (3.0.1+~1.1.0-1) ...
+2026-01-21T05:07:05.1301932Z Selecting previously unselected package node-chownr.
+2026-01-21T05:07:05.1440929Z Preparing to unpack .../27-node-chownr_2.0.0-2_all.deb ...
+2026-01-21T05:07:05.1451033Z Unpacking node-chownr (2.0.0-2) ...
+2026-01-21T05:07:05.1662820Z Selecting previously unselected package node-clone.
+2026-01-21T05:07:05.1803680Z Preparing to unpack .../28-node-clone_2.1.2+~2.1.2-1_all.deb ...
+2026-01-21T05:07:05.1811831Z Unpacking node-clone (2.1.2+~2.1.2-1) ...
+2026-01-21T05:07:05.2041696Z Selecting previously unselected package node-color-name.
+2026-01-21T05:07:05.2178422Z Preparing to unpack .../29-node-color-name_1.1.4+~1.1.1-2_all.deb ...
+2026-01-21T05:07:05.2192682Z Unpacking node-color-name (1.1.4+~1.1.1-2) ...
+2026-01-21T05:07:05.2411893Z Selecting previously unselected package node-color-convert.
+2026-01-21T05:07:05.2550646Z Preparing to unpack .../30-node-color-convert_2.0.1+~cs2.0.0-2_all.deb ...
+2026-01-21T05:07:05.2560109Z Unpacking node-color-convert (2.0.1+~cs2.0.0-2) ...
+2026-01-21T05:07:05.2791892Z Selecting previously unselected package node-console-control-strings.
+2026-01-21T05:07:05.2932055Z Preparing to unpack .../31-node-console-control-strings_1.1.0-3_all.deb ...
+2026-01-21T05:07:05.2943992Z Unpacking node-console-control-strings (1.1.0-3) ...
+2026-01-21T05:07:05.3171802Z Selecting previously unselected package node-data-uri-to-buffer.
+2026-01-21T05:07:05.3311137Z Preparing to unpack .../32-node-data-uri-to-buffer_5.0.1~0~2023071921-5_all.deb ...
+2026-01-21T05:07:05.3319931Z Unpacking node-data-uri-to-buffer (5.0.1~0~2023071921-5) ...
+2026-01-21T05:07:05.3558009Z Selecting previously unselected package node-defaults.
+2026-01-21T05:07:05.3699532Z Preparing to unpack .../33-node-defaults_1.0.4+~1.0.3-1_all.deb ...
+2026-01-21T05:07:05.3711397Z Unpacking node-defaults (1.0.4+~1.0.3-1) ...
+2026-01-21T05:07:05.3957945Z Selecting previously unselected package node-time-stamp.
+2026-01-21T05:07:05.4096321Z Preparing to unpack .../34-node-time-stamp_2.2.0-2_all.deb ...
+2026-01-21T05:07:05.4107810Z Unpacking node-time-stamp (2.2.0-2) ...
+2026-01-21T05:07:05.4366962Z Selecting previously unselected package node-fancy-log.
+2026-01-21T05:07:05.4508282Z Preparing to unpack .../35-node-fancy-log_1.3.3+~cs1.3.1-2_all.deb ...
+2026-01-21T05:07:05.4518514Z Unpacking node-fancy-log (1.3.3+~cs1.3.1-2) ...
+2026-01-21T05:07:05.4754746Z Selecting previously unselected package node-fetch.
+2026-01-21T05:07:05.4895901Z Preparing to unpack .../36-node-fetch_3.3.2+~cs11.4.11-1_all.deb ...
+2026-01-21T05:07:05.4905689Z Unpacking node-fetch (3.3.2+~cs11.4.11-1) ...
+2026-01-21T05:07:05.5527925Z Selecting previously unselected package node-fs.realpath.
+2026-01-21T05:07:05.5669639Z Preparing to unpack .../37-node-fs.realpath_1.0.0-3_all.deb ...
+2026-01-21T05:07:05.5678259Z Unpacking node-fs.realpath (1.0.0-3) ...
+2026-01-21T05:07:05.5916720Z Selecting previously unselected package node-has-unicode.
+2026-01-21T05:07:05.6054795Z Preparing to unpack .../38-node-has-unicode_2.0.1-5_all.deb ...
+2026-01-21T05:07:05.6062758Z Unpacking node-has-unicode (2.0.1-5) ...
+2026-01-21T05:07:05.6295530Z Selecting previously unselected package node-signal-exit.
+2026-01-21T05:07:05.6434301Z Preparing to unpack .../39-node-signal-exit_4.1.0-6_all.deb ...
+2026-01-21T05:07:05.6447453Z Unpacking node-signal-exit (4.1.0-6) ...
+2026-01-21T05:07:05.6733886Z Selecting previously unselected package node-ansi-styles.
+2026-01-21T05:07:05.6876767Z Preparing to unpack .../40-node-ansi-styles_6.2.1-2_all.deb ...
+2026-01-21T05:07:05.6887095Z Unpacking node-ansi-styles (6.2.1-2) ...
+2026-01-21T05:07:05.7124255Z Selecting previously unselected package node-slice-ansi.
+2026-01-21T05:07:05.7265162Z Preparing to unpack .../41-node-slice-ansi_5.0.0+~cs9.0.0-5_all.deb ...
+2026-01-21T05:07:05.7276990Z Unpacking node-slice-ansi (5.0.0+~cs9.0.0-5) ...
+2026-01-21T05:07:05.7534187Z Selecting previously unselected package node-strip-ansi.
+2026-01-21T05:07:05.7674892Z Preparing to unpack .../42-node-strip-ansi_6.0.1-2_all.deb ...
+2026-01-21T05:07:05.7689896Z Unpacking node-strip-ansi (6.0.1-2) ...
+2026-01-21T05:07:05.7921297Z Selecting previously unselected package node-wcwidth.js.
+2026-01-21T05:07:05.8059942Z Preparing to unpack .../43-node-wcwidth.js_1.0.2-2_all.deb ...
+2026-01-21T05:07:05.8068306Z Unpacking node-wcwidth.js (1.0.2-2) ...
+2026-01-21T05:07:05.8306185Z Selecting previously unselected package node-string-width.
+2026-01-21T05:07:05.8449202Z Preparing to unpack .../44-node-string-width_4.2.3+~cs13.2.3-1_all.deb ...
+2026-01-21T05:07:05.8459018Z Unpacking node-string-width (4.2.3+~cs13.2.3-1) ...
+2026-01-21T05:07:05.8710917Z Selecting previously unselected package node-wide-align.
+2026-01-21T05:07:05.8851566Z Preparing to unpack .../45-node-wide-align_1.1.3-4_all.deb ...
+2026-01-21T05:07:05.8861724Z Unpacking node-wide-align (1.1.3-4) ...
+2026-01-21T05:07:05.9081480Z Selecting previously unselected package node-gauge.
+2026-01-21T05:07:05.9220706Z Preparing to unpack .../46-node-gauge_4.0.4-2_all.deb ...
+2026-01-21T05:07:05.9232499Z Unpacking node-gauge (4.0.4-2) ...
+2026-01-21T05:07:05.9476293Z Selecting previously unselected package node-https-proxy-agent.
+2026-01-21T05:07:05.9615083Z Preparing to unpack .../47-node-https-proxy-agent_7.0.1~0~2023071921-5_all.deb ...
+2026-01-21T05:07:05.9626805Z Unpacking node-https-proxy-agent (7.0.1~0~2023071921-5) ...
+2026-01-21T05:07:05.9849236Z Selecting previously unselected package node-iconv-lite.
+2026-01-21T05:07:05.9989404Z Preparing to unpack .../48-node-iconv-lite_0.6.3-3_all.deb ...
+2026-01-21T05:07:05.9999296Z Unpacking node-iconv-lite (0.6.3-3) ...
+2026-01-21T05:07:06.0277479Z Selecting previously unselected package node-wrappy.
+2026-01-21T05:07:06.0417907Z Preparing to unpack .../49-node-wrappy_1.0.2-3_all.deb ...
+2026-01-21T05:07:06.0428672Z Unpacking node-wrappy (1.0.2-3) ...
+2026-01-21T05:07:06.0658302Z Selecting previously unselected package node-once.
+2026-01-21T05:07:06.0800358Z Preparing to unpack .../50-node-once_1.4.1-1_all.deb ...
+2026-01-21T05:07:06.0807970Z Unpacking node-once (1.4.1-1) ...
+2026-01-21T05:07:06.1026869Z Selecting previously unselected package node-inflight.
+2026-01-21T05:07:06.1165329Z Preparing to unpack .../51-node-inflight_1.0.6-2_all.deb ...
+2026-01-21T05:07:06.1177232Z Unpacking node-inflight (1.0.6-2) ...
+2026-01-21T05:07:06.1402658Z Selecting previously unselected package node-isexe.
+2026-01-21T05:07:06.1545218Z Preparing to unpack .../52-node-isexe_2.0.0+~2.0.1-5_all.deb ...
+2026-01-21T05:07:06.1556368Z Unpacking node-isexe (2.0.0+~2.0.1-5) ...
+2026-01-21T05:07:06.1779780Z Selecting previously unselected package node-encoding.
+2026-01-21T05:07:06.1920024Z Preparing to unpack .../53-node-encoding_0.1.13-2_all.deb ...
+2026-01-21T05:07:06.1932628Z Unpacking node-encoding (0.1.13-2) ...
+2026-01-21T05:07:06.2160843Z Selecting previously unselected package node-jsonparse.
+2026-01-21T05:07:06.2301396Z Preparing to unpack .../54-node-jsonparse_1.3.1-10_all.deb ...
+2026-01-21T05:07:06.2312048Z Unpacking node-jsonparse (1.3.1-10) ...
+2026-01-21T05:07:06.2545089Z Selecting previously unselected package node-yallist.
+2026-01-21T05:07:06.2686985Z Preparing to unpack .../55-node-yallist_4.0.0+~4.0.1-1_all.deb ...
+2026-01-21T05:07:06.2702917Z Unpacking node-yallist (4.0.0+~4.0.1-1) ...
+2026-01-21T05:07:06.2952646Z Selecting previously unselected package node-minipass.
+2026-01-21T05:07:06.3090449Z Preparing to unpack .../56-node-minipass_3.3.6+~cs9.4.19-1_all.deb ...
+2026-01-21T05:07:06.3101280Z Unpacking node-minipass (3.3.6+~cs9.4.19-1) ...
+2026-01-21T05:07:06.3419611Z Selecting previously unselected package node-set-blocking.
+2026-01-21T05:07:06.3560145Z Preparing to unpack .../57-node-set-blocking_2.0.0-2_all.deb ...
+2026-01-21T05:07:06.3573186Z Unpacking node-set-blocking (2.0.0-2) ...
+2026-01-21T05:07:06.3805504Z Selecting previously unselected package node-abbrev.
+2026-01-21T05:07:06.3945122Z Preparing to unpack .../58-node-abbrev_1.1.1+~1.1.2-1_all.deb ...
+2026-01-21T05:07:06.3957478Z Unpacking node-abbrev (1.1.1+~1.1.2-1) ...
+2026-01-21T05:07:06.4179785Z Selecting previously unselected package node-balanced-match.
+2026-01-21T05:07:06.4319756Z Preparing to unpack .../59-node-balanced-match_2.0.0-1_all.deb ...
+2026-01-21T05:07:06.4328710Z Unpacking node-balanced-match (2.0.0-1) ...
+2026-01-21T05:07:06.4572010Z Selecting previously unselected package node-brace-expansion.
+2026-01-21T05:07:06.4710274Z Preparing to unpack .../60-node-brace-expansion_2.0.1+~1.1.0-1_all.deb ...
+2026-01-21T05:07:06.4722641Z Unpacking node-brace-expansion (2.0.1+~1.1.0-1) ...
+2026-01-21T05:07:06.4951149Z Selecting previously unselected package node-minimatch.
+2026-01-21T05:07:06.5090024Z Preparing to unpack .../61-node-minimatch_9.0.3-4build5_all.deb ...
+2026-01-21T05:07:06.5100872Z Unpacking node-minimatch (9.0.3-4build5) ...
+2026-01-21T05:07:06.5434020Z Selecting previously unselected package node-glob.
+2026-01-21T05:07:06.5574988Z Preparing to unpack .../62-node-glob_8.1.0+~cs8.5.15-1_all.deb ...
+2026-01-21T05:07:06.5588595Z Unpacking node-glob (8.1.0+~cs8.5.15-1) ...
+2026-01-21T05:07:06.5891261Z Selecting previously unselected package node-graceful-fs.
+2026-01-21T05:07:06.6029713Z Preparing to unpack .../63-node-graceful-fs_4.2.10-1_all.deb ...
+2026-01-21T05:07:06.6040287Z Unpacking node-graceful-fs (4.2.10-1) ...
+2026-01-21T05:07:06.6267512Z Selecting previously unselected package node-mkdirp.
+2026-01-21T05:07:06.6404631Z Preparing to unpack .../64-node-mkdirp_1.0.4+~1.0.2-4_all.deb ...
+2026-01-21T05:07:06.6417177Z Unpacking node-mkdirp (1.0.4+~1.0.2-4) ...
+2026-01-21T05:07:06.6650719Z Selecting previously unselected package node-nopt.
+2026-01-21T05:07:06.6789481Z Preparing to unpack .../65-node-nopt_5.0.0-4_all.deb ...
+2026-01-21T05:07:06.6799470Z Unpacking node-nopt (5.0.0-4) ...
+2026-01-21T05:07:06.7022748Z Selecting previously unselected package node-npmlog.
+2026-01-21T05:07:06.7167878Z Preparing to unpack .../66-node-npmlog_7.0.1+~4.1.4-1_all.deb ...
+2026-01-21T05:07:06.7178462Z Unpacking node-npmlog (7.0.1+~4.1.4-1) ...
+2026-01-21T05:07:06.7398636Z Selecting previously unselected package node-osenv.
+2026-01-21T05:07:06.7537044Z Preparing to unpack .../67-node-osenv_0.1.5+~0.1.1-1_all.deb ...
+2026-01-21T05:07:06.7548513Z Unpacking node-osenv (0.1.5+~0.1.1-1) ...
+2026-01-21T05:07:06.7771684Z Selecting previously unselected package node-rimraf.
+2026-01-21T05:07:06.7913467Z Preparing to unpack .../68-node-rimraf_3.0.2-2_all.deb ...
+2026-01-21T05:07:06.7923383Z Unpacking node-rimraf (3.0.2-2) ...
+2026-01-21T05:07:06.8163261Z Selecting previously unselected package node-lru-cache.
+2026-01-21T05:07:06.8300872Z Preparing to unpack .../69-node-lru-cache_7.14.1-1_all.deb ...
+2026-01-21T05:07:06.8311392Z Unpacking node-lru-cache (7.14.1-1) ...
+2026-01-21T05:07:06.8550876Z Selecting previously unselected package node-semver.
+2026-01-21T05:07:06.8692659Z Preparing to unpack .../70-node-semver_7.5.4+~7.5.0-2_all.deb ...
+2026-01-21T05:07:06.8702963Z Unpacking node-semver (7.5.4+~7.5.0-2) ...
+2026-01-21T05:07:06.9177923Z Selecting previously unselected package node-tar.
+2026-01-21T05:07:06.9296308Z Preparing to unpack .../71-node-tar_6.1.13+~cs7.0.5-3_all.deb ...
+2026-01-21T05:07:06.9308741Z Unpacking node-tar (6.1.13+~cs7.0.5-3) ...
+2026-01-21T05:07:06.9593697Z Selecting previously unselected package node-which.
+2026-01-21T05:07:06.9731562Z Preparing to unpack .../72-node-which_2.0.2+~cs1.3.2-3_all.deb ...
+2026-01-21T05:07:06.9744174Z Unpacking node-which (2.0.2+~cs1.3.2-3) ...
+2026-01-21T05:07:06.9978512Z Selecting previously unselected package node-gyp.
+2026-01-21T05:07:07.0118959Z Preparing to unpack .../73-node-gyp_9.3.0-3_all.deb ...
+2026-01-21T05:07:07.0131597Z Unpacking node-gyp (9.3.0-3) ...
+2026-01-21T05:07:07.0677646Z Setting up libuv1-dev:amd64 (1.48.0-1.1build1) ...
+2026-01-21T05:07:07.0711605Z Setting up node-fs.realpath (1.0.0-3) ...
+2026-01-21T05:07:07.0738659Z Setting up node-abbrev (1.1.1+~1.1.2-1) ...
+2026-01-21T05:07:07.0764055Z Setting up node-yallist (4.0.0+~4.0.1-1) ...
+2026-01-21T05:07:07.0791671Z Setting up libjs-inherits (2.0.4-6) ...
+2026-01-21T05:07:07.0819932Z Setting up node-ansi-regex (5.0.1-1) ...
+2026-01-21T05:07:07.0844721Z Setting up node-util-deprecate (1.0.2-3) ...
+2026-01-21T05:07:07.0871746Z Setting up node-delegates (1.0.0-3) ...
+2026-01-21T05:07:07.0900400Z Setting up node-isexe (2.0.0+~2.0.1-5) ...
+2026-01-21T05:07:07.0927056Z Setting up node-jsonparse (1.3.1-10) ...
+2026-01-21T05:07:07.0950618Z Setting up node-color-name (1.1.4+~1.1.1-2) ...
+2026-01-21T05:07:07.0976409Z Setting up node-cjs-module-lexer (1.2.3+dfsg-1) ...
+2026-01-21T05:07:07.1001297Z Setting up node-console-control-strings (1.1.0-3) ...
+2026-01-21T05:07:07.1032290Z Setting up node-clone (2.1.2+~2.1.2-1) ...
+2026-01-21T05:07:07.1056856Z Setting up node-chownr (2.0.0-2) ...
+2026-01-21T05:07:07.1089913Z Setting up node-inherits (2.0.4-6) ...
+2026-01-21T05:07:07.1117467Z Setting up node-safe-buffer (5.2.1+~cs2.1.2-3) ...
+2026-01-21T05:07:07.1140714Z Setting up node-balanced-match (2.0.0-1) ...
+2026-01-21T05:07:07.1165697Z Setting up node-brace-expansion (2.0.1+~1.1.0-1) ...
+2026-01-21T05:07:07.1213506Z Setting up node-set-blocking (2.0.0-2) ...
+2026-01-21T05:07:07.1240817Z Setting up node-signal-exit (4.1.0-6) ...
+2026-01-21T05:07:07.1273005Z Setting up node-wrappy (1.0.2-3) ...
+2026-01-21T05:07:07.1297970Z Setting up node-defaults (1.0.4+~1.0.3-1) ...
+2026-01-21T05:07:07.1324713Z Setting up node-graceful-fs (4.2.10-1) ...
+2026-01-21T05:07:07.1351187Z Setting up node-aproba (2.0.0-3) ...
+2026-01-21T05:07:07.1378525Z Setting up build-essential (12.10ubuntu1) ...
+2026-01-21T05:07:07.1408952Z Setting up node-string-decoder (1.3.0-6) ...
+2026-01-21T05:07:07.1451513Z Setting up node-time-stamp (2.2.0-2) ...
+2026-01-21T05:07:07.1479330Z Setting up node-core-util-is (1.0.3-1) ...
+2026-01-21T05:07:07.1506303Z Setting up node-minimatch (9.0.3-4build5) ...
+2026-01-21T05:07:07.1530646Z Setting up node-xtend (4.0.2-3) ...
+2026-01-21T05:07:07.1668051Z Setting up node-color-convert (2.0.1+~cs2.0.0-2) ...
+2026-01-21T05:07:07.1697169Z Setting up node-data-uri-to-buffer (5.0.1~0~2023071921-5) ...
+2026-01-21T05:07:07.1724815Z Setting up node-isarray (2.0.5-4) ...
+2026-01-21T05:07:07.1748637Z Setting up node-osenv (0.1.5+~0.1.1-1) ...
+2026-01-21T05:07:07.1774860Z Setting up node-process-nextick-args (2.0.1-3) ...
+2026-01-21T05:07:07.1801066Z Setting up node-has-unicode (2.0.1-5) ...
+2026-01-21T05:07:07.1835669Z Setting up node-busboy (1.6.0+~cs2.6.0-2) ...
+2026-01-21T05:07:07.1862369Z Setting up gyp (0.1+20220404git9ecf45e-2) ...
+2026-01-21T05:07:07.4843407Z Setting up node-readable-stream (3.6.0+~cs3.0.0-4build1) ...
+2026-01-21T05:07:07.4870617Z Setting up node-lru-cache (7.14.1-1) ...
+2026-01-21T05:07:07.4897563Z Setting up node-once (1.4.1-1) ...
+2026-01-21T05:07:07.4927179Z Setting up node-are-we-there-yet (3.0.1+~1.1.0-1) ...
+2026-01-21T05:07:07.4960315Z Setting up node-fancy-log (1.3.3+~cs1.3.1-2) ...
+2026-01-21T05:07:07.4987035Z Setting up node-wcwidth.js (1.0.2-2) ...
+2026-01-21T05:07:07.5015916Z Setting up node-fetch (3.3.2+~cs11.4.11-1) ...
+2026-01-21T05:07:07.5046173Z Setting up node-iconv-lite (0.6.3-3) ...
+2026-01-21T05:07:07.5071108Z Setting up node-ansi-styles (6.2.1-2) ...
+2026-01-21T05:07:07.5098760Z Setting up node-undici (5.26.3+dfsg1+~cs23.10.12-2) ...
+2026-01-21T05:07:07.5126377Z Setting up node-inflight (1.0.6-2) ...
+2026-01-21T05:07:07.5152531Z Setting up node-encoding (0.1.13-2) ...
+2026-01-21T05:07:07.5182114Z Setting up node-slice-ansi (5.0.0+~cs9.0.0-5) ...
+2026-01-21T05:07:07.5219159Z Setting up node-glob (8.1.0+~cs8.5.15-1) ...
+2026-01-21T05:07:07.5245310Z Setting up node-minipass (3.3.6+~cs9.4.19-1) ...
+2026-01-21T05:07:07.5296988Z Setting up node-acorn (8.8.1+ds+~cs25.17.7-2) ...
+2026-01-21T05:07:07.5349459Z Setting up libnode109:amd64 (18.19.1+dfsg-6ubuntu5) ...
+2026-01-21T05:07:07.5399293Z Setting up nodejs (18.19.1+dfsg-6ubuntu5) ...
+2026-01-21T05:07:07.5473277Z update-alternatives: using /usr/bin/nodejs to provide /usr/bin/js (js) in auto mode
+2026-01-21T05:07:07.5510779Z Setting up node-strip-ansi (6.0.1-2) ...
+2026-01-21T05:07:07.5567721Z Setting up node-which (2.0.2+~cs1.3.2-3) ...
+2026-01-21T05:07:07.5588335Z Setting up node-mkdirp (1.0.4+~1.0.2-4) ...
+2026-01-21T05:07:07.5625127Z Setting up node-nopt (5.0.0-4) ...
+2026-01-21T05:07:07.5665243Z Setting up node-ms (2.1.3+~cs0.7.31-3) ...
+2026-01-21T05:07:07.5709424Z Setting up node-rimraf (3.0.2-2) ...
+2026-01-21T05:07:07.5744674Z Setting up node-string-width (4.2.3+~cs13.2.3-1) ...
+2026-01-21T05:07:07.5773366Z Setting up node-semver (7.5.4+~7.5.0-2) ...
+2026-01-21T05:07:07.5804191Z Setting up libnode-dev (18.19.1+dfsg-6ubuntu5) ...
+2026-01-21T05:07:07.5837643Z Setting up node-debug (4.3.4+~cs4.1.7-1) ...
+2026-01-21T05:07:07.5866514Z Setting up node-agent-base (7.1.0~0~2023071921-5) ...
+2026-01-21T05:07:07.5905352Z Setting up node-tar (6.1.13+~cs7.0.5-3) ...
+2026-01-21T05:07:07.5937500Z Setting up node-wide-align (1.1.3-4) ...
+2026-01-21T05:07:07.5976574Z Setting up node-https-proxy-agent (7.0.1~0~2023071921-5) ...
+2026-01-21T05:07:07.6004657Z Setting up node-gauge (4.0.4-2) ...
+2026-01-21T05:07:07.6041991Z Setting up node-npmlog (7.0.1+~4.1.4-1) ...
+2026-01-21T05:07:07.6068624Z Setting up node-gyp (9.3.0-3) ...
+2026-01-21T05:07:07.6105804Z Processing triggers for libc-bin (2.39-0ubuntu8.6) ...
+2026-01-21T05:07:09.3861974Z Processing triggers for man-db (2.12.0-4build2) ...
+2026-01-21T05:07:09.3894961Z Not building database; man-db/auto-update is not 'true'.
+2026-01-21T05:07:10.0592684Z 
+2026-01-21T05:07:10.0593543Z Running kernel seems to be up-to-date.
+2026-01-21T05:07:10.0595035Z 
+2026-01-21T05:07:10.0595221Z No services need to be restarted.
+2026-01-21T05:07:10.0595499Z 
+2026-01-21T05:07:10.0595658Z No containers need to be restarted.
+2026-01-21T05:07:10.0595934Z 
+2026-01-21T05:07:10.0596120Z No user sessions are running outdated binaries.
+2026-01-21T05:07:10.0596447Z 
+2026-01-21T05:07:10.0596750Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+2026-01-21T05:07:11.1186571Z ##[group]Run actions/checkout@v4
+2026-01-21T05:07:11.1186874Z with:
+2026-01-21T05:07:11.1187144Z   repository: ds-products/pj-skyperfectv-llm-idol-manager
+2026-01-21T05:07:11.1187596Z   token: ***
+2026-01-21T05:07:11.1187789Z   ssh-strict: true
+2026-01-21T05:07:11.1187973Z   ssh-user: git
+2026-01-21T05:07:11.1188166Z   persist-credentials: true
+2026-01-21T05:07:11.1188384Z   clean: true
+2026-01-21T05:07:11.1188578Z   sparse-checkout-cone-mode: true
+2026-01-21T05:07:11.1188817Z   fetch-depth: 1
+2026-01-21T05:07:11.1189008Z   fetch-tags: false
+2026-01-21T05:07:11.1189200Z   show-progress: true
+2026-01-21T05:07:11.1189390Z   lfs: false
+2026-01-21T05:07:11.1189555Z   submodules: false
+2026-01-21T05:07:11.1189751Z   set-safe-directory: true
+2026-01-21T05:07:11.1189986Z ##[endgroup]
+2026-01-21T05:07:11.2313706Z Syncing repository: ds-products/pj-skyperfectv-llm-idol-manager
+2026-01-21T05:07:11.2316614Z ##[group]Getting Git version info
+2026-01-21T05:07:11.2317583Z Working directory is '/home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager'
+2026-01-21T05:07:11.2318839Z [command]/usr/bin/git version
+2026-01-21T05:07:11.2339318Z git version 2.52.0
+2026-01-21T05:07:11.2369188Z ##[endgroup]
+2026-01-21T05:07:11.2387936Z Temporarily overriding HOME='/home/runner/work/_temp/50fb0dbf-6c28-4b6e-9051-4a0f4d0b152e' before making global git config changes
+2026-01-21T05:07:11.2390493Z Adding repository directory to the temporary git global config as a safe directory
+2026-01-21T05:07:11.2395060Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager
+2026-01-21T05:07:11.2439261Z Deleting the contents of '/home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager'
+2026-01-21T05:07:11.2443933Z ##[group]Initializing the repository
+2026-01-21T05:07:11.2449437Z [command]/usr/bin/git init /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager
+2026-01-21T05:07:11.2557891Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-01-21T05:07:11.2561472Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-01-21T05:07:11.2562340Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-01-21T05:07:11.2562990Z hint: call:
+2026-01-21T05:07:11.2563297Z hint:
+2026-01-21T05:07:11.2563694Z hint: 	git config --global init.defaultBranch <name>
+2026-01-21T05:07:11.2564195Z hint:
+2026-01-21T05:07:11.2570437Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-01-21T05:07:11.2571325Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-01-21T05:07:11.2572006Z hint:
+2026-01-21T05:07:11.2572331Z hint: 	git branch -m <name>
+2026-01-21T05:07:11.2572707Z hint:
+2026-01-21T05:07:11.2573227Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-01-21T05:07:11.2574748Z Initialized empty Git repository in /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager/.git/
+2026-01-21T05:07:11.2581114Z [command]/usr/bin/git remote add origin https://github.com/ds-products/pj-skyperfectv-llm-idol-manager
+2026-01-21T05:07:11.2619276Z ##[endgroup]
+2026-01-21T05:07:11.2620344Z ##[group]Disabling automatic garbage collection
+2026-01-21T05:07:11.2624050Z [command]/usr/bin/git config --local gc.auto 0
+2026-01-21T05:07:11.2656600Z ##[endgroup]
+2026-01-21T05:07:11.2657710Z ##[group]Setting up auth
+2026-01-21T05:07:11.2666235Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-01-21T05:07:11.2699431Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-01-21T05:07:11.3048994Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-01-21T05:07:11.3096129Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-01-21T05:07:11.3340270Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-01-21T05:07:11.3377573Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-01-21T05:07:11.3623642Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-01-21T05:07:11.3662487Z ##[endgroup]
+2026-01-21T05:07:11.3663215Z ##[group]Fetching the repository
+2026-01-21T05:07:11.3671834Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +20eebe925c58457f81c9d5b4bac59b8e31a9d1ba:refs/remotes/pull/243/merge
+2026-01-21T05:07:11.7383324Z From https://github.com/ds-products/pj-skyperfectv-llm-idol-manager
+2026-01-21T05:07:11.7384850Z  * [new ref]         20eebe925c58457f81c9d5b4bac59b8e31a9d1ba -> pull/243/merge
+2026-01-21T05:07:11.7417849Z ##[endgroup]
+2026-01-21T05:07:11.7418439Z ##[group]Determining the checkout info
+2026-01-21T05:07:11.7419746Z ##[endgroup]
+2026-01-21T05:07:11.7425346Z [command]/usr/bin/git sparse-checkout disable
+2026-01-21T05:07:11.7468432Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-01-21T05:07:11.7496363Z ##[group]Checking out the ref
+2026-01-21T05:07:11.7500992Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/243/merge
+2026-01-21T05:07:11.7653920Z Note: switching to 'refs/remotes/pull/243/merge'.
+2026-01-21T05:07:11.7654905Z 
+2026-01-21T05:07:11.7655460Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-01-21T05:07:11.7656642Z changes and commit them, and you can discard any commits you make in this
+2026-01-21T05:07:11.7657590Z state without impacting any branches by switching back to a branch.
+2026-01-21T05:07:11.7659722Z 
+2026-01-21T05:07:11.7660143Z If you want to create a new branch to retain commits you create, you may
+2026-01-21T05:07:11.7660963Z do so (now or later) by using -c with the switch command. Example:
+2026-01-21T05:07:11.7661404Z 
+2026-01-21T05:07:11.7661559Z   git switch -c <new-branch-name>
+2026-01-21T05:07:11.7661840Z 
+2026-01-21T05:07:11.7662000Z Or undo this operation with:
+2026-01-21T05:07:11.7662273Z 
+2026-01-21T05:07:11.7662410Z   git switch -
+2026-01-21T05:07:11.7662602Z 
+2026-01-21T05:07:11.7662958Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-01-21T05:07:11.7663760Z 
+2026-01-21T05:07:11.7664625Z HEAD is now at 20eebe9 Merge 666bd351a670c357bad9fcbd8ad33d866e248902 into 17a347be1de888c3f94b6f8ff0c2840c3a9b6015
+2026-01-21T05:07:11.7669756Z ##[endgroup]
+2026-01-21T05:07:11.7707401Z [command]/usr/bin/git log -1 --format=%H
+2026-01-21T05:07:11.7730149Z 20eebe925c58457f81c9d5b4bac59b8e31a9d1ba
+2026-01-21T05:07:11.7903071Z ##[group]Run ruby/setup-ruby@v1
+2026-01-21T05:07:11.7903332Z with:
+2026-01-21T05:07:11.7903523Z   ruby-version: .ruby-version
+2026-01-21T05:07:11.7903747Z   bundler-cache: true
+2026-01-21T05:07:11.7904063Z   token: ***
+2026-01-21T05:07:11.7904257Z ##[endgroup]
+2026-01-21T05:07:11.9822509Z Using 3.4.2 as input from file .ruby-version
+2026-01-21T05:07:11.9911461Z ##[group]Modifying PATH
+2026-01-21T05:07:11.9911906Z Entries added to PATH to use selected Ruby:
+2026-01-21T05:07:11.9912474Z   /opt/hostedtoolcache/Ruby/3.4.2/x64/bin
+2026-01-21T05:07:11.9925348Z ##[endgroup]
+2026-01-21T05:07:11.9959118Z ##[group]Downloading Ruby
+2026-01-21T05:07:11.9966486Z https://github.com/ruby/ruby-builder/releases/download/ruby-3.4.2/ruby-3.4.2-ubuntu-24.04-x64.tar.gz
+2026-01-21T05:07:12.6571610Z Took   0.66 seconds
+2026-01-21T05:07:12.6572293Z ##[endgroup]
+2026-01-21T05:07:12.6572903Z ##[group]Extracting  Ruby
+2026-01-21T05:07:12.6610424Z [command]/usr/bin/tar -xz -C /opt/hostedtoolcache/Ruby/3.4.2 -f /home/runner/work/_temp/de7cdee8-06ea-45d2-87b6-b30507c81799
+2026-01-21T05:07:13.1880279Z Took   0.53 seconds
+2026-01-21T05:07:13.1882288Z ##[endgroup]
+2026-01-21T05:07:13.1883440Z ##[group]Print Ruby version
+2026-01-21T05:07:13.1904720Z [command]/opt/hostedtoolcache/Ruby/3.4.2/x64/bin/ruby --version
+2026-01-21T05:07:13.1978861Z ruby 3.4.2 (2025-02-15 revision d2930f8e7a) +PRISM [x86_64-linux]
+2026-01-21T05:07:13.1989569Z Took   0.01 seconds
+2026-01-21T05:07:13.1990614Z ##[endgroup]
+2026-01-21T05:07:13.1991807Z ##[group]Installing Bundler
+2026-01-21T05:07:13.1998775Z Using Bundler 2.6.2 from Gemfile.lock BUNDLED WITH 2.6.2
+2026-01-21T05:07:13.2003098Z [command]/opt/hostedtoolcache/Ruby/3.4.2/x64/bin/gem install bundler -v 2.6.2
+2026-01-21T05:07:13.6683416Z Successfully installed bundler-2.6.2
+2026-01-21T05:07:13.6684659Z 1 gem installed
+2026-01-21T05:07:13.6726850Z Took   0.47 seconds
+2026-01-21T05:07:13.6728033Z ##[endgroup]
+2026-01-21T05:07:13.6728774Z > bundle install
+2026-01-21T05:07:13.6733707Z Setting BUNDLER_VERSION=2.6.2 for "bundle config|lock" commands below to ensure Bundler 2.6.2 is used
+2026-01-21T05:07:13.6757888Z [command]/opt/hostedtoolcache/Ruby/3.4.2/x64/bin/bundle config set --local path /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager/vendor/bundle
+2026-01-21T05:07:13.7973745Z [command]/opt/hostedtoolcache/Ruby/3.4.2/x64/bin/bundle config set --local deployment true
+2026-01-21T05:07:13.9168364Z ##[group]Print lockfile
+2026-01-21T05:07:13.9184627Z [command]/usr/bin/cat Gemfile.lock
+2026-01-21T05:07:13.9218052Z GIT
+2026-01-21T05:07:13.9218664Z   remote: https://github.com/Chuwrite/annotate_models.git
+2026-01-21T05:07:13.9219299Z   revision: 1887c06c4376ab4b389c37082ce30a63f1e5ba24
+2026-01-21T05:07:13.9219778Z   branch: rails-8
+2026-01-21T05:07:13.9220088Z   specs:
+2026-01-21T05:07:13.9220359Z     annotate (3.2.0)
+2026-01-21T05:07:13.9220698Z       activerecord (>= 3.2, < 9.0)
+2026-01-21T05:07:13.9221088Z       rake (>= 10.4, < 14.0)
+2026-01-21T05:07:13.9221346Z 
+2026-01-21T05:07:13.9221450Z GIT
+2026-01-21T05:07:13.9221829Z   remote: https://github.com/slim-template/html2slim.git
+2026-01-21T05:07:13.9222405Z   revision: e92e6bb80570dce0c413a6ff01b858754845df24
+2026-01-21T05:07:13.9222859Z   specs:
+2026-01-21T05:07:13.9223127Z     html2slim (0.2.0)
+2026-01-21T05:07:13.9223450Z       nokogiri
+2026-01-21T05:07:13.9223632Z 
+2026-01-21T05:07:13.9223740Z GEM
+2026-01-21T05:07:13.9224031Z   remote: https://rubygems.org/
+2026-01-21T05:07:13.9224625Z   specs:
+2026-01-21T05:07:13.9224931Z     actioncable (8.0.2)
+2026-01-21T05:07:13.9225287Z       actionpack (= 8.0.2)
+2026-01-21T05:07:13.9225977Z       activesupport (= 8.0.2)
+2026-01-21T05:07:13.9226363Z       nio4r (~> 2.0)
+2026-01-21T05:07:13.9226706Z       websocket-driver (>= 0.6.1)
+2026-01-21T05:07:13.9227242Z       zeitwerk (~> 2.6)
+2026-01-21T05:07:13.9227595Z     actionmailbox (8.0.2)
+2026-01-21T05:07:13.9227962Z       actionpack (= 8.0.2)
+2026-01-21T05:07:13.9228329Z       activejob (= 8.0.2)
+2026-01-21T05:07:13.9229007Z       activerecord (= 8.0.2)
+2026-01-21T05:07:13.9229458Z       activestorage (= 8.0.2)
+2026-01-21T05:07:13.9229866Z       activesupport (= 8.0.2)
+2026-01-21T05:07:13.9230262Z       mail (>= 2.8.0)
+2026-01-21T05:07:13.9230609Z     actionmailer (8.0.2)
+2026-01-21T05:07:13.9230983Z       actionpack (= 8.0.2)
+2026-01-21T05:07:13.9231345Z       actionview (= 8.0.2)
+2026-01-21T05:07:13.9231670Z       activejob (= 8.0.2)
+2026-01-21T05:07:13.9232031Z       activesupport (= 8.0.2)
+2026-01-21T05:07:13.9232409Z       mail (>= 2.8.0)
+2026-01-21T05:07:13.9232769Z       rails-dom-testing (~> 2.2)
+2026-01-21T05:07:13.9233195Z     actionpack (8.0.2)
+2026-01-21T05:07:13.9233536Z       actionview (= 8.0.2)
+2026-01-21T05:07:13.9233912Z       activesupport (= 8.0.2)
+2026-01-21T05:07:13.9234289Z       nokogiri (>= 1.8.5)
+2026-01-21T05:07:13.9234867Z       rack (>= 2.2.4)
+2026-01-21T05:07:13.9235222Z       rack-session (>= 1.0.1)
+2026-01-21T05:07:13.9235579Z       rack-test (>= 0.6.3)
+2026-01-21T05:07:13.9235943Z       rails-dom-testing (~> 2.2)
+2026-01-21T05:07:13.9236332Z       rails-html-sanitizer (~> 1.6)
+2026-01-21T05:07:13.9236748Z       useragent (~> 0.16)
+2026-01-21T05:07:13.9237119Z     actiontext (8.0.2)
+2026-01-21T05:07:13.9237467Z       actionpack (= 8.0.2)
+2026-01-21T05:07:13.9237854Z       activerecord (= 8.0.2)
+2026-01-21T05:07:13.9238227Z       activestorage (= 8.0.2)
+2026-01-21T05:07:13.9238632Z       activesupport (= 8.0.2)
+2026-01-21T05:07:13.9239022Z       globalid (>= 0.6.0)
+2026-01-21T05:07:13.9239381Z       nokogiri (>= 1.8.5)
+2026-01-21T05:07:13.9239735Z     actionview (8.0.2)
+2026-01-21T05:07:13.9240110Z       activesupport (= 8.0.2)
+2026-01-21T05:07:13.9240515Z       builder (~> 3.1)
+2026-01-21T05:07:13.9240865Z       erubi (~> 1.11)
+2026-01-21T05:07:13.9241216Z       rails-dom-testing (~> 2.2)
+2026-01-21T05:07:13.9241638Z       rails-html-sanitizer (~> 1.6)
+2026-01-21T05:07:13.9242048Z     activejob (8.0.2)
+2026-01-21T05:07:13.9242413Z       activesupport (= 8.0.2)
+2026-01-21T05:07:13.9242827Z       globalid (>= 0.3.6)
+2026-01-21T05:07:13.9243283Z     activemodel (8.0.2)
+2026-01-21T05:07:13.9243697Z       activesupport (= 8.0.2)
+2026-01-21T05:07:13.9244099Z     activerecord (8.0.2)
+2026-01-21T05:07:13.9244745Z       activemodel (= 8.0.2)
+2026-01-21T05:07:13.9245125Z       activesupport (= 8.0.2)
+2026-01-21T05:07:13.9245484Z       timeout (>= 0.4.0)
+2026-01-21T05:07:13.9245827Z     activestorage (8.0.2)
+2026-01-21T05:07:13.9246171Z       actionpack (= 8.0.2)
+2026-01-21T05:07:13.9246508Z       activejob (= 8.0.2)
+2026-01-21T05:07:13.9246850Z       activerecord (= 8.0.2)
+2026-01-21T05:07:13.9247218Z       activesupport (= 8.0.2)
+2026-01-21T05:07:13.9247573Z       marcel (~> 1.0)
+2026-01-21T05:07:13.9247895Z     activesupport (8.0.2)
+2026-01-21T05:07:13.9248234Z       base64
+2026-01-21T05:07:13.9248555Z       benchmark (>= 0.3)
+2026-01-21T05:07:13.9249190Z       bigdecimal
+2026-01-21T05:07:13.9249550Z       concurrent-ruby (~> 1.0, >= 1.3.1)
+2026-01-21T05:07:13.9250034Z       connection_pool (>= 2.2.5)
+2026-01-21T05:07:13.9250483Z       drb
+2026-01-21T05:07:13.9250776Z       i18n (>= 1.6, < 2)
+2026-01-21T05:07:13.9251114Z       logger (>= 1.4.2)
+2026-01-21T05:07:13.9251470Z       minitest (>= 5.1)
+2026-01-21T05:07:13.9251811Z       securerandom (>= 0.3)
+2026-01-21T05:07:13.9252181Z       tzinfo (~> 2.0, >= 2.0.5)
+2026-01-21T05:07:13.9252552Z       uri (>= 0.13.1)
+2026-01-21T05:07:13.9252895Z     addressable (2.8.7)
+2026-01-21T05:07:13.9253274Z       public_suffix (>= 2.0.2, < 7.0)
+2026-01-21T05:07:13.9253707Z     ast (2.4.3)
+2026-01-21T05:07:13.9254037Z     aws-eventstream (1.3.2)
+2026-01-21T05:07:13.9255201Z     aws-partitions (1.1065.0)
+2026-01-21T05:07:13.9255611Z     aws-sdk-core (3.220.1)
+2026-01-21T05:07:13.9256014Z       aws-eventstream (~> 1, >= 1.3.0)
+2026-01-21T05:07:13.9256473Z       aws-partitions (~> 1, >= 1.992.0)
+2026-01-21T05:07:13.9256913Z       aws-sigv4 (~> 1.9)
+2026-01-21T05:07:13.9257269Z       base64
+2026-01-21T05:07:13.9257561Z       jmespath (~> 1, >= 1.6.1)
+2026-01-21T05:07:13.9258189Z     aws-sdk-kms (1.99.0)
+2026-01-21T05:07:13.9258591Z       aws-sdk-core (~> 3, >= 3.216.0)
+2026-01-21T05:07:13.9259028Z       aws-sigv4 (~> 1.5)
+2026-01-21T05:07:13.9259406Z     aws-sdk-s3 (1.182.0)
+2026-01-21T05:07:13.9259795Z       aws-sdk-core (~> 3, >= 3.216.0)
+2026-01-21T05:07:13.9260223Z       aws-sdk-kms (~> 1)
+2026-01-21T05:07:13.9260595Z       aws-sigv4 (~> 1.5)
+2026-01-21T05:07:13.9260959Z     aws-sdk-ses (1.82.0)
+2026-01-21T05:07:13.9261348Z       aws-sdk-core (~> 3, >= 3.216.0)
+2026-01-21T05:07:13.9261788Z       aws-sigv4 (~> 1.5)
+2026-01-21T05:07:13.9262154Z     aws-sigv4 (1.11.0)
+2026-01-21T05:07:13.9262549Z       aws-eventstream (~> 1, >= 1.0.2)
+2026-01-21T05:07:13.9262969Z     base64 (0.2.0)
+2026-01-21T05:07:13.9263282Z     bcrypt (3.1.20)
+2026-01-21T05:07:13.9263617Z     bcrypt_pbkdf (1.1.1)
+2026-01-21T05:07:13.9263977Z     benchmark (0.4.0)
+2026-01-21T05:07:13.9264324Z     bigdecimal (3.1.9)
+2026-01-21T05:07:13.9268325Z     bindex (0.8.1)
+2026-01-21T05:07:13.9268672Z     bootsnap (1.18.4)
+2026-01-21T05:07:13.9269039Z       msgpack (~> 1.2)
+2026-01-21T05:07:13.9269415Z     bootstrap5-kaminari-views (0.0.1)
+2026-01-21T05:07:13.9269862Z       kaminari (>= 0.13)
+2026-01-21T05:07:13.9270234Z       rails (>= 3.1)
+2026-01-21T05:07:13.9270571Z     brakeman (7.1.1)
+2026-01-21T05:07:13.9270904Z       racc
+2026-01-21T05:07:13.9271198Z     builder (3.3.0)
+2026-01-21T05:07:13.9271516Z     bullet (8.0.1)
+2026-01-21T05:07:13.9271863Z       activesupport (>= 3.0.0)
+2026-01-21T05:07:13.9272300Z       uniform_notifier (~> 1.11)
+2026-01-21T05:07:13.9272713Z     capybara (3.40.0)
+2026-01-21T05:07:13.9273036Z       addressable
+2026-01-21T05:07:13.9273348Z       matrix
+2026-01-21T05:07:13.9273655Z       mini_mime (>= 0.1.3)
+2026-01-21T05:07:13.9274028Z       nokogiri (~> 1.11)
+2026-01-21T05:07:13.9274725Z       rack (>= 1.6.0)
+2026-01-21T05:07:13.9275096Z       rack-test (>= 0.6.3)
+2026-01-21T05:07:13.9275481Z       regexp_parser (>= 1.5, < 3.0)
+2026-01-21T05:07:13.9275891Z       xpath (~> 3.2)
+2026-01-21T05:07:13.9276200Z     childprocess (5.1.0)
+2026-01-21T05:07:13.9276541Z       logger (~> 1.5)
+2026-01-21T05:07:13.9276879Z     concurrent-ruby (1.3.5)
+2026-01-21T05:07:13.9277277Z     connection_pool (2.5.0)
+2026-01-21T05:07:13.9277640Z     crass (1.0.6)
+2026-01-21T05:07:13.9277988Z     cssbundling-rails (1.4.3)
+2026-01-21T05:07:13.9278400Z       railties (>= 6.0.0)
+2026-01-21T05:07:13.9278755Z     csv (3.3.3)
+2026-01-21T05:07:13.9279060Z     date (3.4.1)
+2026-01-21T05:07:13.9279368Z     debug (1.10.0)
+2026-01-21T05:07:13.9279694Z       irb (~> 1.10)
+2026-01-21T05:07:13.9280029Z       reline (>= 0.3.8)
+2026-01-21T05:07:13.9280391Z     devise (4.9.4)
+2026-01-21T05:07:13.9280713Z       bcrypt (~> 3.0)
+2026-01-21T05:07:13.9281065Z       orm_adapter (~> 0.1)
+2026-01-21T05:07:13.9281441Z       railties (>= 4.1.0)
+2026-01-21T05:07:13.9281808Z       responders
+2026-01-21T05:07:13.9282126Z       warden (~> 1.2.3)
+2026-01-21T05:07:13.9282494Z     devise_invitable (2.0.10)
+2026-01-21T05:07:13.9282891Z       actionmailer (>= 5.0)
+2026-01-21T05:07:13.9283288Z       devise (>= 4.6)
+2026-01-21T05:07:13.9283647Z     diff-lcs (1.6.0)
+2026-01-21T05:07:13.9283987Z     docile (1.4.1)
+2026-01-21T05:07:13.9284318Z     dotenv (3.1.7)
+2026-01-21T05:07:13.9284953Z     drb (2.2.1)
+2026-01-21T05:07:13.9285283Z     ed25519 (1.3.0)
+2026-01-21T05:07:13.9285614Z     erubi (1.13.1)
+2026-01-21T05:07:13.9285932Z     et-orbi (1.2.11)
+2026-01-21T05:07:13.9286271Z       tzinfo
+2026-01-21T05:07:13.9286581Z     factory_bot (6.5.1)
+2026-01-21T05:07:13.9286955Z       activesupport (>= 6.1.0)
+2026-01-21T05:07:13.9287376Z     factory_bot_rails (6.4.4)
+2026-01-21T05:07:13.9288021Z       factory_bot (~> 6.5)
+2026-01-21T05:07:13.9288411Z       railties (>= 5.0.0)
+2026-01-21T05:07:13.9288768Z     faker (3.5.1)
+2026-01-21T05:07:13.9289105Z       i18n (>= 1.8.11, < 2)
+2026-01-21T05:07:13.9289486Z     faraday (2.12.2)
+2026-01-21T05:07:13.9289867Z       faraday-net_http (>= 2.0, < 3.5)
+2026-01-21T05:07:13.9290294Z       json
+2026-01-21T05:07:13.9290582Z       logger
+2026-01-21T05:07:13.9291103Z     faraday-net_http (3.4.0)
+2026-01-21T05:07:13.9291539Z       net-http (>= 0.5.0)
+2026-01-21T05:07:13.9291903Z     fugit (1.11.1)
+2026-01-21T05:07:13.9292238Z       et-orbi (~> 1, >= 1.2.11)
+2026-01-21T05:07:13.9292618Z       raabro (~> 1.4)
+2026-01-21T05:07:13.9292962Z     globalid (1.2.1)
+2026-01-21T05:07:13.9293328Z       activesupport (>= 6.1)
+2026-01-21T05:07:13.9293713Z     good_job (4.9.3)
+2026-01-21T05:07:13.9294053Z       activejob (>= 6.1.0)
+2026-01-21T05:07:13.9294620Z       activerecord (>= 6.1.0)
+2026-01-21T05:07:13.9295049Z       concurrent-ruby (>= 1.3.1)
+2026-01-21T05:07:13.9295473Z       fugit (>= 1.11.0)
+2026-01-21T05:07:13.9295826Z       railties (>= 6.1.0)
+2026-01-21T05:07:13.9296185Z       thor (>= 1.0.0)
+2026-01-21T05:07:13.9296562Z     google-cloud-env (2.2.2)
+2026-01-21T05:07:13.9297012Z       base64 (~> 0.2)
+2026-01-21T05:07:13.9297360Z       faraday (>= 1.0, < 3.a)
+2026-01-21T05:07:13.9297765Z     google-logging-utils (0.1.0)
+2026-01-21T05:07:13.9298186Z     googleauth (1.14.0)
+2026-01-21T05:07:13.9298547Z       faraday (>= 1.0, < 3.a)
+2026-01-21T05:07:13.9298928Z       google-cloud-env (~> 2.2)
+2026-01-21T05:07:13.9299326Z       google-logging-utils (~> 0.1)
+2026-01-21T05:07:13.9299725Z       jwt (>= 1.4, < 3.0)
+2026-01-21T05:07:13.9300059Z       multi_json (~> 1.11)
+2026-01-21T05:07:13.9300395Z       os (>= 0.9, < 2.0)
+2026-01-21T05:07:13.9300744Z       signet (>= 0.16, < 2.a)
+2026-01-21T05:07:13.9301099Z     i18n (1.14.7)
+2026-01-21T05:07:13.9301425Z       concurrent-ruby (~> 1.0)
+2026-01-21T05:07:13.9301815Z     importmap-rails (2.1.0)
+2026-01-21T05:07:13.9302205Z       actionpack (>= 6.0.0)
+2026-01-21T05:07:13.9302602Z       activesupport (>= 6.0.0)
+2026-01-21T05:07:13.9302996Z       railties (>= 6.0.0)
+2026-01-21T05:07:13.9303346Z     io-console (0.8.0)
+2026-01-21T05:07:13.9303663Z     irb (1.15.1)
+2026-01-21T05:07:13.9303967Z       pp (>= 0.6.0)
+2026-01-21T05:07:13.9304272Z       rdoc (>= 4.0.0)
+2026-01-21T05:07:13.9304900Z       reline (>= 0.4.2)
+2026-01-21T05:07:13.9305239Z     jbuilder (2.13.0)
+2026-01-21T05:07:13.9305565Z       actionview (>= 5.0.0)
+2026-01-21T05:07:13.9305924Z       activesupport (>= 5.0.0)
+2026-01-21T05:07:13.9306294Z     jmespath (1.6.2)
+2026-01-21T05:07:13.9306598Z     json (2.10.2)
+2026-01-21T05:07:13.9306895Z     jwt (2.10.1)
+2026-01-21T05:07:13.9307182Z       base64
+2026-01-21T05:07:13.9307455Z     kamal (2.5.3)
+2026-01-21T05:07:13.9307771Z       activesupport (>= 7.0)
+2026-01-21T05:07:13.9308125Z       base64 (~> 0.2)
+2026-01-21T05:07:13.9308451Z       bcrypt_pbkdf (~> 1.0)
+2026-01-21T05:07:13.9308814Z       concurrent-ruby (~> 1.2)
+2026-01-21T05:07:13.9309172Z       dotenv (~> 3.1)
+2026-01-21T05:07:13.9309476Z       ed25519 (~> 1.2)
+2026-01-21T05:07:13.9309781Z       net-ssh (~> 7.3)
+2026-01-21T05:07:13.9310104Z       sshkit (>= 1.23.0, < 2.0)
+2026-01-21T05:07:13.9310457Z       thor (~> 1.3)
+2026-01-21T05:07:13.9310758Z       zeitwerk (>= 2.6.18, < 3.0)
+2026-01-21T05:07:13.9311131Z     kaminari (1.2.2)
+2026-01-21T05:07:13.9311450Z       activesupport (>= 4.1.0)
+2026-01-21T05:07:13.9311832Z       kaminari-actionview (= 1.2.2)
+2026-01-21T05:07:13.9312255Z       kaminari-activerecord (= 1.2.2)
+2026-01-21T05:07:13.9312682Z       kaminari-core (= 1.2.2)
+2026-01-21T05:07:13.9313069Z     kaminari-actionview (1.2.2)
+2026-01-21T05:07:13.9313431Z       actionview
+2026-01-21T05:07:13.9313742Z       kaminari-core (= 1.2.2)
+2026-01-21T05:07:13.9314125Z     kaminari-activerecord (1.2.2)
+2026-01-21T05:07:13.9314681Z       activerecord
+2026-01-21T05:07:13.9314978Z       kaminari-core (= 1.2.2)
+2026-01-21T05:07:13.9315268Z     kaminari-core (1.2.2)
+2026-01-21T05:07:13.9315798Z     language_server-protocol (3.17.0.4)
+2026-01-21T05:07:13.9316175Z     launchy (3.1.1)
+2026-01-21T05:07:13.9316364Z       addressable (~> 2.8)
+2026-01-21T05:07:13.9316574Z       childprocess (~> 5.0)
+2026-01-21T05:07:13.9316785Z       logger (~> 1.6)
+2026-01-21T05:07:13.9316983Z     letter_opener (1.10.0)
+2026-01-21T05:07:13.9317189Z       launchy (>= 2.2, < 4)
+2026-01-21T05:07:13.9317594Z     letter_opener_web (3.0.0)
+2026-01-21T05:07:13.9317817Z       actionmailer (>= 6.1)
+2026-01-21T05:07:13.9318022Z       letter_opener (~> 1.9)
+2026-01-21T05:07:13.9318235Z       railties (>= 6.1)
+2026-01-21T05:07:13.9318429Z       rexml
+2026-01-21T05:07:13.9318597Z     lint_roller (1.1.0)
+2026-01-21T05:07:13.9318787Z     logger (1.6.6)
+2026-01-21T05:07:13.9319294Z     loofah (2.24.0)
+2026-01-21T05:07:13.9319610Z       crass (~> 1.0.2)
+2026-01-21T05:07:13.9319937Z       nokogiri (>= 1.12.0)
+2026-01-21T05:07:13.9320276Z     mail (2.8.1)
+2026-01-21T05:07:13.9320642Z       mini_mime (>= 0.1.1)
+2026-01-21T05:07:13.9321056Z       net-imap
+2026-01-21T05:07:13.9321456Z       net-pop
+2026-01-21T05:07:13.9321969Z       net-smtp
+2026-01-21T05:07:13.9322391Z     marcel (1.0.4)
+2026-01-21T05:07:13.9322766Z     matrix (0.4.2)
+2026-01-21T05:07:13.9323244Z     mini_mime (1.1.5)
+2026-01-21T05:07:13.9323708Z     minitest (5.25.5)
+2026-01-21T05:07:13.9324102Z     msgpack (1.8.0)
+2026-01-21T05:07:13.9324922Z     multi_json (1.15.0)
+2026-01-21T05:07:13.9325364Z     net-http (0.6.0)
+2026-01-21T05:07:13.9397164Z       uri
+2026-01-21T05:07:13.9397470Z     net-imap (0.5.6)
+2026-01-21T05:07:13.9397798Z       date
+2026-01-21T05:07:13.9398072Z       net-protocol
+2026-01-21T05:07:13.9398399Z     net-pop (0.1.2)
+2026-01-21T05:07:13.9398725Z       net-protocol
+2026-01-21T05:07:13.9399058Z     net-protocol (0.2.2)
+2026-01-21T05:07:13.9399413Z       timeout
+2026-01-21T05:07:13.9399696Z     net-scp (4.1.0)
+2026-01-21T05:07:13.9400013Z       net-ssh (>= 2.6.5, < 8.0.0)
+2026-01-21T05:07:13.9400522Z     net-sftp (4.0.0)
+2026-01-21T05:07:13.9400861Z       net-ssh (>= 5.0.0, < 8.0.0)
+2026-01-21T05:07:13.9401207Z     net-smtp (0.5.1)
+2026-01-21T05:07:13.9401485Z       net-protocol
+2026-01-21T05:07:13.9401773Z     net-ssh (7.3.0)
+2026-01-21T05:07:13.9402056Z     nio4r (2.7.4)
+2026-01-21T05:07:13.9402365Z     nokogiri (1.18.6-aarch64-linux-gnu)
+2026-01-21T05:07:13.9402744Z       racc (~> 1.4)
+2026-01-21T05:07:13.9403076Z     nokogiri (1.18.6-aarch64-linux-musl)
+2026-01-21T05:07:13.9403512Z       racc (~> 1.4)
+2026-01-21T05:07:13.9403838Z     nokogiri (1.18.6-arm-linux-gnu)
+2026-01-21T05:07:13.9404237Z       racc (~> 1.4)
+2026-01-21T05:07:13.9404777Z     nokogiri (1.18.6-arm-linux-musl)
+2026-01-21T05:07:13.9405159Z       racc (~> 1.4)
+2026-01-21T05:07:13.9405471Z     nokogiri (1.18.6-arm64-darwin)
+2026-01-21T05:07:13.9405849Z       racc (~> 1.4)
+2026-01-21T05:07:13.9406184Z     nokogiri (1.18.6-x86_64-linux-gnu)
+2026-01-21T05:07:13.9406420Z       racc (~> 1.4)
+2026-01-21T05:07:13.9406606Z     nokogiri (1.18.6-x86_64-linux-musl)
+2026-01-21T05:07:13.9406855Z       racc (~> 1.4)
+2026-01-21T05:07:13.9407046Z     orm_adapter (0.5.0)
+2026-01-21T05:07:13.9407247Z     os (1.1.4)
+2026-01-21T05:07:13.9407511Z     ostruct (0.6.1)
+2026-01-21T05:07:13.9407694Z     parallel (1.26.3)
+2026-01-21T05:07:13.9407892Z     parser (3.3.8.0)
+2026-01-21T05:07:13.9408067Z       ast (~> 2.4.1)
+2026-01-21T05:07:13.9408243Z       racc
+2026-01-21T05:07:13.9408412Z     pg (1.5.9)
+2026-01-21T05:07:13.9408577Z     pp (0.6.2)
+2026-01-21T05:07:13.9408750Z       prettyprint
+2026-01-21T05:07:13.9408933Z     prettyprint (0.2.0)
+2026-01-21T05:07:13.9409131Z     prism (1.4.0)
+2026-01-21T05:07:13.9409303Z     propshaft (1.1.0)
+2026-01-21T05:07:13.9409498Z       actionpack (>= 7.0.0)
+2026-01-21T05:07:13.9409714Z       activesupport (>= 7.0.0)
+2026-01-21T05:07:13.9409923Z       rack
+2026-01-21T05:07:13.9410095Z       railties (>= 7.0.0)
+2026-01-21T05:07:13.9410295Z     psych (5.2.3)
+2026-01-21T05:07:13.9410480Z       date
+2026-01-21T05:07:13.9410642Z       stringio
+2026-01-21T05:07:13.9411091Z     public_suffix (6.0.1)
+2026-01-21T05:07:13.9411299Z     puma (6.6.0)
+2026-01-21T05:07:13.9411472Z       nio4r (~> 2.0)
+2026-01-21T05:07:13.9411660Z     raabro (1.4.0)
+2026-01-21T05:07:13.9411839Z     racc (1.8.1)
+2026-01-21T05:07:13.9412002Z     rack (3.1.12)
+2026-01-21T05:07:13.9412187Z     rack-session (2.1.0)
+2026-01-21T05:07:13.9412385Z       base64 (>= 0.1.0)
+2026-01-21T05:07:13.9412690Z       rack (>= 3.0.0)
+2026-01-21T05:07:13.9412884Z     rack-test (2.2.0)
+2026-01-21T05:07:13.9413064Z       rack (>= 1.3)
+2026-01-21T05:07:13.9413244Z     rackup (2.2.1)
+2026-01-21T05:07:13.9413420Z       rack (>= 3)
+2026-01-21T05:07:13.9413595Z     rails (8.0.2)
+2026-01-21T05:07:13.9413782Z       actioncable (= 8.0.2)
+2026-01-21T05:07:13.9413996Z       actionmailbox (= 8.0.2)
+2026-01-21T05:07:13.9414218Z       actionmailer (= 8.0.2)
+2026-01-21T05:07:13.9414640Z       actionpack (= 8.0.2)
+2026-01-21T05:07:13.9414856Z       actiontext (= 8.0.2)
+2026-01-21T05:07:13.9415061Z       actionview (= 8.0.2)
+2026-01-21T05:07:13.9415260Z       activejob (= 8.0.2)
+2026-01-21T05:07:13.9415821Z       activemodel (= 8.0.2)
+2026-01-21T05:07:13.9416194Z       activerecord (= 8.0.2)
+2026-01-21T05:07:13.9416589Z       activestorage (= 8.0.2)
+2026-01-21T05:07:13.9416995Z       activesupport (= 8.0.2)
+2026-01-21T05:07:13.9417358Z       bundler (>= 1.15.0)
+2026-01-21T05:07:13.9417728Z       railties (= 8.0.2)
+2026-01-21T05:07:13.9418104Z     rails-controller-testing (1.0.5)
+2026-01-21T05:07:13.9418554Z       actionpack (>= 5.0.1.rc1)
+2026-01-21T05:07:13.9418795Z       actionview (>= 5.0.1.rc1)
+2026-01-21T05:07:13.9419014Z       activesupport (>= 5.0.1.rc1)
+2026-01-21T05:07:13.9419260Z     rails-dom-testing (2.2.0)
+2026-01-21T05:07:13.9419483Z       activesupport (>= 5.0.0)
+2026-01-21T05:07:13.9419786Z       minitest
+2026-01-21T05:07:13.9419974Z       nokogiri (>= 1.6)
+2026-01-21T05:07:13.9420184Z     rails-html-sanitizer (1.6.2)
+2026-01-21T05:07:13.9420413Z       loofah (~> 2.21)
+2026-01-21T05:07:13.9420796Z       nokogiri (>= 1.15.7, != 1.16.7, != 1.16.6, != 1.16.5, != 1.16.4, != 1.16.3, != 1.16.2, != 1.16.1, != 1.16.0.rc1, != 1.16.0)
+2026-01-21T05:07:13.9421225Z     railties (8.0.2)
+2026-01-21T05:07:13.9421428Z       actionpack (= 8.0.2)
+2026-01-21T05:07:13.9421648Z       activesupport (= 8.0.2)
+2026-01-21T05:07:13.9421860Z       irb (~> 1.13)
+2026-01-21T05:07:13.9422042Z       rackup (>= 1.0.0)
+2026-01-21T05:07:13.9422231Z       rake (>= 12.2)
+2026-01-21T05:07:13.9422414Z       thor (~> 1.0, >= 1.2.2)
+2026-01-21T05:07:13.9422612Z       zeitwerk (~> 2.6)
+2026-01-21T05:07:13.9422801Z     rainbow (3.1.1)
+2026-01-21T05:07:13.9422975Z     rake (13.2.1)
+2026-01-21T05:07:13.9423145Z     ransack (4.3.0)
+2026-01-21T05:07:13.9423329Z       activerecord (>= 6.1.5)
+2026-01-21T05:07:13.9423540Z       activesupport (>= 6.1.5)
+2026-01-21T05:07:13.9423752Z       i18n
+2026-01-21T05:07:13.9423916Z     rdoc (6.13.0)
+2026-01-21T05:07:13.9424089Z       psych (>= 4.0.0)
+2026-01-21T05:07:13.9424286Z     regexp_parser (2.10.0)
+2026-01-21T05:07:13.9424775Z     reline (0.6.0)
+2026-01-21T05:07:13.9424971Z       io-console (~> 0.5)
+2026-01-21T05:07:13.9425176Z     responders (3.1.1)
+2026-01-21T05:07:13.9425369Z       actionpack (>= 5.2)
+2026-01-21T05:07:13.9425567Z       railties (>= 5.2)
+2026-01-21T05:07:13.9425748Z     rexml (3.4.1)
+2026-01-21T05:07:13.9425925Z     rolify (6.0.1)
+2026-01-21T05:07:13.9426101Z     roo (2.10.1)
+2026-01-21T05:07:13.9426277Z       nokogiri (~> 1)
+2026-01-21T05:07:13.9426473Z       rubyzip (>= 1.3.0, < 3.0.0)
+2026-01-21T05:07:13.9426690Z     rspec-core (3.13.3)
+2026-01-21T05:07:13.9426896Z       rspec-support (~> 3.13.0)
+2026-01-21T05:07:13.9427127Z     rspec-expectations (3.13.3)
+2026-01-21T05:07:13.9427352Z       diff-lcs (>= 1.2.0, < 2.0)
+2026-01-21T05:07:13.9427577Z       rspec-support (~> 3.13.0)
+2026-01-21T05:07:13.9427791Z     rspec-mocks (3.13.2)
+2026-01-21T05:07:13.9427999Z       diff-lcs (>= 1.2.0, < 2.0)
+2026-01-21T05:07:13.9428220Z       rspec-support (~> 3.13.0)
+2026-01-21T05:07:13.9428429Z     rspec-rails (7.1.1)
+2026-01-21T05:07:13.9428922Z       actionpack (>= 7.0)
+2026-01-21T05:07:13.9429125Z       activesupport (>= 7.0)
+2026-01-21T05:07:13.9429335Z       railties (>= 7.0)
+2026-01-21T05:07:13.9429530Z       rspec-core (~> 3.13)
+2026-01-21T05:07:13.9429744Z       rspec-expectations (~> 3.13)
+2026-01-21T05:07:13.9429980Z       rspec-mocks (~> 3.13)
+2026-01-21T05:07:13.9430190Z       rspec-support (~> 3.13)
+2026-01-21T05:07:13.9430515Z     rspec-support (3.13.2)
+2026-01-21T05:07:13.9430726Z     rubocop (1.74.0)
+2026-01-21T05:07:13.9430904Z       json (~> 2.3)
+2026-01-21T05:07:13.9431112Z       language_server-protocol (~> 3.17.0.2)
+2026-01-21T05:07:13.9431370Z       lint_roller (~> 1.1.0)
+2026-01-21T05:07:13.9431584Z       parallel (~> 1.10)
+2026-01-21T05:07:13.9431787Z       parser (>= 3.3.0.2)
+2026-01-21T05:07:13.9431984Z       rainbow (>= 2.2.2, < 4.0)
+2026-01-21T05:07:13.9432211Z       regexp_parser (>= 2.9.3, < 3.0)
+2026-01-21T05:07:13.9432452Z       rubocop-ast (>= 1.38.0, < 2.0)
+2026-01-21T05:07:13.9432685Z       ruby-progressbar (~> 1.7)
+2026-01-21T05:07:13.9432931Z       unicode-display_width (>= 2.4.0, < 4.0)
+2026-01-21T05:07:13.9433180Z     rubocop-ast (1.44.1)
+2026-01-21T05:07:13.9433381Z       parser (>= 3.3.7.2)
+2026-01-21T05:07:13.9433577Z       prism (~> 1.4)
+2026-01-21T05:07:13.9433767Z     rubocop-factory_bot (2.27.1)
+2026-01-21T05:07:13.9433993Z       lint_roller (~> 1.1)
+2026-01-21T05:07:13.9434196Z       rubocop (~> 1.72, >= 1.72.1)
+2026-01-21T05:07:13.9434644Z     rubocop-performance (1.24.0)
+2026-01-21T05:07:13.9434873Z       lint_roller (~> 1.1)
+2026-01-21T05:07:13.9435071Z       rubocop (>= 1.72.1, < 2.0)
+2026-01-21T05:07:13.9435290Z       rubocop-ast (>= 1.38.0, < 2.0)
+2026-01-21T05:07:13.9435515Z     rubocop-rails (2.30.3)
+2026-01-21T05:07:13.9435724Z       activesupport (>= 4.2.0)
+2026-01-21T05:07:13.9435946Z       lint_roller (~> 1.1)
+2026-01-21T05:07:13.9436141Z       rack (>= 1.1)
+2026-01-21T05:07:13.9436326Z       rubocop (>= 1.72.1, < 2.0)
+2026-01-21T05:07:13.9436542Z       rubocop-ast (>= 1.38.0, < 2.0)
+2026-01-21T05:07:13.9436792Z     rubocop-rails-omakase (1.1.0)
+2026-01-21T05:07:13.9437023Z       rubocop (>= 1.72)
+2026-01-21T05:07:13.9437226Z       rubocop-performance (>= 1.24)
+2026-01-21T05:07:13.9437470Z       rubocop-rails (>= 2.30)
+2026-01-21T05:07:13.9437681Z     rubocop-rake (0.7.1)
+2026-01-21T05:07:13.9437883Z       lint_roller (~> 1.1)
+2026-01-21T05:07:13.9438086Z       rubocop (>= 1.72.1)
+2026-01-21T05:07:13.9438286Z     rubocop-rspec (3.5.0)
+2026-01-21T05:07:13.9438490Z       lint_roller (~> 1.1)
+2026-01-21T05:07:13.9438693Z       rubocop (~> 1.72, >= 1.72.1)
+2026-01-21T05:07:13.9438909Z     rubocop-slim (0.2.8)
+2026-01-21T05:07:13.9439109Z       rubocop (~> 1.45)
+2026-01-21T05:07:13.9439291Z       slimi (~> 0.7)
+2026-01-21T05:07:13.9439490Z     ruby-progressbar (1.13.0)
+2026-01-21T05:07:13.9439704Z     rubyzip (2.4.1)
+2026-01-21T05:07:13.9439922Z     securerandom (0.4.1)
+2026-01-21T05:07:13.9440135Z     selenium-webdriver (4.30.1)
+2026-01-21T05:07:13.9440357Z       base64 (~> 0.2)
+2026-01-21T05:07:13.9440551Z       logger (~> 1.4)
+2026-01-21T05:07:13.9440738Z       rexml (~> 3.2, >= 3.2.5)
+2026-01-21T05:07:13.9440943Z       rubyzip (>= 1.2.2, < 3.0)
+2026-01-21T05:07:13.9441155Z       websocket (~> 1.0)
+2026-01-21T05:07:13.9441340Z     signet (0.19.0)
+2026-01-21T05:07:13.9441528Z       addressable (~> 2.8)
+2026-01-21T05:07:13.9441738Z       faraday (>= 0.17.5, < 3.a)
+2026-01-21T05:07:13.9441950Z       jwt (>= 1.5, < 3.0)
+2026-01-21T05:07:13.9442146Z       multi_json (~> 1.10)
+2026-01-21T05:07:13.9442343Z     simple_form (5.3.1)
+2026-01-21T05:07:13.9442545Z       actionpack (>= 5.2)
+2026-01-21T05:07:13.9442751Z       activemodel (>= 5.2)
+2026-01-21T05:07:13.9442947Z     simplecov (0.22.0)
+2026-01-21T05:07:13.9443137Z       docile (~> 1.1)
+2026-01-21T05:07:13.9443325Z       simplecov-html (~> 0.11)
+2026-01-21T05:07:13.9443555Z       simplecov_json_formatter (~> 0.1)
+2026-01-21T05:07:13.9443803Z     simplecov-html (0.13.1)
+2026-01-21T05:07:13.9444019Z     simplecov_json_formatter (0.1.4)
+2026-01-21T05:07:13.9444534Z     slim (5.2.1)
+2026-01-21T05:07:13.9444759Z       temple (~> 0.10.0)
+2026-01-21T05:07:13.9444952Z       tilt (>= 2.1.0)
+2026-01-21T05:07:13.9445134Z     slimi (0.7.5)
+2026-01-21T05:07:13.9445303Z       temple
+2026-01-21T05:07:13.9445466Z       thor
+2026-01-21T05:07:13.9445620Z       tilt
+2026-01-21T05:07:13.9445787Z     solid_cable (3.0.7)
+2026-01-21T05:07:13.9446104Z       actioncable (>= 7.2)
+2026-01-21T05:07:13.9446306Z       activejob (>= 7.2)
+2026-01-21T05:07:13.9446504Z       activerecord (>= 7.2)
+2026-01-21T05:07:13.9446702Z       railties (>= 7.2)
+2026-01-21T05:07:13.9446892Z     solid_cache (1.0.7)
+2026-01-21T05:07:13.9447083Z       activejob (>= 7.2)
+2026-01-21T05:07:13.9447276Z       activerecord (>= 7.2)
+2026-01-21T05:07:13.9447480Z       railties (>= 7.2)
+2026-01-21T05:07:13.9447666Z     solid_queue (1.1.4)
+2026-01-21T05:07:13.9447858Z       activejob (>= 7.1)
+2026-01-21T05:07:13.9448059Z       activerecord (>= 7.1)
+2026-01-21T05:07:13.9448266Z       concurrent-ruby (>= 1.3.1)
+2026-01-21T05:07:13.9448491Z       fugit (~> 1.11.0)
+2026-01-21T05:07:13.9448671Z       railties (>= 7.1)
+2026-01-21T05:07:13.9448857Z       thor (~> 1.3.1)
+2026-01-21T05:07:13.9449038Z     sshkit (1.24.0)
+2026-01-21T05:07:13.9449205Z       base64
+2026-01-21T05:07:13.9449366Z       logger
+2026-01-21T05:07:13.9449532Z       net-scp (>= 1.1.2)
+2026-01-21T05:07:13.9449730Z       net-sftp (>= 2.1.2)
+2026-01-21T05:07:13.9449932Z       net-ssh (>= 2.8.0)
+2026-01-21T05:07:13.9450115Z       ostruct
+2026-01-21T05:07:13.9450298Z     stimulus-rails (1.3.4)
+2026-01-21T05:07:13.9450498Z       railties (>= 6.0.0)
+2026-01-21T05:07:13.9450695Z     stringio (3.1.6)
+2026-01-21T05:07:13.9450886Z     temple (0.10.3)
+2026-01-21T05:07:13.9451057Z     thor (1.3.2)
+2026-01-21T05:07:13.9451233Z     thruster (0.1.12)
+2026-01-21T05:07:13.9451428Z     thruster (0.1.12-aarch64-linux)
+2026-01-21T05:07:13.9451671Z     thruster (0.1.12-arm64-darwin)
+2026-01-21T05:07:13.9451901Z     thruster (0.1.12-x86_64-linux)
+2026-01-21T05:07:13.9452125Z     tilt (2.6.0)
+2026-01-21T05:07:13.9452301Z     timeout (0.4.3)
+2026-01-21T05:07:13.9452489Z     turbo-rails (2.0.13)
+2026-01-21T05:07:13.9452689Z       actionpack (>= 7.1.0)
+2026-01-21T05:07:13.9452899Z       railties (>= 7.1.0)
+2026-01-21T05:07:13.9453091Z     tzinfo (2.0.6)
+2026-01-21T05:07:13.9453282Z       concurrent-ruby (~> 1.0)
+2026-01-21T05:07:13.9453509Z     unicode-display_width (3.1.4)
+2026-01-21T05:07:13.9453744Z       unicode-emoji (~> 4.0, >= 4.0.4)
+2026-01-21T05:07:13.9453981Z     unicode-emoji (4.0.4)
+2026-01-21T05:07:13.9454183Z     uniform_notifier (1.16.0)
+2026-01-21T05:07:13.9454552Z     uri (1.0.3)
+2026-01-21T05:07:13.9454808Z     useragent (0.16.11)
+2026-01-21T05:07:13.9454997Z     warden (1.2.9)
+2026-01-21T05:07:13.9455178Z       rack (>= 2.0.9)
+2026-01-21T05:07:13.9455362Z     web-console (4.2.1)
+2026-01-21T05:07:13.9455562Z       actionview (>= 6.0.0)
+2026-01-21T05:07:13.9455771Z       activemodel (>= 6.0.0)
+2026-01-21T05:07:13.9455975Z       bindex (>= 0.4.0)
+2026-01-21T05:07:13.9456169Z       railties (>= 6.0.0)
+2026-01-21T05:07:13.9456363Z     websocket (1.2.11)
+2026-01-21T05:07:13.9456567Z     websocket-driver (0.7.7)
+2026-01-21T05:07:13.9456772Z       base64
+2026-01-21T05:07:13.9456955Z       websocket-extensions (>= 0.1.0)
+2026-01-21T05:07:13.9457207Z     websocket-extensions (0.1.5)
+2026-01-21T05:07:13.9457427Z     xpath (3.2.0)
+2026-01-21T05:07:13.9457612Z       nokogiri (~> 1.8)
+2026-01-21T05:07:13.9457805Z     zeitwerk (2.7.2)
+2026-01-21T05:07:13.9457923Z 
+2026-01-21T05:07:13.9457998Z PLATFORMS
+2026-01-21T05:07:13.9458168Z   aarch64-linux
+2026-01-21T05:07:13.9458341Z   aarch64-linux-gnu
+2026-01-21T05:07:13.9458526Z   aarch64-linux-musl
+2026-01-21T05:07:13.9458710Z   arm-linux-gnu
+2026-01-21T05:07:13.9458876Z   arm-linux-musl
+2026-01-21T05:07:13.9459047Z   arm64-darwin-23
+2026-01-21T05:07:13.9459217Z   arm64-darwin-24
+2026-01-21T05:07:13.9459398Z   arm64-darwin-25
+2026-01-21T05:07:13.9459578Z   x86_64-linux
+2026-01-21T05:07:13.9459747Z   x86_64-linux-gnu
+2026-01-21T05:07:13.9460059Z   x86_64-linux-musl
+2026-01-21T05:07:13.9460170Z 
+2026-01-21T05:07:13.9460246Z DEPENDENCIES
+2026-01-21T05:07:13.9460418Z   annotate!
+2026-01-21T05:07:13.9460591Z   aws-sdk-s3
+2026-01-21T05:07:13.9460756Z   aws-sdk-ses
+2026-01-21T05:07:13.9460923Z   bootsnap
+2026-01-21T05:07:13.9461098Z   bootstrap5-kaminari-views
+2026-01-21T05:07:13.9461313Z   brakeman
+2026-01-21T05:07:13.9461469Z   bullet
+2026-01-21T05:07:13.9461723Z   capybara
+2026-01-21T05:07:13.9461891Z   cssbundling-rails
+2026-01-21T05:07:13.9462065Z   csv
+2026-01-21T05:07:13.9462220Z   debug
+2026-01-21T05:07:13.9462373Z   devise
+2026-01-21T05:07:13.9462531Z   devise_invitable
+2026-01-21T05:07:13.9462719Z   factory_bot_rails
+2026-01-21T05:07:13.9462889Z   faker
+2026-01-21T05:07:13.9463044Z   good_job
+2026-01-21T05:07:13.9463204Z   googleauth
+2026-01-21T05:07:13.9463365Z   html2slim!
+2026-01-21T05:07:13.9463536Z   importmap-rails
+2026-01-21T05:07:13.9463709Z   jbuilder
+2026-01-21T05:07:13.9463867Z   kamal
+2026-01-21T05:07:13.9464024Z   kaminari
+2026-01-21T05:07:13.9464187Z   letter_opener_web
+2026-01-21T05:07:13.9464541Z   pg (~> 1.1)
+2026-01-21T05:07:13.9464747Z   propshaft
+2026-01-21T05:07:13.9464915Z   puma (>= 5.0)
+2026-01-21T05:07:13.9465089Z   rails (~> 8.0.2)
+2026-01-21T05:07:13.9465279Z   rails-controller-testing
+2026-01-21T05:07:13.9465489Z   ransack
+2026-01-21T05:07:13.9465641Z   rolify
+2026-01-21T05:07:13.9465796Z   roo
+2026-01-21T05:07:13.9465958Z   rspec-rails
+2026-01-21T05:07:13.9466120Z   rubocop
+2026-01-21T05:07:13.9466292Z   rubocop-factory_bot
+2026-01-21T05:07:13.9466490Z   rubocop-performance
+2026-01-21T05:07:13.9466689Z   rubocop-rails
+2026-01-21T05:07:13.9466879Z   rubocop-rails-omakase
+2026-01-21T05:07:13.9467077Z   rubocop-rake
+2026-01-21T05:07:13.9467256Z   rubocop-rspec
+2026-01-21T05:07:13.9467426Z   rubocop-slim
+2026-01-21T05:07:13.9467605Z   selenium-webdriver
+2026-01-21T05:07:13.9467793Z   simple_form
+2026-01-21T05:07:13.9467960Z   simplecov
+2026-01-21T05:07:13.9468120Z   slim
+2026-01-21T05:07:13.9468271Z   solid_cable
+2026-01-21T05:07:13.9468442Z   solid_cache
+2026-01-21T05:07:13.9468598Z   solid_queue
+2026-01-21T05:07:13.9468763Z   stimulus-rails
+2026-01-21T05:07:13.9468936Z   thruster
+2026-01-21T05:07:13.9469089Z   turbo-rails
+2026-01-21T05:07:13.9469250Z   tzinfo-data
+2026-01-21T05:07:13.9469406Z   web-console
+2026-01-21T05:07:13.9469505Z 
+2026-01-21T05:07:13.9469571Z BUNDLED WITH
+2026-01-21T05:07:13.9469736Z    2.6.2
+2026-01-21T05:07:13.9470229Z ##[endgroup]
+2026-01-21T05:07:13.9471302Z Cache key: setup-ruby-bundler-cache-v6-ubuntu-24.04-x64-ruby-3.4.2-wd-/home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager-with--without--only--Gemfile.lock-23158416ca02e043bf43fb3ce4f4f53514e9fbc63e0f5ffeae12cafd72fd8c2c
+2026-01-21T05:07:14.0350071Z Cache hit for: setup-ruby-bundler-cache-v6-ubuntu-24.04-x64-ruby-3.4.2-wd-/home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager-with--without--only--Gemfile.lock-23158416ca02e043bf43fb3ce4f4f53514e9fbc63e0f5ffeae12cafd72fd8c2c
+2026-01-21T05:07:15.0556868Z Received 88403049 of 88403049 (100.0%), 97.0 MBs/sec
+2026-01-21T05:07:15.0559465Z Cache Size: ~84 MB (88403049 B)
+2026-01-21T05:07:15.0676360Z [command]/usr/bin/tar -xf /home/runner/work/_temp/5f20f23c-c56e-4ab5-94af-824a665c9371/cache.tzst -P -C /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager --use-compress-program unzstd
+2026-01-21T05:07:15.9028902Z Cache restored successfully
+2026-01-21T05:07:15.9204811Z Found cache for key: setup-ruby-bundler-cache-v6-ubuntu-24.04-x64-ruby-3.4.2-wd-/home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager-with--without--only--Gemfile.lock-23158416ca02e043bf43fb3ce4f4f53514e9fbc63e0f5ffeae12cafd72fd8c2c
+2026-01-21T05:07:15.9221099Z [command]/opt/hostedtoolcache/Ruby/3.4.2/x64/bin/bundle install --jobs 2
+2026-01-21T05:07:16.3102060Z Bundle complete! 52 Gemfile dependencies, 184 gems now installed.
+2026-01-21T05:07:16.3105191Z Bundled gems are installed into `./vendor/bundle`
+2026-01-21T05:07:16.3109273Z 2 installed gems you directly depend on are looking for funding.
+2026-01-21T05:07:16.3111839Z   Run `bundle fund` for details
+2026-01-21T05:07:16.3250049Z Took   2.65 seconds
+2026-01-21T05:07:16.3383643Z ##[group]Run bin/rails db:create
+2026-01-21T05:07:16.3383970Z [36;1mbin/rails db:create[0m
+2026-01-21T05:07:16.3384205Z [36;1mbin/rails db:migrate[0m
+2026-01-21T05:07:16.3384735Z [36;1m  [0m
+2026-01-21T05:07:16.3418208Z shell: /usr/bin/bash -e {0}
+2026-01-21T05:07:16.3418452Z env:
+2026-01-21T05:07:16.3418630Z   RAILS_ENV: test
+2026-01-21T05:07:16.3419066Z   DATABASE_URL: ***localhost:5432
+2026-01-21T05:07:16.3419382Z   RAILS_MASTER_KEY: ***
+2026-01-21T05:07:16.3419605Z ##[endgroup]
+2026-01-21T05:07:21.9081716Z Created database 'pj_skyperfectv_llm_idol_manager_test'
+2026-01-21T05:07:24.5693534Z ##[group]Run rm -rf coverage
+2026-01-21T05:07:24.5694064Z [36;1mrm -rf coverage[0m
+2026-01-21T05:07:24.5694786Z [36;1mbin/bundle exec rspec[0m
+2026-01-21T05:07:24.5742234Z shell: /usr/bin/bash -e {0}
+2026-01-21T05:07:24.5742651Z env:
+2026-01-21T05:07:24.5742938Z   RAILS_ENV: test
+2026-01-21T05:07:24.5743609Z   DATABASE_URL: ***localhost:5432
+2026-01-21T05:07:24.5744157Z   RAILS_MASTER_KEY: ***
+2026-01-21T05:07:24.5745144Z ##[endgroup]
+2026-01-21T05:07:27.9182867Z /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager/vendor/bundle/ruby/3.4.0/gems/activerecord-8.0.2/lib/active_record/associations.rb:1877: warning: already initialized constant User::HABTM_Roles
+2026-01-21T05:07:27.9186774Z /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager/vendor/bundle/ruby/3.4.0/gems/activerecord-8.0.2/lib/active_record/associations.rb:1877: warning: previous definition of HABTM_Roles was here
+2026-01-21T05:07:31.4358425Z FFFFF.FFFFFFFFFFFFFFFFFFFFF.FFFFFFFFFFF*.......wget を使用して HTML を取得します...
+2026-01-21T05:07:32.4228172Z wgetでHTML取得成功（61065 bytes）
+2026-01-21T05:07:32.4283432Z グループ名一覧（17件）:
+2026-01-21T05:07:32.4285217Z ・AKB48
+2026-01-21T05:07:32.4286774Z ・SKE48
+2026-01-21T05:07:32.4287124Z ・NMB48
+2026-01-21T05:07:32.4287397Z ・HKT48
+2026-01-21T05:07:32.4287676Z ・NGT48
+2026-01-21T05:07:32.4287985Z ・STU48
+2026-01-21T05:07:32.4288293Z ・乃木坂46
+2026-01-21T05:07:32.4288566Z ・櫻坂46
+2026-01-21T05:07:32.4288836Z ・日向坂46
+2026-01-21T05:07:32.4289130Z ・僕が見たかった青空
+2026-01-21T05:07:32.4289421Z ・JKT48
+2026-01-21T05:07:32.4289699Z ・BNK48
+2026-01-21T05:07:32.4289967Z ・MNL48
+2026-01-21T05:07:32.4290247Z ・TSH48
+2026-01-21T05:07:32.4290541Z ・TPE48
+2026-01-21T05:07:32.4290817Z ・CGM48
+2026-01-21T05:07:32.4291082Z ・KLP48
+2026-01-21T05:07:32.4431430Z .wget を使用して HTML を取得します...
+2026-01-21T05:07:33.1688193Z wgetでHTML取得成功（61065 bytes）
+2026-01-21T05:07:33.1743532Z グループ名一覧（17件）:
+2026-01-21T05:07:33.1745132Z ・AKB48
+2026-01-21T05:07:33.1745436Z ・SKE48
+2026-01-21T05:07:33.1745782Z ・NMB48
+2026-01-21T05:07:33.1746073Z ・HKT48
+2026-01-21T05:07:33.1746358Z ・NGT48
+2026-01-21T05:07:33.1746640Z ・STU48
+2026-01-21T05:07:33.1746924Z ・乃木坂46
+2026-01-21T05:07:33.1747176Z ・櫻坂46
+2026-01-21T05:07:33.1747433Z ・日向坂46
+2026-01-21T05:07:33.1747741Z ・僕が見たかった青空
+2026-01-21T05:07:33.1748014Z ・JKT48
+2026-01-21T05:07:33.1748278Z ・BNK48
+2026-01-21T05:07:33.1748549Z ・MNL48
+2026-01-21T05:07:33.1748815Z ・TSH48
+2026-01-21T05:07:33.1749074Z ・TPE48
+2026-01-21T05:07:33.1749336Z ・CGM48
+2026-01-21T05:07:33.1749603Z ・KLP48
+2026-01-21T05:07:33.1958565Z .wget を使用して HTML を取得します...
+2026-01-21T05:07:33.8875670Z wgetでHTML取得成功（61065 bytes）
+2026-01-21T05:07:33.8914161Z グループ名一覧（17件）:
+2026-01-21T05:07:33.8915499Z ・AKB48
+2026-01-21T05:07:33.8917278Z ・SKE48
+2026-01-21T05:07:33.8918401Z ・NMB48
+2026-01-21T05:07:33.8918670Z ・HKT48
+2026-01-21T05:07:33.8918932Z ・NGT48
+2026-01-21T05:07:33.8919208Z ・STU48
+2026-01-21T05:07:33.8919504Z ・乃木坂46
+2026-01-21T05:07:33.8919816Z ・櫻坂46
+2026-01-21T05:07:33.8920126Z ・日向坂46
+2026-01-21T05:07:33.8920479Z ・僕が見たかった青空
+2026-01-21T05:07:33.8920761Z ・JKT48
+2026-01-21T05:07:33.8921041Z ・BNK48
+2026-01-21T05:07:33.8921325Z ・MNL48
+2026-01-21T05:07:33.8921600Z ・TSH48
+2026-01-21T05:07:33.8921887Z ・TPE48
+2026-01-21T05:07:33.8922159Z ・CGM48
+2026-01-21T05:07:33.8922829Z ・KLP48
+2026-01-21T05:07:33.9167815Z .wget を使用して HTML を取得します...
+2026-01-21T05:07:34.6792316Z wgetでHTML取得成功（61065 bytes）
+2026-01-21T05:07:34.6837862Z グループ名一覧（17件）:
+2026-01-21T05:07:34.6838754Z ・AKB48
+2026-01-21T05:07:34.6839490Z ・SKE48
+2026-01-21T05:07:34.6840012Z ・NMB48
+2026-01-21T05:07:34.6840681Z ・HKT48
+2026-01-21T05:07:34.6841105Z ・NGT48
+2026-01-21T05:07:34.6841741Z ・STU48
+2026-01-21T05:07:34.6842189Z ・乃木坂46
+2026-01-21T05:07:34.6842848Z ・櫻坂46
+2026-01-21T05:07:34.6843288Z ・日向坂46
+2026-01-21T05:07:34.6844040Z ・僕が見たかった青空
+2026-01-21T05:07:34.6844744Z ・JKT48
+2026-01-21T05:07:34.6845449Z ・BNK48
+2026-01-21T05:07:34.6845928Z ・MNL48
+2026-01-21T05:07:34.6846804Z ・TSH48
+2026-01-21T05:07:34.6847323Z ・TPE48
+2026-01-21T05:07:34.6847815Z ・CGM48
+2026-01-21T05:07:34.6848729Z ・KLP48
+2026-01-21T05:07:35.0282829Z ...FFFFFFFFFFFFFFF.FFFFFFF...FFFFFFFFFF.
+2026-01-21T05:07:35.0283654Z 
+2026-01-21T05:07:35.0284184Z Pending: (Failures listed here are expected and do not affect your suite's status)
+2026-01-21T05:07:35.0286289Z 
+2026-01-21T05:07:35.0287357Z   1) ScraperErrorMailer add some examples to (or delete) /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager/spec/mailers/scraper_error_mailer_spec.rb
+2026-01-21T05:07:35.0288710Z      # Not yet implemented
+2026-01-21T05:07:35.0289163Z      # ./spec/mailers/scraper_error_mailer_spec.rb:4
+2026-01-21T05:07:35.3285852Z 
+2026-01-21T05:07:35.3286627Z Failures:
+2026-01-21T05:07:35.3286982Z 
+2026-01-21T05:07:35.3287782Z   1) IdolCheckJobsController ログイン済みのの場合 GET #index ユーザー一覧を表示できる
+2026-01-21T05:07:35.3290994Z      Failure/Error: let(:user) { create(:user) }
+2026-01-21T05:07:35.3291371Z 
+2026-01-21T05:07:35.3291780Z      ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3292684Z        Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3293855Z      # ./spec/controllers/idol_check_jobs_controller_spec.rb:5:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3295294Z      # ./spec/controllers/idol_check_jobs_controller_spec.rb:8:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3295984Z 
+2026-01-21T05:07:35.3296736Z   2) IdolCheckJobsController ログイン済みのの場合 #create 正常なファイルがアップロードされた場合 新しいidol_check_jobを作成し、処理ジョブをエンキューする
+2026-01-21T05:07:35.3297582Z      Failure/Error: let(:user) { create(:user) }
+2026-01-21T05:07:35.3297949Z 
+2026-01-21T05:07:35.3298192Z      ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3299039Z        Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3300126Z      # ./spec/controllers/idol_check_jobs_controller_spec.rb:19:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3301238Z      # ./spec/controllers/idol_check_jobs_controller_spec.rb:8:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3301798Z 
+2026-01-21T05:07:35.3302294Z   3) IdolCheckJobsController ログイン済みのの場合 #create ファイルサイズが10MBを超える場合 バリデーションエラーになること
+2026-01-21T05:07:35.3303006Z      Failure/Error: let(:user) { create(:user) }
+2026-01-21T05:07:35.3303352Z 
+2026-01-21T05:07:35.3303575Z      ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3304560Z        Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3344002Z      # ./spec/controllers/idol_check_jobs_controller_spec.rb:19:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3345533Z      # ./spec/controllers/idol_check_jobs_controller_spec.rb:8:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3346194Z 
+2026-01-21T05:07:35.3346703Z   4) IdolCheckJobsController ログイン済みのの場合 #create エラーが発生した場合 エラーメッセージを表示する
+2026-01-21T05:07:35.3347354Z      Failure/Error: let(:user) { create(:user) }
+2026-01-21T05:07:35.3347706Z 
+2026-01-21T05:07:35.3347946Z      ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3348740Z        Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3350255Z      # ./spec/controllers/idol_check_jobs_controller_spec.rb:19:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3351425Z      # ./spec/controllers/idol_check_jobs_controller_spec.rb:8:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3352050Z 
+2026-01-21T05:07:35.3352522Z   5) IdolCheckJobsController ログイン済みのの場合 #create エラーが発生した場合 turbo_streamを返す
+2026-01-21T05:07:35.3353169Z      Failure/Error: let(:user) { create(:user) }
+2026-01-21T05:07:35.3353502Z 
+2026-01-21T05:07:35.3353741Z      ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3354901Z        Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3356229Z      # ./spec/controllers/idol_check_jobs_controller_spec.rb:19:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3357336Z      # ./spec/controllers/idol_check_jobs_controller_spec.rb:8:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3357957Z 
+2026-01-21T05:07:35.3358407Z   6) Users::RegistrationsController GET #edit レスポンスにturbo_streamを含む
+2026-01-21T05:07:35.3359161Z      Failure/Error: let(:user) { create(:user, password: 'password123') }
+2026-01-21T05:07:35.3359611Z 
+2026-01-21T05:07:35.3359827Z      ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3360604Z        Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3361758Z      # ./spec/controllers/users/registrations_controller_spec.rb:4:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3362937Z      # ./spec/controllers/users/registrations_controller_spec.rb:8:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3363608Z 
+2026-01-21T05:07:35.3364079Z   7) Users::RegistrationsController PATCH #update 更新が成功した場合 ユーザー情報を更新する
+2026-01-21T05:07:35.3365851Z      Failure/Error: let(:user) { create(:user, password: 'password123') }
+2026-01-21T05:07:35.3366342Z 
+2026-01-21T05:07:35.3366564Z      ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3367383Z        Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3368497Z      # ./spec/controllers/users/registrations_controller_spec.rb:4:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3369725Z      # ./spec/controllers/users/registrations_controller_spec.rb:8:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3370398Z 
+2026-01-21T05:07:35.3370907Z   8) Users::RegistrationsController PATCH #update 更新が成功した場合 成功のフラッシュメッセージを設定する
+2026-01-21T05:07:35.3371742Z      Failure/Error: let(:user) { create(:user, password: 'password123') }
+2026-01-21T05:07:35.3372200Z 
+2026-01-21T05:07:35.3372416Z      ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3373199Z        Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3374293Z      # ./spec/controllers/users/registrations_controller_spec.rb:4:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3385984Z      # ./spec/controllers/users/registrations_controller_spec.rb:8:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3386694Z 
+2026-01-21T05:07:35.3387221Z   9) Users::RegistrationsController PATCH #update 更新が成功した場合 ステータスコード303を返す
+2026-01-21T05:07:35.3388015Z      Failure/Error: let(:user) { create(:user, password: 'password123') }
+2026-01-21T05:07:35.3388505Z 
+2026-01-21T05:07:35.3388732Z      ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3389527Z        Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3390669Z      # ./spec/controllers/users/registrations_controller_spec.rb:4:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3391931Z      # ./spec/controllers/users/registrations_controller_spec.rb:8:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3392590Z 
+2026-01-21T05:07:35.3393104Z   10) Users::RegistrationsController PATCH #update 更新が成功した場合 turbo_streamレスポンスを返す
+2026-01-21T05:07:35.3394192Z       Failure/Error: let(:user) { create(:user, password: 'password123') }
+2026-01-21T05:07:35.3409648Z 
+2026-01-21T05:07:35.3409934Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3410753Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3411823Z       # ./spec/controllers/users/registrations_controller_spec.rb:4:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3412977Z       # ./spec/controllers/users/registrations_controller_spec.rb:8:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3413627Z 
+2026-01-21T05:07:35.3414104Z   11) Users::RegistrationsController PATCH #update 更新が失敗した場合 ユーザー情報を更新しない
+2026-01-21T05:07:35.3415447Z       Failure/Error: let(:user) { create(:user, password: 'password123') }
+2026-01-21T05:07:35.3415904Z 
+2026-01-21T05:07:35.3416114Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3416895Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3417984Z       # ./spec/controllers/users/registrations_controller_spec.rb:4:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3419119Z       # ./spec/controllers/users/registrations_controller_spec.rb:8:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3419814Z 
+2026-01-21T05:07:35.3420280Z   12) Users::RegistrationsController PATCH #update 更新が失敗した場合 ステータスコード422を返す
+2026-01-21T05:07:35.3421070Z       Failure/Error: let(:user) { create(:user, password: 'password123') }
+2026-01-21T05:07:35.3421522Z 
+2026-01-21T05:07:35.3421728Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3422487Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3423561Z       # ./spec/controllers/users/registrations_controller_spec.rb:4:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3424888Z       # ./spec/controllers/users/registrations_controller_spec.rb:8:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3425541Z 
+2026-01-21T05:07:35.3426105Z   13) Users::RegistrationsController PATCH #update 更新が失敗した場合 turbo_streamレスポンスでモーダルを再表示する
+2026-01-21T05:07:35.3426952Z       Failure/Error: let(:user) { create(:user, password: 'password123') }
+2026-01-21T05:07:35.3427404Z 
+2026-01-21T05:07:35.3427619Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3428382Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3429492Z       # ./spec/controllers/users/registrations_controller_spec.rb:4:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3430650Z       # ./spec/controllers/users/registrations_controller_spec.rb:8:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3431281Z 
+2026-01-21T05:07:35.3431722Z   14) UsersController admin ロールを持つユーザーの場合 GET #index 「ユーザー名」が部分一致するユーザーを取得できる
+2026-01-21T05:07:35.3432591Z       Failure/Error: let!(:admin_user) { create(:user, :admin) }
+2026-01-21T05:07:35.3432966Z 
+2026-01-21T05:07:35.3433170Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3433888Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3436001Z       # ./spec/controllers/users_controller_spec.rb:5:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3436621Z 
+2026-01-21T05:07:35.3437107Z   15) UsersController admin ロールを持つユーザーの場合 GET #index 「メールアドレス」が部分一致するユーザーを取得できる
+2026-01-21T05:07:35.3437821Z       Failure/Error: let!(:admin_user) { create(:user, :admin) }
+2026-01-21T05:07:35.3438214Z 
+2026-01-21T05:07:35.3438429Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3439396Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3440386Z       # ./spec/controllers/users_controller_spec.rb:5:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3440965Z 
+2026-01-21T05:07:35.3441400Z   16) UsersController admin ロールを持つユーザーの場合 GET #index 「所属」が完全一致するユーザーを取得できる
+2026-01-21T05:07:35.3442064Z       Failure/Error: let!(:admin_user) { create(:user, :admin) }
+2026-01-21T05:07:35.3442445Z 
+2026-01-21T05:07:35.3442653Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3443404Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3444570Z       # ./spec/controllers/users_controller_spec.rb:5:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3445161Z 
+2026-01-21T05:07:35.3445659Z   17) UsersController admin ロールを持つユーザーの場合 GET #index 「管理者」を選択した場合、管理者権限を持つユーザーのみが取得できる
+2026-01-21T05:07:35.3446404Z       Failure/Error: let!(:admin_user) { create(:user, :admin) }
+2026-01-21T05:07:35.3463341Z 
+2026-01-21T05:07:35.3463582Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3464524Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3465535Z       # ./spec/controllers/users_controller_spec.rb:5:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3466111Z 
+2026-01-21T05:07:35.3466685Z   18) UsersController admin ロールを持つユーザーの場合 GET #index 「一般ユーザー」を選択した場合、一般ユーザー権限を持つユーザーのみが取得できる
+2026-01-21T05:07:35.3467445Z       Failure/Error: let!(:admin_user) { create(:user, :admin) }
+2026-01-21T05:07:35.3467838Z 
+2026-01-21T05:07:35.3468047Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3468803Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3469786Z       # ./spec/controllers/users_controller_spec.rb:5:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3470360Z 
+2026-01-21T05:07:35.3470807Z   19) UsersController admin ロールを持つユーザーの場合 GET #index 「すべて」を選択した場合、すべてのユーザーが取得できる
+2026-01-21T05:07:35.3471500Z       Failure/Error: let!(:admin_user) { create(:user, :admin) }
+2026-01-21T05:07:35.3471899Z 
+2026-01-21T05:07:35.3472100Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3472909Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3473895Z       # ./spec/controllers/users_controller_spec.rb:5:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3474740Z 
+2026-01-21T05:07:35.3475234Z   20) UsersController admin ロールを持つユーザーの場合 GET #index 何も検索条件に入れない場合、すべてのユーザーが取得できる
+2026-01-21T05:07:35.3475967Z       Failure/Error: let!(:admin_user) { create(:user, :admin) }
+2026-01-21T05:07:35.3476366Z 
+2026-01-21T05:07:35.3476568Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3477334Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3478292Z       # ./spec/controllers/users_controller_spec.rb:5:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3478856Z 
+2026-01-21T05:07:35.3479456Z   21) UsersController admin ロールを持つユーザーの場合 GET #edit ユーザー編集モーダルを表示できる
+2026-01-21T05:07:35.3480096Z       Failure/Error: let!(:admin_user) { create(:user, :admin) }
+2026-01-21T05:07:35.3480489Z 
+2026-01-21T05:07:35.3480709Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3481458Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3482441Z       # ./spec/controllers/users_controller_spec.rb:5:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3483015Z 
+2026-01-21T05:07:35.3483750Z   22) UsersController admin ロールを持つユーザーの場合 PATCH #update ユーザー情報を変更する、かつ管理者権限を付与する場合 ユーザー情報の変更、かつ管理者権限を付与してturboストリームでレスポンスを返す
+2026-01-21T05:07:35.3484962Z       Failure/Error: let!(:admin_user) { create(:user, :admin) }
+2026-01-21T05:07:35.3485360Z 
+2026-01-21T05:07:35.3489404Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3490253Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3491292Z       # ./spec/controllers/users_controller_spec.rb:5:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3491864Z 
+2026-01-21T05:07:35.3492635Z   23) UsersController admin ロールを持つユーザーの場合 PATCH #update ユーザー情報を変更する、かつ管理者権限を削除する場合 ユーザー情報の変更、かつ管理者権限を削除してturboストリームでレスポンスを返す
+2026-01-21T05:07:35.3493546Z       Failure/Error: let!(:admin_user) { create(:user, :admin) }
+2026-01-21T05:07:35.3493934Z 
+2026-01-21T05:07:35.3494149Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3495220Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3496212Z       # ./spec/controllers/users_controller_spec.rb:5:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3496795Z 
+2026-01-21T05:07:35.3497363Z   24) UsersController admin ロールを持つユーザーの場合 DELETE #destroy 正常に削除できる場合 ユーザーを削除してturboストリームでレスポンスを返す
+2026-01-21T05:07:35.3498168Z       Failure/Error: let!(:admin_user) { create(:user, :admin) }
+2026-01-21T05:07:35.3498582Z 
+2026-01-21T05:07:35.3498789Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3499556Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3500556Z       # ./spec/controllers/users_controller_spec.rb:5:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3501118Z 
+2026-01-21T05:07:35.3501640Z   25) UsersController admin ロールを持つユーザーの場合 DELETE #destroy 削除に失敗する場合 エラーメッセージを含むturboストリームを返す
+2026-01-21T05:07:35.3502415Z       Failure/Error: let!(:admin_user) { create(:user, :admin) }
+2026-01-21T05:07:35.3502802Z 
+2026-01-21T05:07:35.3503014Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3503815Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3504969Z       # ./spec/controllers/users_controller_spec.rb:5:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3505763Z 
+2026-01-21T05:07:35.3506280Z   26) UsersController admin ロールを持つユーザーの場合 POST #reset_password パスワードリセットの案内メールを送信することができる
+2026-01-21T05:07:35.3507037Z       Failure/Error: let!(:admin_user) { create(:user, :admin) }
+2026-01-21T05:07:35.3507429Z 
+2026-01-21T05:07:35.3507636Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3508410Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3509408Z       # ./spec/controllers/users_controller_spec.rb:5:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3509981Z 
+2026-01-21T05:07:35.3510308Z   27) UsersController 未ログインの場合 GET #edit ログインページにリダイレクトされる
+2026-01-21T05:07:35.3510861Z       Failure/Error: let!(:user) { create(:user) }
+2026-01-21T05:07:35.3511355Z 
+2026-01-21T05:07:35.3511575Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3512364Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3513405Z       # ./spec/controllers/users_controller_spec.rb:165:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3514004Z 
+2026-01-21T05:07:35.3514354Z   28) UsersController 未ログインの場合 PATCH #update ログインページにリダイレクトされる
+2026-01-21T05:07:35.3515066Z       Failure/Error: let!(:user) { create(:user) }
+2026-01-21T05:07:35.3515388Z 
+2026-01-21T05:07:35.3515590Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3516368Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3517372Z       # ./spec/controllers/users_controller_spec.rb:174:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3517959Z 
+2026-01-21T05:07:35.3518346Z   29) UsersController 未ログインの場合 DELETE #destroy ログインページにリダイレクトされる
+2026-01-21T05:07:35.3518918Z       Failure/Error: let!(:user) { create(:user) }
+2026-01-21T05:07:35.3519239Z 
+2026-01-21T05:07:35.3519442Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3520234Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3521160Z       # ./spec/controllers/users_controller_spec.rb:183:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3521744Z 
+2026-01-21T05:07:35.3522104Z   30) UsersController 一般ユーザー（非admin）の場合 GET #index アクセスが拒否される
+2026-01-21T05:07:35.3523109Z       Failure/Error: let!(:regular_user) { create(:user, nickname: 'regularUser', email: 'regular@example.com', affiliation: 'regular') }
+2026-01-21T05:07:35.3523909Z 
+2026-01-21T05:07:35.3524112Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3525028Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3526049Z       # ./spec/controllers/users_controller_spec.rb:197:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3526644Z 
+2026-01-21T05:07:35.3527073Z   31) UsersController 一般ユーザー（非admin）の場合 GET #index 検索パラメータを指定してもアクセスが拒否される
+2026-01-21T05:07:35.3528204Z       Failure/Error: let!(:regular_user) { create(:user, nickname: 'regularUser', email: 'regular@example.com', affiliation: 'regular') }
+2026-01-21T05:07:35.3529033Z 
+2026-01-21T05:07:35.3529237Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3530038Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3531052Z       # ./spec/controllers/users_controller_spec.rb:197:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3531658Z 
+2026-01-21T05:07:35.3532102Z   32) UsersController 一般ユーザー（非admin）の場合 GET #edit 他のユーザーの編集画面へのアクセス アクセスが拒否される
+2026-01-21T05:07:35.3539111Z       Failure/Error: let!(:regular_user) { create(:user, nickname: 'regularUser', email: 'regular@example.com', affiliation: 'regular') }
+2026-01-21T05:07:35.3539930Z 
+2026-01-21T05:07:35.3540165Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3540983Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3542212Z       # ./spec/controllers/users_controller_spec.rb:197:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3542839Z 
+2026-01-21T05:07:35.3543337Z   33) UsersController 一般ユーザー（非admin）の場合 GET #edit 自分自身の編集画面へのアクセス アクセスが拒否される
+2026-01-21T05:07:35.3544637Z       Failure/Error: let!(:regular_user) { create(:user, nickname: 'regularUser', email: 'regular@example.com', affiliation: 'regular') }
+2026-01-21T05:07:35.3545453Z 
+2026-01-21T05:07:35.3545671Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3546446Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3547652Z       # ./spec/controllers/users_controller_spec.rb:197:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3548255Z 
+2026-01-21T05:07:35.3548708Z   34) UsersController 一般ユーザー（非admin）の場合 PATCH #update 他のユーザーの更新 アクセスが拒否される
+2026-01-21T05:07:35.3549791Z       Failure/Error: let!(:regular_user) { create(:user, nickname: 'regularUser', email: 'regular@example.com', affiliation: 'regular') }
+2026-01-21T05:07:35.3550494Z 
+2026-01-21T05:07:35.3550736Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3551475Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3552458Z       # ./spec/controllers/users_controller_spec.rb:197:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3553033Z 
+2026-01-21T05:07:35.3553542Z   35) UsersController 一般ユーザー（非admin）の場合 PATCH #update 自分自身の更新でadmin権限を付与しようとする場合 アクセスが拒否される
+2026-01-21T05:07:35.3559494Z       Failure/Error: let!(:regular_user) { create(:user, nickname: 'regularUser', email: 'regular@example.com', affiliation: 'regular') }
+2026-01-21T05:07:35.3560260Z 
+2026-01-21T05:07:35.3560487Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3561227Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3562263Z       # ./spec/controllers/users_controller_spec.rb:197:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3562889Z 
+2026-01-21T05:07:35.3563384Z   36) UsersController 一般ユーザー（非admin）の場合 DELETE #destroy 他のユーザーの削除 アクセスが拒否される
+2026-01-21T05:07:35.3564624Z       Failure/Error: let!(:regular_user) { create(:user, nickname: 'regularUser', email: 'regular@example.com', affiliation: 'regular') }
+2026-01-21T05:07:35.3565397Z 
+2026-01-21T05:07:35.3565609Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3566354Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3567324Z       # ./spec/controllers/users_controller_spec.rb:197:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3567886Z 
+2026-01-21T05:07:35.3568312Z   37) UsersController 一般ユーザー（非admin）の場合 DELETE #destroy 自分自身の削除 アクセスが拒否される
+2026-01-21T05:07:35.3569403Z       Failure/Error: let!(:regular_user) { create(:user, nickname: 'regularUser', email: 'regular@example.com', affiliation: 'regular') }
+2026-01-21T05:07:35.3570152Z 
+2026-01-21T05:07:35.3570369Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3571129Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3572168Z       # ./spec/controllers/users_controller_spec.rb:197:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3572725Z 
+2026-01-21T05:07:35.3573323Z   38) IdolCheckGroupResult コールバック #calculate_members_differential 更新時にadd_memberとremove_memberを計算する
+2026-01-21T05:07:35.3574257Z       Failure/Error: let(:idol_check_job) { create(:idol_check_job) }
+2026-01-21T05:07:35.3574839Z 
+2026-01-21T05:07:35.3575086Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3575889Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3576899Z       # ./spec/models/idol_check_group_result_spec.rb:33:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3577998Z       # ./spec/models/idol_check_group_result_spec.rb:37:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3578866Z       # ./spec/models/idol_check_group_result_spec.rb:45:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3579383Z 
+2026-01-21T05:07:35.3579898Z   39) IdolCheckGroupResult コールバック #calculate_members_differential fetched_membersがnilの場合は計算しない
+2026-01-21T05:07:35.3580699Z       Failure/Error: let(:idol_check_job) { create(:idol_check_job) }
+2026-01-21T05:07:35.3581132Z 
+2026-01-21T05:07:35.3581341Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3582189Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3583142Z       # ./spec/models/idol_check_group_result_spec.rb:33:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3584039Z       # ./spec/models/idol_check_group_result_spec.rb:37:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3585140Z       # ./spec/models/idol_check_group_result_spec.rb:58:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3585686Z 
+2026-01-21T05:07:35.3586252Z   40) IdolCheckGroupResult コールバック #calculate_members_differential requested_membersがnilの場合は計算しない
+2026-01-21T05:07:35.3587076Z       Failure/Error: let(:idol_check_job) { create(:idol_check_job) }
+2026-01-21T05:07:35.3587494Z 
+2026-01-21T05:07:35.3587695Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3588439Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3589401Z       # ./spec/models/idol_check_group_result_spec.rb:33:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3590385Z       # ./spec/models/idol_check_group_result_spec.rb:37:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3591317Z       # ./spec/models/idol_check_group_result_spec.rb:64:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3591895Z 
+2026-01-21T05:07:35.3592362Z   41) IdolCheckGroupResult execute! processing状態の新しいIdolCheckGroupResultを作成する
+2026-01-21T05:07:35.3593122Z       Failure/Error: let(:idol_check_job) { create(:idol_check_job) }
+2026-01-21T05:07:35.3593541Z 
+2026-01-21T05:07:35.3593755Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3594670Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3595639Z       # ./spec/models/idol_check_group_result_spec.rb:72:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3596590Z       # ./spec/models/idol_check_group_result_spec.rb:84:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3597158Z 
+2026-01-21T05:07:35.3597531Z   42) IdolCheckGroupResult execute! 作成されたオブジェクトに対してexecuteを呼び出す
+2026-01-21T05:07:35.3598189Z       Failure/Error: let(:idol_check_job) { create(:idol_check_job) }
+2026-01-21T05:07:35.3598609Z 
+2026-01-21T05:07:35.3598999Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3599737Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3600710Z       # ./spec/models/idol_check_group_result_spec.rb:72:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3601653Z       # ./spec/models/idol_check_group_result_spec.rb:97:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3602235Z 
+2026-01-21T05:07:35.3602530Z   43) IdolCheckGroupResult execute! データベースにレコードを保存する
+2026-01-21T05:07:35.3603141Z       Failure/Error: let(:idol_check_job) { create(:idol_check_job) }
+2026-01-21T05:07:35.3603562Z 
+2026-01-21T05:07:35.3603764Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3604814Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3605774Z       # ./spec/models/idol_check_group_result_spec.rb:72:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3606713Z       # ./spec/models/idol_check_group_result_spec.rb:115:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3607675Z       # ./spec/models/idol_check_group_result_spec.rb:116:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3608224Z 
+2026-01-21T05:07:35.3608727Z   44) IdolCheckGroupResult#execute 実行が成功した場合 fetched_membersを更新しステータスをcompletedに変更する
+2026-01-21T05:07:35.3609520Z       Failure/Error: let(:idol_check_job) { create(:idol_check_job) }
+2026-01-21T05:07:35.3609933Z 
+2026-01-21T05:07:35.3610152Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3610896Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3611846Z       # ./spec/models/idol_check_group_result_spec.rb:135:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3612760Z       # ./spec/models/idol_check_group_result_spec.rb:139:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3613690Z       # ./spec/models/idol_check_group_result_spec.rb:151:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3614181Z 
+2026-01-21T05:07:35.3614797Z   45) IdolCheckGroupResult#execute 実行が失敗した場合 ステータスをfailedに更新しエラーをログに記録する
+2026-01-21T05:07:35.3615540Z       Failure/Error: let(:idol_check_job) { create(:idol_check_job) }
+2026-01-21T05:07:35.3615982Z 
+2026-01-21T05:07:35.3616190Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3616989Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3618025Z       # ./spec/models/idol_check_group_result_spec.rb:135:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3619075Z       # ./spec/models/idol_check_group_result_spec.rb:139:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3620089Z       # ./spec/models/idol_check_group_result_spec.rb:165:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3620701Z 
+2026-01-21T05:07:35.3621064Z   46) IdolCheckGroupResult#has_diff? add_memberが存在する場合trueを返す
+2026-01-21T05:07:35.3621760Z       Failure/Error: let(:idol_check_job) { create(:idol_check_job) }
+2026-01-21T05:07:35.3622197Z 
+2026-01-21T05:07:35.3622413Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3623208Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3624242Z       # ./spec/models/idol_check_group_result_spec.rb:174:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3625422Z       # ./spec/models/idol_check_group_result_spec.rb:178:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3626456Z       # ./spec/models/idol_check_group_result_spec.rb:186:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3627062Z 
+2026-01-21T05:07:35.3627463Z   47) IdolCheckGroupResult#has_diff? remove_memberが存在する場合trueを返す
+2026-01-21T05:07:35.3628155Z       Failure/Error: let(:idol_check_job) { create(:idol_check_job) }
+2026-01-21T05:07:35.3628762Z 
+2026-01-21T05:07:35.3628975Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3629768Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3630805Z       # ./spec/models/idol_check_group_result_spec.rb:174:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3631845Z       # ./spec/models/idol_check_group_result_spec.rb:178:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3632861Z       # ./spec/models/idol_check_group_result_spec.rb:191:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3633458Z 
+2026-01-21T05:07:35.3633810Z   48) IdolCheckGroupResult#has_diff? グループ名が変更されている場合trueを返す
+2026-01-21T05:07:35.3634769Z       Failure/Error: let(:idol_check_job) { create(:idol_check_job) }
+2026-01-21T05:07:35.3635223Z 
+2026-01-21T05:07:35.3635435Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3636231Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3637300Z       # ./spec/models/idol_check_group_result_spec.rb:174:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3638317Z       # ./spec/models/idol_check_group_result_spec.rb:178:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3639330Z       # ./spec/models/idol_check_group_result_spec.rb:196:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3639936Z 
+2026-01-21T05:07:35.3640259Z   49) IdolCheckGroupResult#has_diff? 差分が存在しない場合falseを返す
+2026-01-21T05:07:35.3640897Z       Failure/Error: let(:idol_check_job) { create(:idol_check_job) }
+2026-01-21T05:07:35.3641334Z 
+2026-01-21T05:07:35.3641564Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3642420Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3643468Z       # ./spec/models/idol_check_group_result_spec.rb:174:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3644667Z       # ./spec/models/idol_check_group_result_spec.rb:178:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3645692Z       # ./spec/models/idol_check_group_result_spec.rb:201:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3646296Z 
+2026-01-21T05:07:35.3646676Z   50) IdolCheckJob バリデーション ファイルサイズ制限 10MB以下のファイルの場合 バリデーションが通ること
+2026-01-21T05:07:35.3647246Z       Failure/Error: let(:user) { create(:user) }
+2026-01-21T05:07:35.3647591Z 
+2026-01-21T05:07:35.3647799Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3648598Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3649597Z       # ./spec/models/idol_check_job_spec.rb:27:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3650498Z       # ./spec/models/idol_check_job_spec.rb:32:in 'block (5 levels) in <top (required)>'
+2026-01-21T05:07:35.3651090Z 
+2026-01-21T05:07:35.3651469Z   51) IdolCheckJob バリデーション ファイルサイズ制限 10MBを超えるファイルの場合 バリデーションエラーになること
+2026-01-21T05:07:35.3652081Z       Failure/Error: let(:user) { create(:user) }
+2026-01-21T05:07:35.3652425Z 
+2026-01-21T05:07:35.3652632Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3653440Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3654571Z       # ./spec/models/idol_check_job_spec.rb:27:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3655466Z       # ./spec/models/idol_check_job_spec.rb:43:in 'block (5 levels) in <top (required)>'
+2026-01-21T05:07:35.3656023Z 
+2026-01-21T05:07:35.3656451Z   52) IdolCheckJob バリデーション ファイルサイズ制限 ファイルが添付されていない場合 ファイル存在のバリデーションエラーになること
+2026-01-21T05:07:35.3657098Z       Failure/Error: let(:user) { create(:user) }
+2026-01-21T05:07:35.3657429Z 
+2026-01-21T05:07:35.3669202Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3670068Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3671313Z       # ./spec/models/idol_check_job_spec.rb:27:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3672228Z       # ./spec/models/idol_check_job_spec.rb:58:in 'block (5 levels) in <top (required)>'
+2026-01-21T05:07:35.3672774Z 
+2026-01-21T05:07:35.3673203Z   53) IdolCheckJob バリデーション ファイル拡張子制限 .xlsxファイルの場合 バリデーションが通ること
+2026-01-21T05:07:35.3673788Z       Failure/Error: let(:user) { create(:user) }
+2026-01-21T05:07:35.3674129Z 
+2026-01-21T05:07:35.3674356Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3675352Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3676499Z       # ./spec/models/idol_check_job_spec.rb:75:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3677396Z       # ./spec/models/idol_check_job_spec.rb:80:in 'block (5 levels) in <top (required)>'
+2026-01-21T05:07:35.3677935Z 
+2026-01-21T05:07:35.3678341Z   54) IdolCheckJob バリデーション ファイル拡張子制限 .xlsx以外のファイルの場合 バリデーションエラーになること
+2026-01-21T05:07:35.3678962Z       Failure/Error: let(:user) { create(:user) }
+2026-01-21T05:07:35.3679298Z 
+2026-01-21T05:07:35.3679509Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3680320Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3681305Z       # ./spec/models/idol_check_job_spec.rb:75:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3682211Z       # ./spec/models/idol_check_job_spec.rb:91:in 'block (5 levels) in <top (required)>'
+2026-01-21T05:07:35.3682748Z 
+2026-01-21T05:07:35.3683108Z   55) IdolCheckJob バリデーション ファイル拡張子制限 .txtファイルの場合 バリデーションエラーになること
+2026-01-21T05:07:35.3683669Z       Failure/Error: let(:user) { create(:user) }
+2026-01-21T05:07:35.3684023Z 
+2026-01-21T05:07:35.3684232Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3685184Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3686167Z       # ./spec/models/idol_check_job_spec.rb:75:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3687068Z       # ./spec/models/idol_check_job_spec.rb:106:in 'block (5 levels) in <top (required)>'
+2026-01-21T05:07:35.3687605Z 
+2026-01-21T05:07:35.3688036Z   56) IdolCheckJob バリデーション Content-Type制限 正しいContent-Typeの場合 バリデーションが通ること
+2026-01-21T05:07:35.3688675Z       Failure/Error: let(:user) { create(:user) }
+2026-01-21T05:07:35.3689010Z 
+2026-01-21T05:07:35.3689216Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3690005Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3690996Z       # ./spec/models/idol_check_job_spec.rb:121:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3691898Z       # ./spec/models/idol_check_job_spec.rb:126:in 'block (5 levels) in <top (required)>'
+2026-01-21T05:07:35.3692449Z 
+2026-01-21T05:07:35.3692899Z   57) IdolCheckJob バリデーション Content-Type制限 不正なContent-Typeの場合 バリデーションエラーになること
+2026-01-21T05:07:35.3693583Z       Failure/Error: let(:user) { create(:user) }
+2026-01-21T05:07:35.3693909Z 
+2026-01-21T05:07:35.3694118Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3695067Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3696036Z       # ./spec/models/idol_check_job_spec.rb:121:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3696946Z       # ./spec/models/idol_check_job_spec.rb:137:in 'block (5 levels) in <top (required)>'
+2026-01-21T05:07:35.3697499Z 
+2026-01-21T05:07:35.3697907Z   58) IdolCheckJob バリデーション マジックバイト検証 正しいマジックバイトのXLSXファイルの場合 バリデーションが通ること
+2026-01-21T05:07:35.3698695Z       Failure/Error: let(:user) { create(:user) }
+2026-01-21T05:07:35.3699031Z 
+2026-01-21T05:07:35.3699243Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3700036Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3701170Z       # ./spec/models/idol_check_job_spec.rb:152:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3702084Z       # ./spec/models/idol_check_job_spec.rb:157:in 'block (5 levels) in <top (required)>'
+2026-01-21T05:07:35.3702626Z 
+2026-01-21T05:07:35.3703033Z   59) IdolCheckJob バリデーション マジックバイト検証 不正なマジックバイトのファイルの場合 バリデーションエラーになること
+2026-01-21T05:07:35.3703630Z       Failure/Error: let(:user) { create(:user) }
+2026-01-21T05:07:35.3703969Z 
+2026-01-21T05:07:35.3704178Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3705128Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3706124Z       # ./spec/models/idol_check_job_spec.rb:152:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3707031Z       # ./spec/models/idol_check_job_spec.rb:168:in 'block (5 levels) in <top (required)>'
+2026-01-21T05:07:35.3707943Z 
+2026-01-21T05:07:35.3708209Z   60) IdolCheckJob ステータス デフォルトでpendingであること
+2026-01-21T05:07:35.3708790Z       Failure/Error: let(:idol_check_job) { create(:idol_check_job) }
+2026-01-21T05:07:35.3709245Z 
+2026-01-21T05:07:35.3709455Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3710226Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3711168Z       # ./spec/models/idol_check_job_spec.rb:202:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3712038Z       # ./spec/models/idol_check_job_spec.rb:205:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3712561Z 
+2026-01-21T05:07:35.3712805Z   61) IdolCheckJob ステータス processingに変更できること
+2026-01-21T05:07:35.3713374Z       Failure/Error: let(:idol_check_job) { create(:idol_check_job) }
+2026-01-21T05:07:35.3713795Z 
+2026-01-21T05:07:35.3714000Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3714910Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3715983Z       # ./spec/models/idol_check_job_spec.rb:202:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3716868Z       # ./spec/models/idol_check_job_spec.rb:209:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3717405Z 
+2026-01-21T05:07:35.3717654Z   62) IdolCheckJob ステータス completedに変更できること
+2026-01-21T05:07:35.3718812Z       Failure/Error: let(:idol_check_job) { create(:idol_check_job) }
+2026-01-21T05:07:35.3719431Z 
+2026-01-21T05:07:35.3719662Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3720456Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3721450Z       # ./spec/models/idol_check_job_spec.rb:202:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3722353Z       # ./spec/models/idol_check_job_spec.rb:214:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3722875Z 
+2026-01-21T05:07:35.3723125Z   63) IdolCheckJob ステータス failedに変更できること
+2026-01-21T05:07:35.3723887Z       Failure/Error: let(:idol_check_job) { create(:idol_check_job) }
+2026-01-21T05:07:35.3724316Z 
+2026-01-21T05:07:35.3724674Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3725464Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3726418Z       # ./spec/models/idol_check_job_spec.rb:202:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3727297Z       # ./spec/models/idol_check_job_spec.rb:219:in 'block (3 levels) in <top (required)>'
+2026-01-21T05:07:35.3727818Z 
+2026-01-21T05:07:35.3728474Z   64) Users::Invitations POST /users/invitation 管理者としてログインしている場合 有効なパラメータの場合 管理者権限が付与しない場合 新規ユーザーに管理者権限を付与しない
+2026-01-21T05:07:35.3729523Z       Failure/Error: let(:admin_user) { create(:user, :admin) }
+2026-01-21T05:07:35.3729924Z 
+2026-01-21T05:07:35.3730128Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3730912Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3732025Z       # ./spec/requests/users/invitations_spec.rb:4:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3732998Z       # ./spec/requests/users/invitations_spec.rb:10:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3733566Z 
+2026-01-21T05:07:35.3734207Z   65) Users::Invitations POST /users/invitation 管理者としてログインしている場合 有効なパラメータの場合 管理者権限が付与される場合 新規ユーザーに管理者権限を付与する
+2026-01-21T05:07:35.3735194Z       Failure/Error: let(:admin_user) { create(:user, :admin) }
+2026-01-21T05:07:35.3735561Z 
+2026-01-21T05:07:35.3735754Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3736511Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3737461Z       # ./spec/requests/users/invitations_spec.rb:4:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3738380Z       # ./spec/requests/users/invitations_spec.rb:10:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3738957Z 
+2026-01-21T05:07:35.3739465Z   66) Users::Invitations POST /users/invitation 管理者としてログインしている場合 無効なパラメータの場合 新規ユーザーを作成しない
+2026-01-21T05:07:35.3740215Z       Failure/Error: let(:admin_user) { create(:user, :admin) }
+2026-01-21T05:07:35.3740563Z 
+2026-01-21T05:07:35.3740750Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3741440Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3742381Z       # ./spec/requests/users/invitations_spec.rb:4:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3743360Z       # ./spec/requests/users/invitations_spec.rb:10:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3743904Z 
+2026-01-21T05:07:35.3744849Z   67) Users::Invitations POST /users/invitation 管理者としてログインしている場合 無効なパラメータの場合 エラーと共に新規作成フォームを再表示する
+2026-01-21T05:07:35.3745731Z       Failure/Error: let(:admin_user) { create(:user, :admin) }
+2026-01-21T05:07:35.3746166Z 
+2026-01-21T05:07:35.3746399Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3747212Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3748255Z       # ./spec/requests/users/invitations_spec.rb:4:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3749283Z       # ./spec/requests/users/invitations_spec.rb:10:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3749886Z 
+2026-01-21T05:07:35.3750688Z   68) Users::Invitations POST /users/invitation 管理者としてログインしている場合 所属情報が提供されていない場合 所属選択も所属入力も提供されていない場合はバリデーションに失敗する
+2026-01-21T05:07:35.3751602Z       Failure/Error: let(:admin_user) { create(:user, :admin) }
+2026-01-21T05:07:35.3752016Z 
+2026-01-21T05:07:35.3752257Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3753057Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3754327Z       # ./spec/requests/users/invitations_spec.rb:4:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3755511Z       # ./spec/requests/users/invitations_spec.rb:10:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3756108Z 
+2026-01-21T05:07:35.3756641Z   69) Users::Invitations POST /users/invitation 管理者権限のないユーザーとしてログインしている場合 アクセスが拒否される
+2026-01-21T05:07:35.3757382Z       Failure/Error: let(:regular_user) { create(:user) }
+2026-01-21T05:07:35.3757755Z 
+2026-01-21T05:07:35.3757967Z       ActiveRecord::Encryption::Errors::Configuration:
+2026-01-21T05:07:35.3758762Z         Missing Active Record encryption credential: active_record_encryption.deterministic_key
+2026-01-21T05:07:35.3759968Z       # ./spec/requests/users/invitations_spec.rb:5:in 'block (2 levels) in <top (required)>'
+2026-01-21T05:07:35.3760966Z       # ./spec/requests/users/invitations_spec.rb:97:in 'block (4 levels) in <top (required)>'
+2026-01-21T05:07:35.3766241Z 
+2026-01-21T05:07:35.3766542Z Finished in 3.92 seconds (files took 6.28 seconds to load)
+2026-01-21T05:07:35.3767134Z 90 examples, 69 failures, 1 pending
+2026-01-21T05:07:35.3767425Z 
+2026-01-21T05:07:35.3767560Z Failed examples:
+2026-01-21T05:07:35.3767753Z 
+2026-01-21T05:07:35.3768635Z rspec ./spec/controllers/idol_check_jobs_controller_spec.rb:12 # IdolCheckJobsController ログイン済みのの場合 GET #index ユーザー一覧を表示できる
+2026-01-21T05:07:35.3770524Z rspec ./spec/controllers/idol_check_jobs_controller_spec.rb:27 # IdolCheckJobsController ログイン済みのの場合 #create 正常なファイルがアップロードされた場合 新しいidol_check_jobを作成し、処理ジョブをエンキューする
+2026-01-21T05:07:35.3772492Z rspec ./spec/controllers/idol_check_jobs_controller_spec.rb:44 # IdolCheckJobsController ログイン済みのの場合 #create ファイルサイズが10MBを超える場合 バリデーションエラーになること
+2026-01-21T05:07:35.3774285Z rspec ./spec/controllers/idol_check_jobs_controller_spec.rb:58 # IdolCheckJobsController ログイン済みのの場合 #create エラーが発生した場合 エラーメッセージを表示する
+2026-01-21T05:07:35.3776187Z rspec ./spec/controllers/idol_check_jobs_controller_spec.rb:69 # IdolCheckJobsController ログイン済みのの場合 #create エラーが発生した場合 turbo_streamを返す
+2026-01-21T05:07:35.3777953Z rspec ./spec/controllers/users/registrations_controller_spec.rb:12 # Users::RegistrationsController GET #edit レスポンスにturbo_streamを含む
+2026-01-21T05:07:35.3779691Z rspec ./spec/controllers/users/registrations_controller_spec.rb:31 # Users::RegistrationsController PATCH #update 更新が成功した場合 ユーザー情報を更新する
+2026-01-21T05:07:35.3781513Z rspec ./spec/controllers/users/registrations_controller_spec.rb:36 # Users::RegistrationsController PATCH #update 更新が成功した場合 成功のフラッシュメッセージを設定する
+2026-01-21T05:07:35.3783358Z rspec ./spec/controllers/users/registrations_controller_spec.rb:41 # Users::RegistrationsController PATCH #update 更新が成功した場合 ステータスコード303を返す
+2026-01-21T05:07:35.3785541Z rspec ./spec/controllers/users/registrations_controller_spec.rb:46 # Users::RegistrationsController PATCH #update 更新が成功した場合 turbo_streamレスポンスを返す
+2026-01-21T05:07:35.3787433Z rspec ./spec/controllers/users/registrations_controller_spec.rb:63 # Users::RegistrationsController PATCH #update 更新が失敗した場合 ユーザー情報を更新しない
+2026-01-21T05:07:35.3789483Z rspec ./spec/controllers/users/registrations_controller_spec.rb:69 # Users::RegistrationsController PATCH #update 更新が失敗した場合 ステータスコード422を返す
+2026-01-21T05:07:35.3791411Z rspec ./spec/controllers/users/registrations_controller_spec.rb:74 # Users::RegistrationsController PATCH #update 更新が失敗した場合 turbo_streamレスポンスでモーダルを再表示する
+2026-01-21T05:07:35.3793208Z rspec ./spec/controllers/users_controller_spec.rb:13 # UsersController admin ロールを持つユーザーの場合 GET #index 「ユーザー名」が部分一致するユーザーを取得できる
+2026-01-21T05:07:35.3794976Z rspec ./spec/controllers/users_controller_spec.rb:20 # UsersController admin ロールを持つユーザーの場合 GET #index 「メールアドレス」が部分一致するユーザーを取得できる
+2026-01-21T05:07:35.3796776Z rspec ./spec/controllers/users_controller_spec.rb:27 # UsersController admin ロールを持つユーザーの場合 GET #index 「所属」が完全一致するユーザーを取得できる
+2026-01-21T05:07:35.3798513Z rspec ./spec/controllers/users_controller_spec.rb:34 # UsersController admin ロールを持つユーザーの場合 GET #index 「管理者」を選択した場合、管理者権限を持つユーザーのみが取得できる
+2026-01-21T05:07:35.3800215Z rspec ./spec/controllers/users_controller_spec.rb:40 # UsersController admin ロールを持つユーザーの場合 GET #index 「一般ユーザー」を選択した場合、一般ユーザー権限を持つユーザーのみが取得できる
+2026-01-21T05:07:35.3801914Z rspec ./spec/controllers/users_controller_spec.rb:46 # UsersController admin ロールを持つユーザーの場合 GET #index 「すべて」を選択した場合、すべてのユーザーが取得できる
+2026-01-21T05:07:35.3803535Z rspec ./spec/controllers/users_controller_spec.rb:52 # UsersController admin ロールを持つユーザーの場合 GET #index 何も検索条件に入れない場合、すべてのユーザーが取得できる
+2026-01-21T05:07:35.3805368Z rspec ./spec/controllers/users_controller_spec.rb:62 # UsersController admin ロールを持つユーザーの場合 GET #edit ユーザー編集モーダルを表示できる
+2026-01-21T05:07:35.3807245Z rspec ./spec/controllers/users_controller_spec.rb:74 # UsersController admin ロールを持つユーザーの場合 PATCH #update ユーザー情報を変更する、かつ管理者権限を付与する場合 ユーザー情報の変更、かつ管理者権限を付与してturboストリームでレスポンスを返す
+2026-01-21T05:07:35.3809161Z rspec ./spec/controllers/users_controller_spec.rb:89 # UsersController admin ロールを持つユーザーの場合 PATCH #update ユーザー情報を変更する、かつ管理者権限を削除する場合 ユーザー情報の変更、かつ管理者権限を削除してturboストリームでレスポンスを返す
+2026-01-21T05:07:35.3811113Z rspec ./spec/controllers/users_controller_spec.rb:108 # UsersController admin ロールを持つユーザーの場合 DELETE #destroy 正常に削除できる場合 ユーザーを削除してturboストリームでレスポンスを返す
+2026-01-21T05:07:35.3813013Z rspec ./spec/controllers/users_controller_spec.rb:128 # UsersController admin ロールを持つユーザーの場合 DELETE #destroy 削除に失敗する場合 エラーメッセージを含むturboストリームを返す
+2026-01-21T05:07:35.3815040Z rspec ./spec/controllers/users_controller_spec.rb:143 # UsersController admin ロールを持つユーザーの場合 POST #reset_password パスワードリセットの案内メールを送信することができる
+2026-01-21T05:07:35.3816515Z rspec ./spec/controllers/users_controller_spec.rb:167 # UsersController 未ログインの場合 GET #edit ログインページにリダイレクトされる
+2026-01-21T05:07:35.3817806Z rspec ./spec/controllers/users_controller_spec.rb:176 # UsersController 未ログインの場合 PATCH #update ログインページにリダイレクトされる
+2026-01-21T05:07:35.3819156Z rspec ./spec/controllers/users_controller_spec.rb:185 # UsersController 未ログインの場合 DELETE #destroy ログインページにリダイレクトされる
+2026-01-21T05:07:35.3820496Z rspec ./spec/controllers/users_controller_spec.rb:204 # UsersController 一般ユーザー（非admin）の場合 GET #index アクセスが拒否される
+2026-01-21T05:07:35.3822164Z rspec ./spec/controllers/users_controller_spec.rb:209 # UsersController 一般ユーザー（非admin）の場合 GET #index 検索パラメータを指定してもアクセスが拒否される
+2026-01-21T05:07:35.3823669Z rspec ./spec/controllers/users_controller_spec.rb:219 # UsersController 一般ユーザー（非admin）の場合 GET #edit 他のユーザーの編集画面へのアクセス アクセスが拒否される
+2026-01-21T05:07:35.3825364Z rspec ./spec/controllers/users_controller_spec.rb:226 # UsersController 一般ユーザー（非admin）の場合 GET #edit 自分自身の編集画面へのアクセス アクセスが拒否される
+2026-01-21T05:07:35.3826838Z rspec ./spec/controllers/users_controller_spec.rb:237 # UsersController 一般ユーザー（非admin）の場合 PATCH #update 他のユーザーの更新 アクセスが拒否される
+2026-01-21T05:07:35.3828603Z rspec ./spec/controllers/users_controller_spec.rb:244 # UsersController 一般ユーザー（非admin）の場合 PATCH #update 自分自身の更新でadmin権限を付与しようとする場合 アクセスが拒否される
+2026-01-21T05:07:35.3830191Z rspec ./spec/controllers/users_controller_spec.rb:255 # UsersController 一般ユーザー（非admin）の場合 DELETE #destroy 他のユーザーの削除 アクセスが拒否される
+2026-01-21T05:07:35.3831686Z rspec ./spec/controllers/users_controller_spec.rb:265 # UsersController 一般ユーザー（非admin）の場合 DELETE #destroy 自分自身の削除 アクセスが拒否される
+2026-01-21T05:07:35.3833353Z rspec ./spec/models/idol_check_group_result_spec.rb:43 # IdolCheckGroupResult コールバック #calculate_members_differential 更新時にadd_memberとremove_memberを計算する
+2026-01-21T05:07:35.3835421Z rspec ./spec/models/idol_check_group_result_spec.rb:57 # IdolCheckGroupResult コールバック #calculate_members_differential fetched_membersがnilの場合は計算しない
+2026-01-21T05:07:35.3837199Z rspec ./spec/models/idol_check_group_result_spec.rb:63 # IdolCheckGroupResult コールバック #calculate_members_differential requested_membersがnilの場合は計算しない
+2026-01-21T05:07:35.3838903Z rspec ./spec/models/idol_check_group_result_spec.rb:83 # IdolCheckGroupResult execute! processing状態の新しいIdolCheckGroupResultを作成する
+2026-01-21T05:07:35.3840388Z rspec ./spec/models/idol_check_group_result_spec.rb:96 # IdolCheckGroupResult execute! 作成されたオブジェクトに対してexecuteを呼び出す
+2026-01-21T05:07:35.3841676Z rspec ./spec/models/idol_check_group_result_spec.rb:102 # IdolCheckGroupResult execute! データベースにレコードを保存する
+2026-01-21T05:07:35.3843178Z rspec ./spec/models/idol_check_group_result_spec.rb:150 # IdolCheckGroupResult#execute 実行が成功した場合 fetched_membersを更新しステータスをcompletedに変更する
+2026-01-21T05:07:35.3844934Z rspec ./spec/models/idol_check_group_result_spec.rb:164 # IdolCheckGroupResult#execute 実行が失敗した場合 ステータスをfailedに更新しエラーをログに記録する
+2026-01-21T05:07:35.3846362Z rspec ./spec/models/idol_check_group_result_spec.rb:185 # IdolCheckGroupResult#has_diff? add_memberが存在する場合trueを返す
+2026-01-21T05:07:35.3847723Z rspec ./spec/models/idol_check_group_result_spec.rb:190 # IdolCheckGroupResult#has_diff? remove_memberが存在する場合trueを返す
+2026-01-21T05:07:35.3849097Z rspec ./spec/models/idol_check_group_result_spec.rb:195 # IdolCheckGroupResult#has_diff? グループ名が変更されている場合trueを返す
+2026-01-21T05:07:35.3850401Z rspec ./spec/models/idol_check_group_result_spec.rb:200 # IdolCheckGroupResult#has_diff? 差分が存在しない場合falseを返す
+2026-01-21T05:07:35.3851709Z rspec ./spec/models/idol_check_job_spec.rb:31 # IdolCheckJob バリデーション ファイルサイズ制限 10MB以下のファイルの場合 バリデーションが通ること
+2026-01-21T05:07:35.3853290Z rspec ./spec/models/idol_check_job_spec.rb:42 # IdolCheckJob バリデーション ファイルサイズ制限 10MBを超えるファイルの場合 バリデーションエラーになること
+2026-01-21T05:07:35.3854705Z rspec ./spec/models/idol_check_job_spec.rb:57 # IdolCheckJob バリデーション ファイルサイズ制限 ファイルが添付されていない場合 ファイル存在のバリデーションエラーになること
+2026-01-21T05:07:35.3855960Z rspec ./spec/models/idol_check_job_spec.rb:79 # IdolCheckJob バリデーション ファイル拡張子制限 .xlsxファイルの場合 バリデーションが通ること
+2026-01-21T05:07:35.3857181Z rspec ./spec/models/idol_check_job_spec.rb:90 # IdolCheckJob バリデーション ファイル拡張子制限 .xlsx以外のファイルの場合 バリデーションエラーになること
+2026-01-21T05:07:35.3858400Z rspec ./spec/models/idol_check_job_spec.rb:105 # IdolCheckJob バリデーション ファイル拡張子制限 .txtファイルの場合 バリデーションエラーになること
+2026-01-21T05:07:35.3859884Z rspec ./spec/models/idol_check_job_spec.rb:125 # IdolCheckJob バリデーション Content-Type制限 正しいContent-Typeの場合 バリデーションが通ること
+2026-01-21T05:07:35.3861281Z rspec ./spec/models/idol_check_job_spec.rb:136 # IdolCheckJob バリデーション Content-Type制限 不正なContent-Typeの場合 バリデーションエラーになること
+2026-01-21T05:07:35.3862653Z rspec ./spec/models/idol_check_job_spec.rb:156 # IdolCheckJob バリデーション マジックバイト検証 正しいマジックバイトのXLSXファイルの場合 バリデーションが通ること
+2026-01-21T05:07:35.3863946Z rspec ./spec/models/idol_check_job_spec.rb:167 # IdolCheckJob バリデーション マジックバイト検証 不正なマジックバイトのファイルの場合 バリデーションエラーになること
+2026-01-21T05:07:35.3865225Z rspec ./spec/models/idol_check_job_spec.rb:204 # IdolCheckJob ステータス デフォルトでpendingであること
+2026-01-21T05:07:35.3866220Z rspec ./spec/models/idol_check_job_spec.rb:208 # IdolCheckJob ステータス processingに変更できること
+2026-01-21T05:07:35.3867214Z rspec ./spec/models/idol_check_job_spec.rb:213 # IdolCheckJob ステータス completedに変更できること
+2026-01-21T05:07:35.3868185Z rspec ./spec/models/idol_check_job_spec.rb:218 # IdolCheckJob ステータス failedに変更できること
+2026-01-21T05:07:35.3869684Z rspec ./spec/requests/users/invitations_spec.rb:15 # Users::Invitations POST /users/invitation 管理者としてログインしている場合 有効なパラメータの場合 管理者権限が付与しない場合 新規ユーザーに管理者権限を付与しない
+2026-01-21T05:07:35.3871516Z rspec ./spec/requests/users/invitations_spec.rb:34 # Users::Invitations POST /users/invitation 管理者としてログインしている場合 有効なパラメータの場合 管理者権限が付与される場合 新規ユーザーに管理者権限を付与する
+2026-01-21T05:07:35.3873247Z rspec ./spec/requests/users/invitations_spec.rb:50 # Users::Invitations POST /users/invitation 管理者としてログインしている場合 無効なパラメータの場合 新規ユーザーを作成しない
+2026-01-21T05:07:35.3875045Z rspec ./spec/requests/users/invitations_spec.rb:64 # Users::Invitations POST /users/invitation 管理者としてログインしている場合 無効なパラメータの場合 エラーと共に新規作成フォームを再表示する
+2026-01-21T05:07:35.3876862Z rspec ./spec/requests/users/invitations_spec.rb:79 # Users::Invitations POST /users/invitation 管理者としてログインしている場合 所属情報が提供されていない場合 所属選択も所属入力も提供されていない場合はバリデーションに失敗する
+2026-01-21T05:07:35.3878742Z rspec ./spec/requests/users/invitations_spec.rb:100 # Users::Invitations POST /users/invitation 管理者権限のないユーザーとしてログインしている場合 アクセスが拒否される
+2026-01-21T05:07:35.3879547Z 
+2026-01-21T05:07:35.4782960Z Stopped processing SimpleCov as a previous error not related to SimpleCov has been detected
+2026-01-21T05:07:35.4784185Z Coverage report generated for RSpec to /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager/coverage.
+2026-01-21T05:07:35.4787675Z Line Coverage: 49.01% (272 / 555)
+2026-01-21T05:07:35.5358203Z ##[error]Process completed with exit code 1.
+2026-01-21T05:07:35.5448104Z ##[group]Run actions/upload-artifact@v4
+2026-01-21T05:07:35.5448400Z with:
+2026-01-21T05:07:35.5448587Z   name: screenshots
+2026-01-21T05:07:35.5449054Z   path: /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager/tmp/screenshots
+2026-01-21T05:07:35.5449575Z   if-no-files-found: ignore
+2026-01-21T05:07:35.5449800Z   compression-level: 6
+2026-01-21T05:07:35.5450055Z   overwrite: false
+2026-01-21T05:07:35.5450262Z   include-hidden-files: false
+2026-01-21T05:07:35.5450495Z ##[endgroup]
+2026-01-21T05:07:35.7755509Z No files were found with the provided path: /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager/tmp/screenshots. No artifacts will be uploaded.
+2026-01-21T05:07:35.7927964Z Post job cleanup.
+2026-01-21T05:07:35.8905622Z [command]/usr/bin/git version
+2026-01-21T05:07:35.8955735Z git version 2.52.0
+2026-01-21T05:07:35.9002026Z Temporarily overriding HOME='/home/runner/work/_temp/be7afcd9-1490-4642-9bfc-76a9d1cbe257' before making global git config changes
+2026-01-21T05:07:35.9004839Z Adding repository directory to the temporary git global config as a safe directory
+2026-01-21T05:07:35.9009415Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pj-skyperfectv-llm-idol-manager/pj-skyperfectv-llm-idol-manager
+2026-01-21T05:07:35.9046459Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-01-21T05:07:35.9081746Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-01-21T05:07:35.9324012Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-01-21T05:07:35.9349786Z http.https://github.com/.extraheader
+2026-01-21T05:07:35.9364348Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-01-21T05:07:35.9397660Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-01-21T05:07:35.9627738Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-01-21T05:07:35.9662757Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-01-21T05:07:35.9982567Z Print service container logs: 3df93edfcad14b558ea5a5632a81b606_postgres_29367e
+2026-01-21T05:07:35.9988037Z ##[command]/usr/bin/docker logs --details c475bff74d0441e009d77d57a593a262d55e5f8569b725dd778d539e6c3a7ec0
+2026-01-21T05:07:36.0120645Z  The files belonging to this database system will be owned by user "postgres".
+2026-01-21T05:07:36.0122069Z  initdb: warning: enabling "trust" authentication for local connections
+2026-01-21T05:07:36.0122762Z  This user must also own the server process.
+2026-01-21T05:07:36.0123205Z  
+2026-01-21T05:07:36.0123680Z  The database cluster will be initialized with locale "en_US.utf8".
+2026-01-21T05:07:36.0124976Z  The default database encoding has accordingly been set to "UTF8".
+2026-01-21T05:07:36.0125823Z  The default text search configuration will be set to "english".
+2026-01-21T05:07:36.0126409Z  
+2026-01-21T05:07:36.0126716Z  Data page checksums are enabled.
+2026-01-21T05:07:36.0127188Z  
+2026-01-21T05:07:36.0128117Z  fixing permissions on existing directory /var/lib/postgresql/18/docker ... ok
+2026-01-21T05:07:36.0145645Z  creating subdirectories ... ok
+2026-01-21T05:07:36.0146106Z  selecting dynamic shared memory implementation ... posix
+2026-01-21T05:07:36.0146489Z  selecting default "max_connections" ... 100
+2026-01-21T05:07:36.0146799Z  selecting default "shared_buffers" ... 128MB
+2026-01-21T05:07:36.0147101Z  selecting default time zone ... Etc/UTC
+2026-01-21T05:07:36.0147403Z  creating configuration files ... ok
+2026-01-21T05:07:36.0147673Z  running bootstrap script ... ok
+2026-01-21T05:07:36.0147960Z  performing post-bootstrap initialization ... ok
+2026-01-21T05:07:36.0148263Z  syncing data to disk ... ok
+2026-01-21T05:07:36.0148487Z  
+2026-01-21T05:07:36.0148646Z  
+2026-01-21T05:07:36.0148867Z  Success. You can now start the database server using:
+2026-01-21T05:07:36.0149157Z  
+2026-01-21T05:07:36.0149417Z      pg_ctl -D /var/lib/postgresql/18/docker -l logfile start
+2026-01-21T05:07:36.0149728Z  
+2026-01-21T05:07:36.0150358Z  waiting for server to start....2026-01-21 05:06:34.512 UTC [50] LOG:  starting PostgreSQL 18.1 (Debian 18.1-1.pgdg13+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-01-21T05:07:36.0151245Z  2026-01-21 05:06:34.513 UTC [50] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+2026-01-21T05:07:36.0151814Z  2026-01-21 05:06:34.517 UTC [56] LOG:  database system was shut down at 2026-01-21 05:06:34 UTC
+2026-01-21T05:07:36.0152307Z  2026-01-21 05:06:34.520 UTC [50] LOG:  database system is ready to accept connections
+2026-01-21T05:07:36.0152667Z   done
+2026-01-21T05:07:36.0153196Z  initdb: hint: You can change this by editing pg_hba.conf or using the option -A, or --auth-local and --auth-host, the next time you run initdb.
+2026-01-21T05:07:36.0154129Z  2026-01-21 05:06:34.753 UTC [1] LOG:  starting PostgreSQL 18.1 (Debian 18.1-1.pgdg13+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-01-21T05:07:36.0155275Z  2026-01-21 05:06:34.754 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+2026-01-21T05:07:36.0155761Z  2026-01-21 05:06:34.754 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+2026-01-21T05:07:36.0156272Z  2026-01-21 05:06:34.755 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+2026-01-21T05:07:36.0156832Z  2026-01-21 05:06:34.760 UTC [70] LOG:  database system was shut down at 2026-01-21 05:06:34 UTC
+2026-01-21T05:07:36.0157336Z  2026-01-21 05:06:34.763 UTC [1] LOG:  database system is ready to accept connections
+2026-01-21T05:07:36.0157767Z  2026-01-21 05:06:43.796 UTC [81] FATAL:  role "root" does not exist
+2026-01-21T05:07:36.0158147Z  2026-01-21 05:06:53.948 UTC [89] FATAL:  role "root" does not exist
+2026-01-21T05:07:36.0158516Z  2026-01-21 05:07:04.058 UTC [96] FATAL:  role "root" does not exist
+2026-01-21T05:07:36.0158891Z  2026-01-21 05:07:14.134 UTC [105] FATAL:  role "root" does not exist
+2026-01-21T05:07:36.0159269Z  2026-01-21 05:07:24.227 UTC [115] FATAL:  role "root" does not exist
+2026-01-21T05:07:36.0159884Z  2026-01-21 05:07:34.295 UTC [125] FATAL:  role "root" does not exist
+2026-01-21T05:07:36.0160202Z  server started
+2026-01-21T05:07:36.0160389Z  
+2026-01-21T05:07:36.0160697Z  /usr/local/bin/docker-entrypoint.sh: ignoring /docker-entrypoint-initdb.d/*
+2026-01-21T05:07:36.0161079Z  
+2026-01-21T05:07:36.0161533Z  waiting for server to shut down...2026-01-21 05:06:34.631 UTC [50] LOG:  received fast shutdown request
+2026-01-21T05:07:36.0162051Z  .2026-01-21 05:06:34.632 UTC [50] LOG:  aborting any active transactions
+2026-01-21T05:07:36.0162609Z  2026-01-21 05:06:34.634 UTC [50] LOG:  background worker "logical replication launcher" (PID 59) exited with exit code 1
+2026-01-21T05:07:36.0163129Z  2026-01-21 05:06:34.636 UTC [54] LOG:  shutting down
+2026-01-21T05:07:36.0163501Z  2026-01-21 05:06:34.636 UTC [54] LOG:  checkpoint starting: shutdown immediate
+2026-01-21T05:07:36.0165046Z  2026-01-21 05:06:34.639 UTC [54] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.004 s; sync files=2, longest=0.001 s, average=0.001 s; distance=0 kB, estimate=0 kB; lsn=0/175F8E0, redo lsn=0/175F8E0
+2026-01-21T05:07:36.0166166Z  2026-01-21 05:06:34.648 UTC [50] LOG:  database system is shut down
+2026-01-21T05:07:36.0166487Z   done
+2026-01-21T05:07:36.0166656Z  server stopped
+2026-01-21T05:07:36.0166843Z  
+2026-01-21T05:07:36.0167074Z  PostgreSQL init process complete; ready for start up.
+2026-01-21T05:07:36.0167370Z  
+2026-01-21T05:07:36.0203202Z Stop and remove container: 3df93edfcad14b558ea5a5632a81b606_postgres_29367e
+2026-01-21T05:07:36.0208435Z ##[command]/usr/bin/docker rm --force c475bff74d0441e009d77d57a593a262d55e5f8569b725dd778d539e6c3a7ec0
+2026-01-21T05:07:38.1228038Z c475bff74d0441e009d77d57a593a262d55e5f8569b725dd778d539e6c3a7ec0
+2026-01-21T05:07:38.1256515Z Remove container network: github_network_fbf6979263da4a31b1752bf21caab7ee
+2026-01-21T05:07:38.1260665Z ##[command]/usr/bin/docker network rm github_network_fbf6979263da4a31b1752bf21caab7ee
+2026-01-21T05:07:38.2029921Z github_network_fbf6979263da4a31b1752bf21caab7ee
+2026-01-21T05:07:38.2087284Z Cleaning up orphan processes

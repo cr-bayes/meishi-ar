@@ -1,0 +1,68 @@
+﻿2026-01-21T10:18:55.2760332Z Print service container logs: 5f8771db08dc45c7b8f94afbfacdc3cf_postgres_514f5f
+2026-01-21T10:18:55.2765873Z ##[command]/usr/bin/docker logs --details e398163f8eb0493df9adf932792a17e1017bd05d0758a71fe15b683b9ba8a952
+2026-01-21T10:18:55.2901440Z  The files belonging to this database system will be owned by user "postgres".
+2026-01-21T10:18:55.2902410Z  initdb: warning: enabling "trust" authentication for local connections
+2026-01-21T10:18:55.2903523Z  initdb: hint: You can change this by editing pg_hba.conf or using the option -A, or --auth-local and --auth-host, the next time you run initdb.
+2026-01-21T10:18:55.2905059Z  2026-01-21 10:17:45.851 UTC [1] LOG:  starting PostgreSQL 18.1 (Debian 18.1-1.pgdg13+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-01-21T10:18:55.2906398Z  2026-01-21 10:17:45.852 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+2026-01-21T10:18:55.2907153Z  2026-01-21 10:17:45.852 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+2026-01-21T10:18:55.2908022Z  2026-01-21 10:17:45.853 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+2026-01-21T10:18:55.2908922Z  2026-01-21 10:17:45.856 UTC [70] LOG:  database system was shut down at 2026-01-21 10:17:45 UTC
+2026-01-21T10:18:55.2909733Z  2026-01-21 10:17:45.859 UTC [1] LOG:  database system is ready to accept connections
+2026-01-21T10:18:55.2910431Z  2026-01-21 10:17:54.876 UTC [81] FATAL:  role "root" does not exist
+2026-01-21T10:18:55.2911047Z  2026-01-21 10:18:04.970 UTC [88] FATAL:  role "root" does not exist
+2026-01-21T10:18:55.2911653Z  2026-01-21 10:18:15.053 UTC [96] FATAL:  role "root" does not exist
+2026-01-21T10:18:55.2912265Z  2026-01-21 10:18:25.126 UTC [105] FATAL:  role "root" does not exist
+2026-01-21T10:18:55.2912874Z  2026-01-21 10:18:35.219 UTC [112] FATAL:  role "root" does not exist
+2026-01-21T10:18:55.2913484Z  2026-01-21 10:18:45.335 UTC [121] FATAL:  role "root" does not exist
+2026-01-21T10:18:55.2914038Z  This user must also own the server process.
+2026-01-21T10:18:55.2914466Z  
+2026-01-21T10:18:55.2914895Z  The database cluster will be initialized with locale "en_US.utf8".
+2026-01-21T10:18:55.2915912Z  The default database encoding has accordingly been set to "UTF8".
+2026-01-21T10:18:55.2916591Z  The default text search configuration will be set to "english".
+2026-01-21T10:18:55.2917381Z  
+2026-01-21T10:18:55.2917661Z  Data page checksums are enabled.
+2026-01-21T10:18:55.2918040Z  
+2026-01-21T10:18:55.2918510Z  fixing permissions on existing directory /var/lib/postgresql/18/docker ... ok
+2026-01-21T10:18:55.2919139Z  creating subdirectories ... ok
+2026-01-21T10:18:55.2919992Z  selecting dynamic shared memory implementation ... posix
+2026-01-21T10:18:55.2920571Z  selecting default "max_connections" ... 100
+2026-01-21T10:18:55.2921050Z  selecting default "shared_buffers" ... 128MB
+2026-01-21T10:18:55.2921504Z  selecting default time zone ... Etc/UTC
+2026-01-21T10:18:55.2921927Z  creating configuration files ... ok
+2026-01-21T10:18:55.2922317Z  running bootstrap script ... ok
+2026-01-21T10:18:55.2922628Z  performing post-bootstrap initialization ... ok
+2026-01-21T10:18:55.2922931Z  syncing data to disk ... ok
+2026-01-21T10:18:55.2923146Z  
+2026-01-21T10:18:55.2923300Z  
+2026-01-21T10:18:55.2923512Z  Success. You can now start the database server using:
+2026-01-21T10:18:55.2923807Z  
+2026-01-21T10:18:55.2924040Z      pg_ctl -D /var/lib/postgresql/18/docker -l logfile start
+2026-01-21T10:18:55.2924332Z  
+2026-01-21T10:18:55.2924934Z  waiting for server to start....2026-01-21 10:17:45.613 UTC [50] LOG:  starting PostgreSQL 18.1 (Debian 18.1-1.pgdg13+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-01-21T10:18:55.2926003Z  2026-01-21 10:17:45.614 UTC [50] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+2026-01-21T10:18:55.2926550Z  2026-01-21 10:17:45.618 UTC [56] LOG:  database system was shut down at 2026-01-21 10:17:45 UTC
+2026-01-21T10:18:55.2927041Z  2026-01-21 10:17:45.621 UTC [50] LOG:  database system is ready to accept connections
+2026-01-21T10:18:55.2927629Z   done
+2026-01-21T10:18:55.2927797Z  server started
+2026-01-21T10:18:55.2927976Z  
+2026-01-21T10:18:55.2928262Z  /usr/local/bin/docker-entrypoint.sh: ignoring /docker-entrypoint-initdb.d/*
+2026-01-21T10:18:55.2928631Z  
+2026-01-21T10:18:55.2928912Z  2026-01-21 10:17:45.731 UTC [50] LOG:  received fast shutdown request
+2026-01-21T10:18:55.2929409Z  waiting for server to shut down....2026-01-21 10:17:45.732 UTC [50] LOG:  aborting any active transactions
+2026-01-21T10:18:55.2930071Z  2026-01-21 10:17:45.734 UTC [50] LOG:  background worker "logical replication launcher" (PID 59) exited with exit code 1
+2026-01-21T10:18:55.2930587Z  2026-01-21 10:17:45.735 UTC [54] LOG:  shutting down
+2026-01-21T10:18:55.2930947Z  2026-01-21 10:17:45.736 UTC [54] LOG:  checkpoint starting: shutdown immediate
+2026-01-21T10:18:55.2932032Z  2026-01-21 10:17:45.738 UTC [54] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.004 s; sync files=2, longest=0.001 s, average=0.001 s; distance=0 kB, estimate=0 kB; lsn=0/175F8E0, redo lsn=0/175F8E0
+2026-01-21T10:18:55.2933119Z  2026-01-21 10:17:45.747 UTC [50] LOG:  database system is shut down
+2026-01-21T10:18:55.2933430Z   done
+2026-01-21T10:18:55.2933594Z  server stopped
+2026-01-21T10:18:55.2933769Z  
+2026-01-21T10:18:55.2933992Z  PostgreSQL init process complete; ready for start up.
+2026-01-21T10:18:55.2934269Z  
+2026-01-21T10:18:55.2940150Z Stop and remove container: 5f8771db08dc45c7b8f94afbfacdc3cf_postgres_514f5f
+2026-01-21T10:18:55.2944548Z ##[command]/usr/bin/docker rm --force e398163f8eb0493df9adf932792a17e1017bd05d0758a71fe15b683b9ba8a952
+2026-01-21T10:18:57.3798146Z e398163f8eb0493df9adf932792a17e1017bd05d0758a71fe15b683b9ba8a952
+2026-01-21T10:18:57.3827570Z Remove container network: github_network_f18b2750295b41f0b89b6e281cae57d4
+2026-01-21T10:18:57.3831860Z ##[command]/usr/bin/docker network rm github_network_f18b2750295b41f0b89b6e281cae57d4
+2026-01-21T10:18:57.4655706Z github_network_f18b2750295b41f0b89b6e281cae57d4
