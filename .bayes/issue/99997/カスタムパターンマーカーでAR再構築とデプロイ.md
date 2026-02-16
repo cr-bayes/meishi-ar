@@ -87,6 +87,29 @@ index.html、assets/k.patt.pat、assets/k.png、assets/profile.svg、関連仕�
 - [o] `### ソースコードを参照した事実確認チェックルール` に則ってファイル作成 → review01_index_html.md
 - [o] ソースコードを参照した事実確認を実行
 
-### [ ] セクション5 GitコミットとGitHub Pagesデプロイ
+### [o] セクション6 patternRatioを0.9に設定する
+
+#### 方針
+AR.jsのデフォルトpatternRatioは0.5（マーカー画像の50%がパターン領域、残り50%が黒枠）。
+ユーザーのカスタムマーカー画像(k.png)は黒枠が薄いため、patternRatioを0.9に変更して
+マーカー画像の90%をパターン認識領域として使用する。
+
+`a-scene`の`arjs`属性に`patternRatio: 0.9;`を追加する。
 
 #### 結果
+
+### ソースコードを参照した事実確認
+- [ ] `### ソースコードを参照した事実確認チェックルール` に則ってファイル作成
+- [ ] ソースコードを参照した事実確認を実行
+
+### [ ] セクション7 GitコミットとGitHub Pagesデプロイ（patternRatio変更）
+
+#### 結果
+
+### [o] セクション5 GitコミットとGitHub Pagesデプロイ（初回）
+
+#### 結果
+- コミット: `994f0d5` - feat: カスタムパターンマーカーに切り替え
+- プッシュ: main → origin/main 完了
+- GitHub Pages: ビルド完了（status: built）
+- デプロイURL: https://cr-bayes.github.io/meishi-ar/
